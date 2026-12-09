@@ -1,0 +1,15 @@
+{
+  "system_prompt": "private/course/system_prompt.txt",
+  "user_message_format": "private/course/user_message_format.txt",
+  "tools_field": "REPLACE_WITH_COURSE_TOOLS_FIELD",
+  "request_field": "REPLACE_WITH_COURSE_REQUEST_FIELD",
+  "input_format": "REPLACE_WITH_LQR_AGREED_WRAPPER_USING_{system}_AND_{user}",
+  "max_input_tokens": 4096,
+  "max_new_tokens": 512,
+  "eos_token_ids": [151643],
+  "pad_token_id": 151643,
+  "add_special_tokens": false,
+  "seed": 42,
+  "dtype": "bfloat16",
+  "device": "cuda:0"
+}

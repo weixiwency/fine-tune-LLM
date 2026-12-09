@@ -31,3 +31,11 @@
 ## 在 GitHub 怎么接手
 
 点姓名进入自己的任务单。到交接节点时，在任务单里留一句“做完了什么、结果在哪、下一位拿它做什么”，附上对应的代码变更（PR）或结果位置。原始题目、答案和大模型文件留在组内，公开仓库放脚本、配置、汇总和复现说明。
+
+## lwx 评测入口
+
+[评测规则、数据接口与复现命令](docs/evaluation.md) · [评测报告章节草稿](docs/evaluation-report.md)
+
+当前 Base dev：**34/500（6.80%）**。五类统计与校验见 [汇总](reports/base-v1/dev-summary.json)、[复现信息](reports/base-v1/dev-provenance.json)；[给 hyw/lqr 的交接说明](docs/lwx-handoff.md)。
+
+`python3 -m unittest discover -s tests -v` 可运行无需模型的测试，`python3 -m evaluation --help` 查看入口。课程 dev 与提示已接入，两轮微调模型仍待交付；成绩见评测报告，逐题文件保留在被 Git 忽略的 `results/` 中。

@@ -1,0 +1,4 @@
+# Tested inference stack; install PyTorch separately for the machine's CUDA.
+transformers==4.57.3
+peft==0.18.0
+accelerate==1.12.0

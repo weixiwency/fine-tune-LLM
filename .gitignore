@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+# Course material, model files and per-question outputs stay within the group.
+private/
+data/
+models/
+results/
+*.safetensors
+*.bin
+.env
+作业二_学生发放包/
