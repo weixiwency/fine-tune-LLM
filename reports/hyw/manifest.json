@@ -1,0 +1,58 @@
+{
+  "handoff_date": "2026-12-10",
+  "owner": "hyw",
+  "issue": 3,
+  "base_commit": "ddd987d",
+  "files": [
+    {
+      "path": "docs/hyw-handoff.md",
+      "bytes": 3818,
+      "sha256": "f1af9e8bde16271724f6d467b386d9374cbb92490a6f516ded447e8dc4addd17"
+    },
+    {
+      "path": "private/simple_363_hyw_cases.json",
+      "bytes": 1205,
+      "sha256": "4444eed0d40fa5a83fa13e837b4b098b8249fa2b09818977c7ac3d017d85757b"
+    },
+    {
+      "path": "scripts/hyw_format_diagnostics.py",
+      "bytes": 8910,
+      "sha256": "59dc873a453e7b0c550b9a900a06cdc6f48ff453de3546077a631166dfc44ba9"
+    },
+    {
+      "path": "reports/hyw/base-v1/analysis.md",
+      "bytes": 2773,
+      "sha256": "45e1158748cc777c44d994fef8764cb9c39a78cd5a6124008b48fb27179e5a92"
+    },
+    {
+      "path": "reports/hyw/base-v1/metrics.json",
+      "bytes": 1636,
+      "sha256": "3e4c98aad109d5a81dd0f3461a7dd0542b86fa77b84fa64bf758d540ab7374a9"
+    },
+    {
+      "path": "reports/hyw/base-v1/format-errors.csv",
+      "bytes": 169568,
+      "sha256": "05795c3643227468dfdde8f88f5de30d0080cb822f7c505df5ae2bdbdc383332"
+    },
+    {
+      "path": "reports/hyw/base-v1/representative-cases.md",
+      "bytes": 1580,
+      "sha256": "645e2b8a720acbf864af21cc15218a7bc1fa6c7bfa7fb86c36b15a222a9d0071"
+    },
+    {
+      "path": "reports/hyw/base-v1/handoff-verification.json",
+      "bytes": 720,
+      "sha256": "61805083db09b17c94ccf53e125e00fc5d2c46c9ed7abdaad3c858f5ab9bd836"
+    },
+    {
+      "path": "reports/hyw/data-audit/data_audit.md",
+      "bytes": 2424,
+      "sha256": "304e32831196ef917238ac8dcb1b4a3d0b8000e9bcac34608725cd6b30fbde1e"
+    },
+    {
+      "path": "reports/hyw/data-audit/quality_issues.csv",
+      "bytes": 56715,
+      "sha256": "b94e9cec653d2fb5b5de1d81e8e6fccb1a1f4c065017f8bf93e1db1187651123"
+    }
+  ]
+}

@@ -7,6 +7,7 @@ private/*
 !private/handoff/
 !private/course-dev/
 !private/simple_363_cases.json
+!private/simple_363_hyw_cases.json
 !private/validation*.log
 !private/base-dev.log
 !private/base-quick100.log
