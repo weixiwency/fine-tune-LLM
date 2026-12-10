@@ -2,12 +2,29 @@ __pycache__/
 *.py[cod]
 .venv/
 .pytest_cache/
-# Course material, model files and per-question outputs stay within the group.
-private/
-data/
-models/
-results/
+# Local runtimes, credentials, caches and download fragments are not deliverables.
+private/*
+!private/handoff/
+!private/course-dev/
+!private/simple_363_cases.json
+!private/validation*.log
+!private/base-dev.log
+!private/base-quick100.log
+!private/base-download.json
+models/**/*.safetensors
+models/**/*.bin
 *.safetensors
 *.bin
 .env
-作业二_学生发放包/
+.env.*
+*.pem
+*.key
+*.part
+*.incomplete
+# Keep the actual course materials; exclude bundled environments and legacy caches.
+作业二_学生发放包/*
+!作业二_学生发放包/benchmark/
+!作业二_学生发放包/train/
+!作业二_学生发放包/大语言模型微调与应用分析.pdf
+# Losslessly restored by scripts/prepare_materials.py from the tracked gzip.
+作业二_学生发放包/train/extension_pool.jsonl

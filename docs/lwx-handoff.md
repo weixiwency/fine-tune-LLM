@@ -7,11 +7,11 @@ Base dev 已完成：**34/500（6.80%）**；Quick100 调试为 6/100。36 项�
 ## 给 hyw
 
 - 评分代码：`evaluation/scoring.py`；人工判例：`tests/test_scoring.py`。
-- 真实 `simple_363` 回归入口：`tests/test_course_regression.py`；本机判例在 `private/simple_363_cases.json`，由 lwx 根据课程第 4 页构造，待你独立复核。
+- 真实 `simple_363` 回归入口：`tests/test_course_regression.py`；仓库内判例在 `private/simple_363_cases.json`，由 lwx 根据课程第 4 页构造，待你独立复核。
 - Base 完整 dev：`results/base-v1/dev/records.jsonl`。每行含实际输入、完整输出、仅新 token 的解析文本、答案、判定及错误标签。
-- 组内交接包已在 lwx 本机准备：`private/handoff/lwx-base-dev-20261209.tar.gz`，包含完整 dev 记录、manifest、汇总、真实回归判例与验证日志；校验值见 `reports/base-v1/private-handoff.json`。此包未上传 GitHub、尚未通过组内渠道发送，需组内传递后才能访问这些私有文件。
+- 原交接包已补入仓库：[lwx-base-dev-20261209.tar.gz](../private/handoff/lwx-base-dev-20261209.tar.gz)，包含完整 dev 记录、manifest、汇总、真实回归判例与验证日志；原 SHA256 保持不变，见 `reports/base-v1/private-handoff.json`。解包内容也已按原路径提交，拉取正确分支即可直接使用。
 - 公共统计与校验：`reports/base-v1/`。正式成绩以 `dev-summary.json` 为准，Quick100 不另加分。
-- 使用 `python -m evaluation verify results/base-v1/dev` 验证文件与汇总；按文档的 `summarize` 命令可重建五类计数。逐题文件不能放进公开 PR。
+- 使用 `python -m evaluation verify results/base-v1/dev` 验证文件与汇总；按文档的 `summarize` 命令可重建五类计数。39 个资料文件的完整目录与校验见 `artifacts/materials.json`。
 
 ## 给 lqr
 
@@ -24,8 +24,12 @@ Base dev 已完成：**34/500（6.80%）**；Quick100 调试为 6/100。36 项�
 
 ## 接下来
 
-收到每版模型后，用完全相同 dev、协议及评分器运行并交给 hyw；第二轮改数与重训由 hyw/lqr 按任务顺序完成。三版模型、规则与复核证据齐备后才执行 `freeze` / `final-test`。原始 test 尚未读取，格式转换也留到最终入口。
+收到每版模型后，用完全相同 dev、协议及评分器运行并交给 hyw；第二轮改数与重训由 hyw/lqr 按任务顺序完成。三版模型、规则与复核证据齐备后才执行 `freeze` / `final-test`。test 已按用户要求随资料归档，尚未进行模型评测；格式转换仍留到最终入口。
 
 本次交付仅覆盖第一轮。按 README 与任务单新增安排，后续还需在模型交付后补齐三状态（格式错误 / 格式合法但调用错误 / 整题正确）迁移表、学习率对照和数据消融的 dev 汇总；这些不在本次完成声明内，最终 test 仍只评三版主模型。
 
 评测方法和报告章节分别见 [evaluation.md](evaluation.md)、[evaluation-report.md](evaluation-report.md)。
+
+## 资料接收
+
+按 2026-12-10 新要求，所有项目资料经 Git 与本仓库 Releases 交付，取消线下传包步骤。具体下载、解压、校验及 Base 权重准备命令见 [materials.md](materials.md)。

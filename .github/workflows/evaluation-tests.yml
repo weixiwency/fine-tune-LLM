@@ -11,3 +11,11 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m unittest discover -s tests -v
+      - run: python scripts/prepare_materials.py --verify-only
+      - run: python -m evaluation verify results/base-v1/dev
+      - name: Real course regression
+        env:
+          COURSE_DEV_QUESTIONS: private/course-dev/dev.questions.jsonl
+          COURSE_DEV_ANSWERS: private/course-dev/dev.answers.jsonl
+          SIMPLE363_CASES: private/simple_363_cases.json
+        run: python -m unittest discover -s tests -p test_course_regression.py -v

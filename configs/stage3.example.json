@@ -2,5 +2,5 @@
   "stage": "stage3",
   "base": "Qwen/Qwen2.5-0.5B",
   "revision": "REPLACE_WITH_LQR_FROZEN_40_CHARACTER_COMMIT",
-  "adapter": "private/models/stage3"
+  "adapter": "models/stage3"
 }

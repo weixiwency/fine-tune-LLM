@@ -1,0 +1,8 @@
+{
+  "base": "Qwen/Qwen2.5-0.5B",
+  "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+  "weights_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+  "weight_bytes": 988097824,
+  "weights_download_source": "https://modelscope.cn/models/Qwen/Qwen2.5-0.5B/resolve/master/model.safetensors",
+  "tokenizer_and_config_source": "Hugging Face pinned revision"
+}

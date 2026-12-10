@@ -21,15 +21,17 @@ RUN_HF_INTEGRATION=1 python -m unittest discover -s tests -p test_hf_integration
 
 最后一条在临时目录构造随机小型 Qwen2 和非零 LoRA，验证保存、重载、共享生成边界及适配器实际影响 logits，不下载模型或读取课程数据。正式实验固定同一环境，运行时 manifest 记录框架版本、GPU、生成配置；不保证跨硬件逐 token 一致。
 
-## 组内数据接口
+## 仓库数据接口
 
-`evaluation/course.py` 将课程的 `question=[[user_message]]`、`function`、`ground_truth` 按 ID 转为下列 JSONL。仅接受一个 user 回合；保留请求、工具顺序、候选值及重复调用，记录转换前后 SHA256。禁止把题文、答案、输出和权重提交到公开仓库。
+`evaluation/course.py` 将课程的 `question=[[user_message]]`、`function`、`ground_truth` 按 ID 转为下列 JSONL。仅接受一个 user 回合；保留请求、工具顺序、候选值及重复调用，记录转换前后 SHA256。按新的仓库交付要求，原始材料、转换数据和逐题记录均已归档；权重经本仓库 Release 交付，入口见 [materials.md](materials.md)。
 
 ```bash
-python -m evaluation prepare-dev 作业二_学生发放包/benchmark --output private/course-dev
+python3 scripts/prepare_materials.py
+# 已有转换数据位于 private/course-dev；需要重建时使用新目录：
+python -m evaluation prepare-dev 作业二_学生发放包/benchmark --output private/course-dev-rebuilt
 ```
 
-该命令只读 dev 与 Quick100。原始 test 保持封存；冻结文件使用 `test_format: "course"`，到 `final-test` 才转换和评测。
+转换命令只处理 dev 与 Quick100。test 已随原始课程材料归档，实验中仍不据此分析或改数；冻结文件使用 `test_format: "course"`，到 `final-test` 才转换和评测。
 
 题目每行（人工示例）：
 
@@ -57,7 +59,7 @@ Quick100 文件是含 100 个唯一字符串 ID 的 JSON 数组，全部来自�
 6. 二分图增广路完成调用的一对一完全匹配，允许换序、保留重复次数，处理重叠候选。仅当答案也无需调用时，合法 `[]` 才正确。
 7. 标签按层级判定：先格式；合法输出先记调用次数、无需调用判断；次数一致才检查名称多重集，再检查参数。`format` 与子标签、`call_count` 与 `no_call_decision` 可重叠，不能把标签计数相加当作错题数。
 
-真实 `simple_363` 回归读取私有 dev，不用虚构题替代。hyw 的私有判例 JSON 含 `id`、`reviewer`、`cases`；每个 case 含 `label`、`raw_output`、布尔值 `correct`，至少一个正例与一个反例，并覆盖真实名称差异。
+真实 `simple_363` 回归读取仓库内 dev，不用虚构题替代。判例 JSON 含 `id`、`reviewer`、`cases`；每个 case 含 `label`、`raw_output`、布尔值 `correct`，至少一个正例与一个反例，并覆盖真实名称差异。
 
 ```bash
 COURSE_DEV_QUESTIONS=private/course-dev/dev.questions.jsonl \
@@ -85,14 +87,14 @@ python -m unittest discover -s tests -p test_course_regression.py -v
 export HF_HOME="$PWD/private/hf-cache"
 python -m evaluation run --model configs/base.json --protocol configs/protocol.json \
   --questions private/course-dev/dev.questions.jsonl --answers private/course-dev/dev.answers.jsonl \
-  --split quick100 --ids private/course-dev/quick100.ids.json --output results/base-debug/quick100
+  --split quick100 --ids private/course-dev/quick100.ids.json --output results/base-debug-reproduction/quick100
 
 python -m evaluation run --model configs/base.json --protocol configs/protocol.json \
   --questions private/course-dev/dev.questions.jsonl --answers private/course-dev/dev.answers.jsonl \
-  --split dev --output results/base-v1/dev
+  --split dev --output results/base-reproduction/dev
 
 # 第三轮把 stage2 替换为 stage3。
-python -m evaluation run --model private/stage2.json --protocol configs/protocol.json \
+python -m evaluation run --model configs/stage2.json --protocol configs/protocol.json \
   --questions private/course-dev/dev.questions.jsonl --answers private/course-dev/dev.answers.jsonl \
   --split dev --output results/stage2-v1/dev
 
@@ -103,9 +105,9 @@ python -m evaluation compare results/base-v1/dev/records.jsonl results/stage2-v1
   --output results/base-to-stage2.json
 ```
 
-每个目录含 `records.jsonl`、`summary.json`、`manifest.json`。逐题记录含 ID、类别、原题、答案、实际输入、输出、解析、整题对错与原因；通过组内渠道交给 hyw。对照文件给出逐题改善、退化、仍错、仍对。运行目录必须不存在，异常保留 failed 状态和已有记录，不当作完整成绩。
+每个目录含 `records.jsonl`、`summary.json`、`manifest.json`。逐题记录含 ID、类别、原题、答案、实际输入、输出、解析、整题对错与原因；提交仓库并在任务单附上路径与校验值。对照文件给出逐题改善、退化、仍错、仍对。运行目录必须不存在，异常保留 failed 状态和已有记录，不当作完整成绩。
 
-完整 dev 强制 500 题、五类且包含 `simple_363`；Quick100 仅调试，格式失败保留在分母。公开 PR 只放审查后的汇总、文件校验值、版本、命令，不复制包含私有路径/提示包装的完整 manifest。`.gitignore` 排除了 `private/`、`data/`、`models/`、`results/`。
+完整 dev 强制 500 题、五类且包含 `simple_363`；Quick100 仅调试，格式失败保留在分母。逐题记录、完整 manifest、汇总、校验值和复现命令一并经仓库交接。`.gitignore` 保留环境、凭据、缓存和下载碎片的排除规则，`results/` 与已交付材料不再被整体忽略。大权重放本仓库 Release；原始运行记录中的本机路径保留为历史证据，实际复现使用仓库配置和资料准备脚本。
 
 已有输出可用 `score` 重评：predictions JSONL 每行含 `id`、`raw_output`、`completion_text`，可附实际输入。缺失 ID 中止；确实空生成时保留空串计错，不丢题。
 
@@ -114,8 +116,8 @@ python -m evaluation compare results/base-v1/dev/records.jsonl results/stage2-v1
 填写 `configs/final-plan.example.json` 的三份模型、完整 dev 目录、test 路径和 hyw/lqr/真实 `simple_363` 复核证据。三阶段必须共享 Base、dev、提示、协议和评分源码；开发期改过评分或提示，应重建一致的 dev 结果。
 
 ```bash
-python -m evaluation freeze private/final-plan.json --output private/frozen.json
-python -m evaluation final-test private/frozen.json --output results/final-v1
+python -m evaluation freeze configs/final-plan.json --output configs/frozen.json
+python -m evaluation final-test configs/frozen.json --output results/final-v1
 ```
 
 最终入口校验冻结内容、test 750 题与五类，顺序测三版模型。冻结文件旁排他创建 `.started`，防止误重跑；中断时保留证据，协调记录恢复方案，不直接删标记或据测试结果调参。这是防误操作机制，不能阻止人为另建冻结文件绕过实验纪律。

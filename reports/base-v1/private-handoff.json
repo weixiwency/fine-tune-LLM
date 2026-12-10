@@ -2,7 +2,9 @@
   "archive_name": "lwx-base-dev-20261209.tar.gz",
   "sha256": "91985426860cf3fee1b895bfd7e51088ecce79e4e3652f7c5e073567a822839c",
   "size_bytes": 438671,
-  "contains": "Private course-derived per-question records and review fixtures; distribute within the group only",
-  "delivery_status": "prepared locally; not uploaded or sent",
-  "records_sha256": "e23286aeb5a1e5f30f9a7c6082a9ee67c64fd15c785748b9b8571d326f3f5334"
+  "contains": "Base dev records, manifests, summaries, regression fixtures and verification logs",
+  "delivery_status": "versioned in repository; clone or download this archive",
+  "records_sha256": "e23286aeb5a1e5f30f9a7c6082a9ee67c64fd15c785748b9b8571d326f3f5334",
+  "archive_path": "private/handoff/lwx-base-dev-20261209.tar.gz",
+  "delivery_policy_date": "2026-12-10"
 }

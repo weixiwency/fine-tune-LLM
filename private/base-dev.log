@@ -1,0 +1,77 @@
+base dev: 16/500
+base dev: 32/500
+base dev: 48/500
+base dev: 64/500
+base dev: 80/500
+base dev: 96/500
+base dev: 112/500
+base dev: 128/500
+base dev: 144/500
+base dev: 160/500
+base dev: 176/500
+base dev: 192/500
+base dev: 208/500
+base dev: 224/500
+base dev: 240/500
+base dev: 256/500
+base dev: 272/500
+base dev: 288/500
+base dev: 304/500
+base dev: 320/500
+base dev: 336/500
+base dev: 352/500
+base dev: 368/500
+base dev: 384/500
+base dev: 400/500
+base dev: 416/500
+base dev: 432/500
+base dev: 448/500
+base dev: 464/500
+base dev: 480/500
+base dev: 496/500
+base dev: 500/500
+{
+  "categories": {
+    "irrelevance": {
+      "correct": 0,
+      "total": 100,
+      "accuracy": 0.0
+    },
+    "multiple": {
+      "correct": 2,
+      "total": 80,
+      "accuracy": 0.025
+    },
+    "parallel": {
+      "correct": 17,
+      "total": 80,
+      "accuracy": 0.2125
+    },
+    "parallel_multiple": {
+      "correct": 5,
+      "total": 80,
+      "accuracy": 0.0625
+    },
+    "simple": {
+      "correct": 10,
+      "total": 160,
+      "accuracy": 0.0625
+    }
+  },
+  "total": {
+    "correct": 34,
+    "total": 500,
+    "accuracy": 0.068
+  },
+  "error_tags": {
+    "arguments": 30,
+    "call_count": 53,
+    "format": 379,
+    "invalid_call_schema": 5,
+    "invalid_json": 4,
+    "no_call_decision": 5,
+    "not_array_prefix": 370,
+    "tool_name": 4
+  },
+  "error_tag_policy": "multi-label; counts may overlap"
+}

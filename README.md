@@ -30,7 +30,7 @@
 
 ## 在 GitHub 怎么接手
 
-点姓名进入自己的任务单。到交接节点时，在任务单里留一句“做完了什么、结果在哪、下一位拿它做什么”，附上对应的代码变更（PR）或结果位置。原始题目、答案和大模型文件留在组内，公开仓库放脚本、配置、汇总和复现说明。
+点姓名进入自己的任务单。到交接节点时，在任务单里留一句“做完了什么、结果在哪、下一位拿它做什么”，附上对应的代码变更（PR）或结果位置。按 2026-12-10 的交接要求，所有项目资料通过本仓库交付：代码、题目、答案、逐题输出、配置和日志提交 Git；大模型等超大文件上传本仓库 Releases，并提交下载入口与 SHA256。详见 [资料目录与验收](docs/materials.md)。
 
 ## lwx 评测入口
 
@@ -38,4 +38,4 @@
 
 当前 Base dev：**34/500（6.80%）**。五类统计与校验见 [汇总](reports/base-v1/dev-summary.json)、[复现信息](reports/base-v1/dev-provenance.json)；[给 hyw/lqr 的交接说明](docs/lwx-handoff.md)。
 
-`python3 -m unittest discover -s tests -v` 可运行无需模型的测试，`python3 -m evaluation --help` 查看入口。课程 dev 与提示已接入，两轮微调模型仍待交付；成绩见评测报告，逐题文件保留在被 Git 忽略的 `results/` 中。
+`python3 -m unittest discover -s tests -v` 可运行无需模型的测试，`python3 -m evaluation --help` 查看入口。课程 dev 与提示已接入，两轮微调模型仍待交付；成绩见评测报告，逐题文件已随仓库提供，位于 `results/`。缺失的原交接包也已补入 `private/handoff/`，文件名沿用历史约定。

@@ -31,7 +31,7 @@ Base dev 五类结果（2026-12-09）：
 
 386 题在 EOS 停止，114 题达到 512 新 token 上限；达到长度上限本身不是额外的判错条件，仍按首个完整数组判定。正式 dev 耗时 480.79 秒，包含模型加载。此前 Quick100 为 6/100（6.00%），仅用于调试，不计入 dev 分母或总分。
 
-完整成绩见 [dev-summary.json](../reports/base-v1/dev-summary.json)，环境、源码与文件校验值见 [dev-provenance.json](../reports/base-v1/dev-provenance.json)。私有逐题文件为 `results/base-v1/dev/records.jsonl`，SHA256：`e23286aeb5a1e5f30f9a7c6082a9ee67c64fd15c785748b9b8571d326f3f5334`。500 条记录已逐条重算评分、核对输入与新生成 token 的解码；重建汇总与原汇总逐字节一致。
+完整成绩见 [dev-summary.json](../reports/base-v1/dev-summary.json)，环境、源码与文件校验值见 [dev-provenance.json](../reports/base-v1/dev-provenance.json)。仓库内逐题文件为 `results/base-v1/dev/records.jsonl`，SHA256：`e23286aeb5a1e5f30f9a7c6082a9ee67c64fd15c785748b9b8571d326f3f5334`。500 条记录已逐条重算评分、核对输入与新生成 token 的解码；重建汇总与原汇总逐字节一致。
 
 ## 可复现信息和局限
 
@@ -39,6 +39,6 @@ Base/tokenizer 固定为 `Qwen/Qwen2.5-0.5B` 的 `060db6499f32faf8b98477b0a26969
 
 运行环境：单张 NVIDIA GeForce RTX 4090，Python 3.13.11，PyTorch 2.11.0，Transformers 4.57.3，PEFT 0.18.0，tokenizers 0.22.2，Accelerate 1.12.0。为每题选取一组允许的参考值构成合法输出，最长 191 token，低于生成上限。
 
-36 项自动测试通过，包含真实 `simple_363` 的 lwx 正反例回归，以及随机小模型/非零 LoRA 重载测试；后者分别在 CPU、CUDA/BF16 上验证。hyw 独立复核仍待完成，实际两轮适配器尚未交付。原始 test 未读取或评测。人工判例与随机小模型仅验证实现；改变提示、别名、参数等价、解码或长度的附加实验应单列，不混入主实验。
+36 项自动测试通过，包含真实 `simple_363` 的 lwx 正反例回归，以及随机小模型/非零 LoRA 重载测试；后者分别在 CPU、CUDA/BF16 上验证。hyw 独立复核仍待完成，实际两轮适配器尚未交付。test 现已按交接要求归档到仓库，尚未进行模型评测，也未用于调参或改数。人工判例与随机小模型仅验证实现；改变提示、别名、参数等价、解码或长度的附加实验应单列，不混入主实验。
 
 本部分代码与文档由 Codex 辅助实现，成绩取自本地真实 Base 推理。当前源码以内容 SHA256 记录；运行时工作区未提交，不能仅凭 manifest 的 Git HEAD 复现未提交代码。
