@@ -1,0 +1,43 @@
+test_do_not_silently_flatten_multi_turn (test_course_adapter.CourseAdapterTests.test_do_not_silently_flatten_multi_turn) ... ok
+test_only_unique_bare_reference_names_can_align (test_course_adapter.CourseAdapterTests.test_only_unique_bare_reference_names_can_align) ... ok
+test_preserve_request_tools_candidates_and_duplicate_calls (test_course_adapter.CourseAdapterTests.test_preserve_request_tools_candidates_and_duplicate_calls) ... ok
+test_actual_simple_363 (test_course_regression.CourseRegression.test_actual_simple_363) ... ok
+test_final_rejects_changed_test_file (test_freeze.FreezeTests.test_final_rejects_changed_test_file) ... ok
+test_final_runs_three_models_once (test_freeze.FreezeTests.test_final_runs_three_models_once) ... ok
+test_freeze_and_final_reject_modified_prompt (test_freeze.FreezeTests.test_freeze_and_final_reject_modified_prompt) ... ok
+test_freeze_rejects_different_dev (test_freeze.FreezeTests.test_freeze_rejects_different_dev) ... ok
+test_freeze_rejects_different_protocol (test_freeze.FreezeTests.test_freeze_rejects_different_protocol) ... ok
+test_base_and_adapter_use_same_generation_entry (test_hf_integration.HFIntegration.test_base_and_adapter_use_same_generation_entry) ... ok
+test_batch_padding_after_eos_is_not_part_of_output (test_pipeline.BoundaryTests.test_batch_padding_after_eos_is_not_part_of_output) ... ok
+test_nonterminal_special_tokens_are_preserved (test_pipeline.BoundaryTests.test_nonterminal_special_tokens_are_preserved) ... ok
+test_only_new_tokens_are_scored (test_pipeline.BoundaryTests.test_only_new_tokens_are_scored) ... ok
+test_substitution_does_not_reinterpret_user_text_or_json_braces (test_pipeline.BoundaryTests.test_substitution_does_not_reinterpret_user_text_or_json_braces) ... ok
+test_alias_cannot_shadow_a_real_tool (test_pipeline.DatasetTests.test_alias_cannot_shadow_a_real_tool) ... ok
+test_answers_are_joined_by_id (test_pipeline.DatasetTests.test_answers_are_joined_by_id) ... ok
+test_duplicate_and_missing_ids_fail (test_pipeline.DatasetTests.test_duplicate_and_missing_ids_fail) ... ok
+test_quick_selection_must_be_unique_subset (test_pipeline.DatasetTests.test_quick_selection_must_be_unique_subset) ... ok
+test_summary_keeps_format_failures_and_rejects_duplicates (test_pipeline.DatasetTests.test_summary_keeps_format_failures_and_rejects_duplicates) ... ok
+test_dev_cannot_silently_run_fewer_questions (test_pipeline.RunTests.test_dev_cannot_silently_run_fewer_questions) ... ok
+test_incomplete_freeze_is_rejected (test_pipeline.RunTests.test_incomplete_freeze_is_rejected) ... ok
+test_run_records_and_summary_can_be_verified (test_pipeline.RunTests.test_run_records_and_summary_can_be_verified) ... base smoke: 1/2
+base smoke: 2/2
+ok
+test_calls_can_reorder (test_scoring.MatchingTests.test_calls_can_reorder) ... ok
+test_candidates_compare_whole_values (test_scoring.MatchingTests.test_candidates_compare_whole_values) ... ok
+test_duplicate_multiplicity (test_scoring.MatchingTests.test_duplicate_multiplicity) ... ok
+test_empty_call_decision (test_scoring.MatchingTests.test_empty_call_decision) ... ok
+test_extra_argument_is_wrong (test_scoring.MatchingTests.test_extra_argument_is_wrong) ... ok
+test_json_type_equivalence (test_scoring.MatchingTests.test_json_type_equivalence) ... ok
+test_namespaces_are_not_stripped (test_scoring.MatchingTests.test_namespaces_are_not_stripped) ... ok
+test_optional_omission_requires_empty_string_candidate (test_scoring.MatchingTests.test_optional_omission_requires_empty_string_candidate) ... ok
+test_overlapping_candidates_require_augmenting_path (test_scoring.MatchingTests.test_overlapping_candidates_require_augmenting_path) ... ok
+test_wrong_name_and_arguments_tags (test_scoring.MatchingTests.test_wrong_name_and_arguments_tags) ... ok
+test_call_schema (test_scoring.ParsingTests.test_call_schema) ... ok
+test_first_array_only (test_scoring.ParsingTests.test_first_array_only) ... ok
+test_invalid_outputs_are_not_repaired (test_scoring.ParsingTests.test_invalid_outputs_are_not_repaired) ... ok
+test_nested_arrays_and_brackets_in_strings (test_scoring.ParsingTests.test_nested_arrays_and_brackets_in_strings) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 3.540s
+
+OK

@@ -1,0 +1,23 @@
+{
+  "protocol": "configs/protocol.json",
+  "models": {
+    "base": {
+      "spec": "configs/base.json",
+      "dev_run": "results/base-v1/dev"
+    },
+    "stage2": {
+      "spec": "configs/stage2.json",
+      "dev_run": "results/stage2-v1/dev"
+    },
+    "stage3": {
+      "spec": "configs/stage3.json",
+      "dev_run": "results/stage3-v1/dev"
+    }
+  },
+  "test_questions": "作业二_学生发放包/benchmark/test_questions.jsonl",
+  "test_answers": "作业二_学生发放包/benchmark/test_answers.jsonl",
+  "test_format": "course",
+  "hyw_review": "",
+  "lqr_review": "",
+  "simple_363_review": ""
+}

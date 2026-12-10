@@ -1,0 +1,21 @@
+{
+  "split": "dev",
+  "category_counts": {
+    "simple": 160,
+    "multiple": 80,
+    "parallel": 80,
+    "parallel_multiple": 80,
+    "irrelevance": 100
+  },
+  "source_questions_sha256": "a92df6ffeef283d3a5d1655e0b9daad6ecb2889e6ccef42fe1edf90ebb1ab550",
+  "source_answers_sha256": "8e500a891061b5678c68effdbf921c5e65622a125df15841832211058df3d00b",
+  "questions_sha256": "909e79801b1fed6c07fcf63441ac248e0af864b37926ab4fb97620529e70936c",
+  "answers_sha256": "8be4650f3755a7117bf825e954fcf441c75530aa617afac9ec9fc6361514b4d1",
+  "name_aliases": {
+    "simple_363": {
+      "find_closest": "restaurant_search.find_closest"
+    }
+  },
+  "name_aliases_source": "course assignment page 4",
+  "quick100_source_sha256": "5d237123c308c27ce23dd5d7cc939c5e048d51eb14a15ddcd1c671d225437786"
+}

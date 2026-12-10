@@ -1,0 +1,8 @@
+# Keep archived material bytes and SHA256 stable even with core.autocrlf enabled.
+artifacts/base/model/** -text
+results/** -text
+private/course-dev/** -text
+private/handoff/** -text
+private/*.json -text
+private/*.log -text
+作业二_学生发放包/** -text
