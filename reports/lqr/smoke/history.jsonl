@@ -1,0 +1,1 @@
+{"step": 1, "epoch": 1, "examples": 8, "tokens": 298, "lr": 0.0002, "loss": 0.889270014410851, "grad_norm": 2.918247699737549, "validation_loss": 1.1303282802544752, "elapsed_s": 1.6829918175935745}

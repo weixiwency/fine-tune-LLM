@@ -1,5 +1,9 @@
 # 仓库资料目录与验收
 
+## lqr 阶段二训练交接
+
+[训练与加载说明](lqr-training.md)包含两版模型和调试适配器的下载、校验及 dev 命令。[训练记录](../reports/lqr/)含实际配置、每步损失、样本、版本及重载证据。[报告段落](lqr-report.md)给出选点、资源开销和限制。运行 `python scripts/prepare_lqr.py --with-smoke` 从 [lqr-stage2-v1 Release](https://github.com/weixiwency/fine-tune-LLM/releases/tag/lqr-stage2-v1) 恢复权重。
+
 自 2026-12-10 起，按用户要求，所有项目资料通过本仓库交接。此前“仅本机保存、组内另传”的规则已替换。`private/` 仅沿用旧路径名称，下表中的文件现在均为 Git 跟踪文件。
 
 ## hyw 立即可用

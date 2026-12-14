@@ -6,3 +6,9 @@ private/handoff/** -text
 private/*.json -text
 private/*.log -text
 作业二_学生发放包/** -text
+reports/lqr/** -text
+models/** -text
+configs/stage2.json -text
+configs/stage2-half.json -text
+configs/smoke.json -text
+configs/training.json text eol=lf

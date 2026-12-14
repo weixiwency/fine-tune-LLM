@@ -1,0 +1,12 @@
+{
+  "steps": 250,
+  "supervised_tokens_seen": 83010,
+  "train_loss": 0.33466354414233673,
+  "best_step": 250,
+  "best_validation_loss": 0.2968966811651366,
+  "selection": "earliest minimum validation token NLL",
+  "order_sha256": "b71e1916790253944d9532d93c9225c26d4ca12491ede72a297c1c668340c23a",
+  "elapsed_s": 96.92925816681236,
+  "peak_cuda_allocated_mib": 14360.95556640625,
+  "peak_cuda_reserved_mib": 22928.0
+}

@@ -1,0 +1,13 @@
+{
+  "configs/stage2-half.json": "b3997ff34283cc64daf036af27ecf36614fb3f1f65170dc297da22ab8111ad8e",
+  "models/stage2-half/README.md": "5c0383c339f4518a06084b2c74a4e4363bf89be15691f94713b27b55ded73152",
+  "models/stage2-half/adapter_config.json": "1d4ccb8bb93a6a85ff251d0758cd35adedfcc214506c171b35ec54536050a484",
+  "models/stage2-half/adapter_model.safetensors": "bcef2f89581c46c8c9ba5e22ca90cd13f2814c319cd0deb07864569c8a58cbd6",
+  "reports/lqr/stage2-half/config.json": "e66d2e1ae11a5e34284e9691171465bc15f95f6fcff74dded6d0b5ab15bf8b5d",
+  "reports/lqr/stage2-half/data.json": "069e7566ed1a0f1feee8036657e4fac2525011b8f609feec494233764c7bd3d2",
+  "reports/lqr/stage2-half/environment.json": "bc31b765755293468612b6f6a16690096bd9b6117fd77b242d7e94469d80d893",
+  "reports/lqr/stage2-half/history.jsonl": "f051c77edda3c0779984051beb8e4eaad0f185dfe16941c0d14d60a9ff4b130b",
+  "reports/lqr/stage2-half/reload.json": "c678d59adb726bf8ee3a0e505123eb2623f087502287fbdc0fa0a755a9f5caee",
+  "reports/lqr/stage2-half/sample.json": "d2aeb63c8e04a30039c14e31182ee7a44bf805e6d9706d81d58b1f3161f1e0b1",
+  "reports/lqr/stage2-half/summary.json": "7905e43f69ff04c98b24d2cdc8b2ea5211b33e3ba028c08a2355c56e7035c1e9"
+}

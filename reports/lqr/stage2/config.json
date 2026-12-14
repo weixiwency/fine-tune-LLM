@@ -1,0 +1,36 @@
+{
+  "run": "stage2",
+  "id": "stage2",
+  "base": {
+    "stage": "base",
+    "base": "Qwen/Qwen2.5-0.5B",
+    "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+  },
+  "device": "cuda",
+  "train_rows": 2000,
+  "validation_rows": 200,
+  "protocol_sha256": "fa806c2f4affe9693e98941b6f7a7816233cb2058635a856495f50e1d38d6622",
+  "training": {
+    "seed": 42,
+    "max_length": 4096,
+    "epochs": 1,
+    "effective_batch": 8,
+    "micro_batch": 4,
+    "eval_every_steps": 125,
+    "optimizer": "AdamW",
+    "weight_decay": 0.0,
+    "max_grad_norm": 1.0,
+    "learning_rate": 0.0002,
+    "schedule": "constant",
+    "lora": {
+      "r": 8,
+      "lora_alpha": 16,
+      "lora_dropout": 0.0,
+      "target_modules": [
+        "q_proj",
+        "v_proj"
+      ],
+      "bias": "none"
+    }
+  }
+}
