@@ -101,8 +101,8 @@
     },
     {
       "path": "reports/lwx-stage2-v1/analysis/base-to-stage2.csv",
-      "bytes": 51423,
-      "sha256": "021e05679a2479bfea81865b204da0c3edf6bcc4ba171985319e9bb9847f2707"
+      "bytes": 50922,
+      "sha256": "01095a24460876472d37607a7420a80e3bd1cb2f1f124bba463e233b136a2bed"
     },
     {
       "path": "reports/lwx-stage2-v1/analysis/base-to-stage2.json",
@@ -131,8 +131,8 @@
     },
     {
       "path": "reports/lwx-stage2-v1/analysis/stage2-to-half.csv",
-      "bytes": 45669,
-      "sha256": "1dba2cff32bb798b811c6e81ef97956b9aa554bdcb8a5335a1c94d5bda1685c1"
+      "bytes": 45168,
+      "sha256": "91553091ac28ba913e3090b71d7729ff2de70d62b8099c403350e73f1f7985b8"
     },
     {
       "path": "reports/lwx-stage2-v1/analysis/stage2-to-half.json",
@@ -226,8 +226,8 @@
     },
     {
       "path": "scripts/stage2_analysis.py",
-      "bytes": 12593,
-      "sha256": "be27a3495532cab269201a26ee639480f36d5050c90da12e65ee0dc0972b7f71"
+      "bytes": 12614,
+      "sha256": "c3ff34c47fa404323d48c6814cb7d1a45cc0ca80a8b7ed0d15310c2243053845"
     },
     {
       "path": "tests/test_stage2_analysis.py",

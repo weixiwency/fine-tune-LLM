@@ -117,7 +117,7 @@ def write_comparison(output, name, before, after):
     rows = result.pop("rows")
     write_json(output / f"{name}.json", result)
     with (output / f"{name}.csv").open("x", encoding="utf-8", newline="") as stream:
-        writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
+        writer = csv.DictWriter(stream, fieldnames=list(rows[0]), lineterminator="\n")
         writer.writeheader()
         for row in rows:
             writer.writerow({k: ";".join(v) if isinstance(v, list) else v for k, v in row.items()})
