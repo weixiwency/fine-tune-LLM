@@ -12,7 +12,7 @@
 
 ## 如何复核
 
-在解压后的仓库根目录运行，推荐 Python 3.12。Git 用户请在新检出时使用 `git clone -c core.autocrlf=false -b hyw/issue-3-final-report https://github.com/weixiwency/fine-tune-LLM.git`，避免改变历史材料字节。以下命令不会执行推理或改变冻结锁。
+在解压后的仓库根目录运行，推荐 Python 3.12。请直接使用本压缩包中的文件复核，保留原始换行。以下命令不会执行推理或改变冻结锁。
 
 ```bash
 python scripts/prepare_materials.py --verify-only
@@ -53,11 +53,20 @@ python -m evaluation verify results/repro-negative/dev
 
 其余 dev 运行分别替换模型配置和未使用的输出目录。原始基座为 configs/base.json。正式运行使用固定模型 revision；具体硬件和版本见报告第 8 页及各次 manifest。不同硬件下不承诺重新训练后每个 token 相同。
 
-## hyw 的验收结论
+## 复核结果与报告说明
 
 1. 学习率减半仅净增 1/500（20 题改善、19 题退化）。对照模型不进入 test。
 2. 主组比同源正例消融组多对 61/500。无需调用题新增正确 66，其中原先误用候选 47、出现候选外工具 10、格式错误 9。合法误调用由 91 降至 34，两个登记条件均满足。其余四类 18 题改善、23 题退化。两道误拒中只有 multiple_153 造成新增失分。监督量不同且仅单种子，结论限于本次配对方案。
 3. [细分结果](reports/hyw/stage3-v1/evidence.json)中，matched 按两种对照分别给出改对来源、退化原因和题号，parallel 区分少调、多调、参数、工具名和格式。主组两类并行答对 61/160，消融组 62/160。次数错的 40 题中 34 题少调，尚无证据说明本次负样本专门改善了并行能力。
-4. lwx 请核对报告第 2、4、7、8 页的协议、病例与冻结过程；lqr 请核对第 3、5、6 页的四次训练、资源和监督量。报告署名沿用 lwx、lqr、hyw。组员核对后由小组自行提交课程平台。
+4. 报告由罗唯溪、吕琦融、黄意雯署名。第 5–7 页分别为学习率对照、配对消融和细粒度误差分析。图 1 依据参考答案中的调用次数分组，相关计算见报告脚本的 by_length 函数。本次修订只调整报告及提交说明，沿用原有的逐题预测和评分协议。
 
-重新排版可运行 `python scripts/hyw_report.py --output 新报告.pdf`。使用 ReportLab 4.4.9 和系统微软雅黑常规 / 粗体，可用 --regular 和 --bold 指定本地字库。报告表述和案例针对固定快照，脚本不适用于未经重新核对的新实验。
+## 生成报告
+
+在本包根目录运行下列命令。脚本使用 ReportLab 4.4.9 及 Windows 系统字体宋体、微软雅黑粗体、Times New Roman 常规与粗体。其他系统可通过 --regular、--bold、--roman 和 --romanbold 提供对应字体文件。请使用尚不存在的输出路径。
+
+```bash
+python -m pip install reportlab==4.4.9
+python scripts/hyw_report.py --output Project2-check.pdf
+```
+
+报告脚本针对随附的实验快照排版，使用 evidence.json 和诊断集逐题结果核算表格和分组统计。更换实验后须另行复核分析文字。

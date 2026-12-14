@@ -7,8 +7,8 @@
   "files": [
     {
       "path": "SUBMISSION.md",
-      "bytes": 6352,
-      "sha256": "14dec8f7aa005c60ea246c99cf38ea4c7bc850bf2a3e6c47b6f3c166697fa9d2"
+      "bytes": 6639,
+      "sha256": "f1eeb3994b2caf0e8dac79be79014be05d35fbf9f74a7a0aa2705c1e410c4a6d"
     },
     {
       "path": "reports/hyw/stage3-v1/.gitattributes",
@@ -17,8 +17,8 @@
     },
     {
       "path": "reports/hyw/stage3-v1/Project2.pdf",
-      "bytes": 420989,
-      "sha256": "bf070df6828dd3ccbccfd8fa9d243da427e4f1b0ae8d04cab86299d0b7d0d5d9"
+      "bytes": 401276,
+      "sha256": "4faa86e4d9363d45b2b823c63dfb537662f1ade757c2f6a23613a988ed8911ec"
     },
     {
       "path": "reports/hyw/stage3-v1/evidence.json",
@@ -32,8 +32,8 @@
     },
     {
       "path": "scripts/hyw_report.py",
-      "bytes": 24672,
-      "sha256": "4f820a4ba814a374714dd4e533b43bef8f13d43bf8b83d05e20a8453b6715cda"
+      "bytes": 28370,
+      "sha256": "55a771885cb561371949488f058b082e34263a9f4d7764cdd86aa8e72025f881"
     },
     {
       "path": "scripts/validate_and_audit.py",
