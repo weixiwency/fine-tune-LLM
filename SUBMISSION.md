@@ -2,7 +2,9 @@
 
 [八页实验报告 PDF](reports/hyw/stage3-v1/Project2.pdf) · [独立复核统计和题号](reports/hyw/stage3-v1/evidence.json) · [最终交付校验清单](reports/hyw/stage3-v1/materials.json)
 
-本版接续 [PR #9 的 d7ca4d2](https://github.com/weixiwency/fine-tune-LLM/pull/9)，已包含四次训练、五版 dev 及冻结后三版 test。早期 README 和 PROJECT_STATUS 等文件由历史清单绑定，原样保留。当前以本页为准。模型权重通过本仓库 Releases 按需恢复，离线重评分不需要权重、GPU 或网络。
+lwx 已完成第 2、4、7、8 页复核，见[复核记录与勘误](reports/lwx-final-review-v1/README.md)。旧数据审计未展开嵌套题文，误报 dev/test 有 1 个相同请求；现已修正解析并重算为 **0 个**，PDF 与生成脚本同步修正。训练侧与评测侧的精确请求交集也重新核验为 0；所有模型成绩、逐题输出及冻结记录保持不变。
+
+本版接续 [PR #9 的 d7ca4d2](https://github.com/weixiwency/fine-tune-LLM/pull/9)，已包含四次训练、五版 dev 及冻结后三版 test。早期 README 等文件由历史清单绑定，原样保留。提交材料以本页为准，成员复核进度见可更新的 [PROJECT_STATUS.md](PROJECT_STATUS.md)。模型权重通过本仓库 Releases 按需恢复，离线重评分不需要权重、GPU 或网络。
 
 | 主实验 | dev /500 | test /750 |
 |---|---:|---:|
@@ -18,10 +20,11 @@
 python scripts/prepare_materials.py --verify-only
 python scripts/hyw_stage3.py --quick
 python scripts/hyw_final.py
+python scripts/lwx_final_review.py
 python -m unittest discover -s tests -v
 ```
 
-第三条核对上游五份清单，按原提示与评分器重算 5×500 + 3×750 条记录，核验同题输入、模型绑定、训练监督量、原始 test 转换和中断前缀，最后逐字节核对 evidence.json。可用 `--output 新路径.json` 单独导出。不修改历史文件。Windows 和 Linux 均按原始冻结锁中的正斜杠路径及 LF 序列化比较，避免历史 Linux 脚本中的本机路径和换行差异。普通单测按依赖、实际判例环境变量和 GPU 条件跳过部分测试。
+第三条核对上游五份清单，按原提示与评分器重算 5×500 + 3×750 条记录，核验同题输入、模型绑定、训练监督量、原始 test 转换和中断前缀，最后逐字节核对 evidence.json。可用 `--output 新路径.json` 单独导出。第四条绑定修订 PDF 的 SHA256，从原始材料核对 lwx 负责页的结论及本轮交付清单。不修改历史文件。Windows 和 Linux 均按原始冻结锁中的正斜杠路径及 LF 序列化比较，避免历史 Linux 脚本中的本机路径和换行差异。普通单测按依赖、实际判例环境变量和 GPU 条件跳过部分测试。
 
 如需复核全部 token 和样本生成过程，先安装 `tokenizers==0.22.2`（训练环境已包含）。以下最后两条要求新输出路径。
 
@@ -33,7 +36,7 @@ python -X utf8 scripts/validate_and_audit.py --project-root 作业二_学生发�
 python scripts/hyw_dev.py --stage3 --output private/paired-recheck.json
 ```
 
-第一条重新编码提示并解码每份生成 token。第二条从原始训练包重建数据，检查哈希、来源与编码。第三条仅解压训练池。第四条重建[第一轮数据审计](reports/hyw/data-audit/)，只做结构和泄漏检查。最后一条结果与 [PR #9 已有副本](reports/lwx-stage3-v1/analysis/hyw-comparison-rebuilt.json) 字节相同，SHA256 为 `a244c8bbdbfd439bb23af5473579d9d719f586b61c3ef1c384d9ab929a2f9cf1`。
+第一条重新编码提示并解码每份生成 token。第二条从原始训练包重建数据，检查哈希、来源与编码。第三条仅解压训练池。第四条重建[修正后的数据审计](reports/lwx-final-review-v1/data-audit/)，只做结构和精确请求重合检查；旧版审计保留作为历史快照，其 dev/test 重合数已由本次勘误替代。最后一条结果与 [PR #9 已有副本](reports/lwx-stage3-v1/analysis/hyw-comparison-rebuilt.json) 字节相同，SHA256 为 `a244c8bbdbfd439bb23af5473579d9d719f586b61c3ef1c384d9ab929a2f9cf1`。
 
 ## 实验复现与事实依据
 
@@ -58,7 +61,7 @@ python -m evaluation verify results/repro-negative/dev
 1. 学习率减半仅净增 1/500（20 题改善、19 题退化）。对照模型不进入 test。
 2. 主组比同源正例消融组多对 61/500。无需调用题新增正确 66，其中原先误用候选 47、出现候选外工具 10、格式错误 9。合法误调用由 91 降至 34，两个登记条件均满足。其余四类 18 题改善、23 题退化。两道误拒中只有 multiple_153 造成新增失分。监督量不同且仅单种子，结论限于本次配对方案。
 3. [细分结果](reports/hyw/stage3-v1/evidence.json)中，matched 按两种对照分别给出改对来源、退化原因和题号，parallel 区分少调、多调、参数、工具名和格式。主组两类并行答对 61/160，消融组 62/160。次数错的 40 题中 34 题少调，尚无证据说明本次负样本专门改善了并行能力。
-4. 报告由罗唯溪、吕琦融、黄意雯署名。第 5–7 页分别为学习率对照、配对消融和细粒度误差分析。图 1 依据参考答案中的调用次数分组，相关计算见报告脚本的 by_length 函数。本次修订只调整报告及提交说明，沿用原有的逐题预测和评分协议。
+4. 报告由罗唯溪、吕琦融、黄意雯署名。第 5–7 页分别为学习率对照、配对消融和细粒度误差分析。图 1 依据参考答案中的调用次数分组，相关计算见报告脚本的 by_length 函数。本次复核修正数据审计、报告及提交说明，沿用原有的逐题预测和评分协议。
 
 ## 生成报告
 

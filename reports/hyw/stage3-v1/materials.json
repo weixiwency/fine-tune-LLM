@@ -7,18 +7,18 @@
   "files": [
     {
       "path": "SUBMISSION.md",
-      "bytes": 6639,
-      "sha256": "f1eeb3994b2caf0e8dac79be79014be05d35fbf9f74a7a0aa2705c1e410c4a6d"
+      "bytes": 7371,
+      "sha256": "5677d29fa5cb826468d82edbcf05ffbc98ae8a2dd5a4cb4bd89384f99a929fb9"
     },
     {
       "path": "reports/hyw/stage3-v1/.gitattributes",
-      "bytes": 25,
-      "sha256": "7188bbdcc4afd9685045405400ad562c1e743cb147f2ca6ee3c6279c2e16e80d"
+      "bytes": 26,
+      "sha256": "67d51645673ccd2951b38e8bdc5624658c802522cb120ece6a3bb1eeb4fe840b"
     },
     {
       "path": "reports/hyw/stage3-v1/Project2.pdf",
-      "bytes": 401276,
-      "sha256": "4faa86e4d9363d45b2b823c63dfb537662f1ade757c2f6a23613a988ed8911ec"
+      "bytes": 448060,
+      "sha256": "c3bdaccad2e6b02ee9a4463d6aee33449bf892b0f637c07d62761d2297af0015"
     },
     {
       "path": "reports/hyw/stage3-v1/evidence.json",
@@ -33,12 +33,12 @@
     {
       "path": "scripts/hyw_report.py",
       "bytes": 28370,
-      "sha256": "55a771885cb561371949488f058b082e34263a9f4d7764cdd86aa8e72025f881"
+      "sha256": "c5b5adf8aeda4de21f42a77f3e5ceeeff49a84e3d06b70a87c4754f5d740ac4b"
     },
     {
       "path": "scripts/validate_and_audit.py",
-      "bytes": 24912,
-      "sha256": "c6c628a8f7852251cf04787631ff8ae410cf5f715e901aab9e8cd14bb440628d"
+      "bytes": 25452,
+      "sha256": "9f8e820442acef01a95b5f6e12bd2fd5c05b853d120e6b0e894429d0c435328d"
     },
     {
       "path": "tests/test_hyw_final.py",

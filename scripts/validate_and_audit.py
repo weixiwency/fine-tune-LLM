@@ -295,6 +295,20 @@ def category_from_id(item_id: str) -> str:
     return item_id.rsplit("_", 1)[0] if "_" in item_id else "unknown"
 
 
+def benchmark_request(question: Any) -> str:
+    """Read the course's single-turn [[user message]] structure; never hash blanks."""
+    if not isinstance(question, list) or len(question) != 1:
+        raise ValueError("expected exactly one question turn")
+    turn = question[0]
+    if not isinstance(turn, list) or len(turn) != 1 or not isinstance(turn[0], dict):
+        raise ValueError("expected exactly one message in the question turn")
+    message = turn[0]
+    content = message.get("content")
+    if message.get("role") != "user" or not isinstance(content, str) or not content.strip():
+        raise ValueError("expected a user message with nonempty text")
+    return content
+
+
 def audit_benchmark_split(
     split: str,
     questions_path: Path,
@@ -330,12 +344,11 @@ def audit_benchmark_split(
             if not isinstance(functions, list):
                 functions = [functions] if isinstance(functions, dict) else []
             tool_counts.append(len(functions))
-            question = obj.get("question")
-            if not isinstance(question, list):
-                issues.add(f"benchmark_{split}", line_no, item_id, "error", "bad_question_messages", "question is not a list")
+            try:
+                request = benchmark_request(obj.get("question"))
+            except ValueError as exc:
+                issues.add(f"benchmark_{split}", line_no, item_id, "error", "bad_question_messages", str(exc))
             else:
-                user_parts = [message.get("content", "") for message in question if isinstance(message, dict) and message.get("role") == "user"]
-                request = "\n".join(str(part) for part in user_parts)
                 request_hashes.add(hashlib.sha256(normalize_text(request).encode("utf-8")).hexdigest())
 
     seen_answer_ids: set[str] = set()
@@ -366,6 +379,7 @@ def audit_benchmark_split(
         "questions_path": str(questions_path),
         "answers_path": str(answers_path),
         "question_count": len(question_ids),
+        "unique_request_hashes": len(request_hashes),
         "answer_count": len(answer_ids),
         "duplicate_question_ids": duplicate_ids,
         "categories": dict(sorted(categories.items())),

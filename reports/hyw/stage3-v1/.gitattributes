@@ -1,2 +1,2 @@
 *.json -text
-*.pdf -text
+*.pdf binary
