@@ -1,0 +1,22 @@
+name: Stage3 and frozen final evidence
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Rescore four dev runs and verify the preregistered contrast
+        run: python scripts/stage3_analysis.py --output "$RUNNER_TEMP/stage3-analysis"
+      - name: Rescore all 2250 frozen test records without inference
+        run: >-
+          python scripts/final_test_audit.py audit --frozen configs/final-v1/frozen.json
+          --output "$RUNNER_TEMP/final-audit"
+      - name: Verify all delivery hashes and byte-identical rebuilt evidence
+        run: >-
+          python scripts/verify_stage3_delivery.py --analysis "$RUNNER_TEMP/stage3-analysis"
+          --final-audit "$RUNNER_TEMP/final-audit"

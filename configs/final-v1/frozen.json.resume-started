@@ -1,0 +1,7 @@
+{
+  "freeze_sha256": "6a18e167e38fc5237276925a2f2d7734ccafce46ecded5e3ab78de561976f208",
+  "preflight_sha256": "bcfb3e2a133262aafeab584f656c786da531fd22ad235faa03f0235b81f2777f",
+  "stage2_prefix_sha256": "a433ac3085f64bdf55ca3d7edc3df68e33fb5901f16cc724a4d3365a7906fa2f",
+  "saved_records": 384,
+  "started_at": "2026-12-14T08:18:34.375387+00:00"
+}

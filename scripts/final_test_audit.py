@@ -2,6 +2,7 @@
 
 import argparse
 from collections import Counter
+import hashlib
 from pathlib import Path
 import sys
 import tempfile
@@ -16,6 +17,42 @@ from scripts.stage2_analysis import audit_record, require
 from scripts.stage3_analysis import validate_comparable
 
 STAGES = ("base", "stage2", "stage3")
+
+
+def audit_recovery(frozen_path, directory):
+    marker_path = Path(str(frozen_path) + ".resume-started")
+    if not marker_path.exists():
+        require("recovery" not in read_json(directory / "stage2/test/manifest.json"), "Missing recovery lock")
+        return None
+    root = Path("reports/lwx-stage3-v1/interruption")
+    marker, checkpoint = read_json(marker_path), read_json(root / "checkpoint.json")
+    receipt, completion = read_json(root / "preflight.json"), read_json(root / "completion.json")
+    manifest = read_json(directory / "stage2/test/manifest.json")
+    require(marker["freeze_sha256"] == checkpoint["freeze_sha256"] == completion["freeze_sha256"] == sha256(frozen_path),
+            "Recovery freeze mismatch")
+    require(marker["preflight_sha256"] == sha256(root / "preflight.json"), "Recovery preflight changed")
+    require(receipt["checkpoint_sha256"] == sha256(root / "checkpoint.json"), "Recovery checkpoint changed")
+    require(sha256(root / "stage2-manifest-before.json") == checkpoint["stage2_manifest_sha256"], "Original partial manifest changed")
+    require(sha256("reports/lwx-stage3-v1/final-test.log") == checkpoint["original_log_sha256"], "Original run log changed")
+    require(read_json(str(frozen_path) + ".started") == checkpoint["original_lock"], "Original one-shot lock changed")
+    require(sha256(directory / "base/test/records.jsonl") == checkpoint["base_records_sha256"], "Completed Base was replaced")
+    data = (directory / "stage2/test/records.jsonl").read_bytes()
+    prefix = data[:checkpoint["stage2_prefix_bytes"]]
+    require(hashlib.sha256(prefix).hexdigest() == checkpoint["stage2_prefix_sha256"] == marker["stage2_prefix_sha256"],
+            "Saved stage2 prefix was replaced")
+    require(prefix.endswith(b"\n") and prefix.count(b"\n") == checkpoint["saved_records"] == marker["saved_records"],
+            "Recovery prefix length mismatch")
+    for key, value in marker.items():
+        require(manifest["recovery"][key] == value, "Stage2 recovery metadata mismatch")
+    require(manifest["runtime"] == read_json(root / "stage2-manifest-before.json")["runtime"], "Recovery runtime changed")
+    require(completion["preserved_base_records"] == 750 and completion["preserved_stage2_records"] == checkpoint["saved_records"]
+            and completion["new_stage2_records"] == 750 - checkpoint["saved_records"] and completion["new_stage3_records"] == 750,
+            "Recovery completion counts mismatch")
+    return {"audited_recovery": True, "preserved_base_records": 750,
+            "preserved_stage2_records": checkpoint["saved_records"],
+            "stage2_prefix_sha256": checkpoint["stage2_prefix_sha256"],
+            "new_stage2_records": completion["new_stage2_records"], "new_stage3_records": 750,
+            "original_lock_and_prefix_preserved": True}
 
 
 def check_plan(frozen):
@@ -81,6 +118,12 @@ def audit(frozen_path, frozen, directory, tokenizer, output):
         folder = directory / stage / "test"
         manifest = verify_run(folder)
         check_binding(manifest, frozen, stage, sha256(qpath), sha256(apath))
+        dev_name = "base-v1" if stage == "base" else stage
+        dev = read_json(f"results/{dev_name}/dev/manifest.json")
+        for field in ("versions", "python", "cuda", "generation_config", "tokenizer_class",
+                      "device", "batch_size", "gpu", "active_adapters"):
+            require(manifest["runtime"][field] == dev["runtime"][field],
+                    f"{stage}: test runtime differs from frozen dev: {field}")
         reference = manifest if reference is None else reference
         validate_comparable("base-v1" if stage == "base" else stage, manifest, reference)
         rows = read_jsonl(folder / "records.jsonl")
@@ -94,8 +137,10 @@ def audit(frozen_path, frozen, directory, tokenizer, output):
                            "boundary_checks": len(rows), "tokenizer_checks": len(rows) if tokenizer else 0,
                            "stop_counts": dict(sorted(Counter(row["stop_reason"] for row in rows).items()))}
     require(summary == read_json(directory / "test_summary.json"), "Combined test summary mismatch")
+    recovery = audit_recovery(frozen_path, directory)
     output.mkdir(parents=True, exist_ok=False)
-    write_json(output / "audit.json", {"freeze_sha256": sha256(frozen_path), "models": evidence})
+    write_json(output / "audit.json", {"freeze_sha256": sha256(frozen_path), "models": evidence,
+                                      "recovery": recovery})
     for stage in STAGES:
         write_json(output / f"{stage}-rebuilt-summary.json", summary[stage])
         require((output / f"{stage}-rebuilt-summary.json").read_bytes() ==
