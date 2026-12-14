@@ -1,0 +1,13 @@
+{
+  "configs/stage3.json": "4b982e3b17076f19d04e9fc444c56755d50f3a81fb4325941c36fca77b4249eb",
+  "models/stage3/README.md": "5c0383c339f4518a06084b2c74a4e4363bf89be15691f94713b27b55ded73152",
+  "models/stage3/adapter_config.json": "1d4ccb8bb93a6a85ff251d0758cd35adedfcc214506c171b35ec54536050a484",
+  "models/stage3/adapter_model.safetensors": "727b1265e49c3497a77364680723348a71128869a9605c39e4d3da1f13c46da0",
+  "reports/lqr/stage3/config.json": "3f6884e5d27f9f04ef9b8a7bcfb42adede6a2734cc8ca1271fad17407497fb17",
+  "reports/lqr/stage3/data.json": "48fa3cdbed247e1d2aaff37e212949e5e2b4a19f3058da040ff6d04b4436f5c9",
+  "reports/lqr/stage3/environment.json": "bc31b765755293468612b6f6a16690096bd9b6117fd77b242d7e94469d80d893",
+  "reports/lqr/stage3/history.jsonl": "8b143f71632f1aa5eb5daba477c7b52ef18a7feb788a4f17d2bbb92144b882cb",
+  "reports/lqr/stage3/reload.json": "fdc7c0a14217b25a04863db142de4050fb1d0ee921418040be9cc4a2214a7abe",
+  "reports/lqr/stage3/sample.json": "d2aeb63c8e04a30039c14e31182ee7a44bf805e6d9706d81d58b1f3161f1e0b1",
+  "reports/lqr/stage3/summary.json": "e27de84a95df35149be90ab0f6c73011ed7ca2d9dbc725ba4be4722dd97e8bf4"
+}

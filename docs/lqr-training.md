@@ -1,5 +1,7 @@
 # 2 号 lqr｜训练与复现
 
+第三阶段的两个适配器、材料清单、训练证据和交接命令见[第三阶段交接说明](lqr-stage3.md)。本页前两节保留阶段二的复现步骤。
+
 阶段二主模型为 `stage2`，减半学习率对照为 `stage2-half`。两者均已完成训练和独立进程可用的适配器保存，并通过 lwx 的 HFGenerator 重载。先评主模型。对照仅用于 dev，不能进入最终三模型测试。阶段三等待 hyw 的数据交付。
 
 ## 直接加载已训练模型
@@ -56,13 +58,15 @@ python -m unittest discover -s tests -v
 
 ### 阶段三入口
 
-等 hyw 对照首次微调的 dev 错例并给出假设、逐行来源清单、构建命令和文件哈希。在仓库根目录重建两版数据。每版提交独立 JSON 交接文件，字段 `run` 取 stage3 或 stage3-ablation，`hypothesis` 为假设，`rebuild` 为实际重建命令，`source_manifest` 与 `source_sha256` 为逐行来源清单的相对路径及哈希，`data`、`sha256`、`rows` 为重建 JSONL 路径、哈希与行数。脚本只检查和读取，不执行交接文件中的命令。人工核对来源不含评测集后，优先主模型。
+使用 hyw [PR #7 的交接材料](hyw-stage2-handoff.md)，在仓库根目录重建两版数据。交接 JSON 指定假设、重建命令、逐行来源清单及其哈希、训练文件及其哈希和行数。训练脚本只检查和读取，不执行交接文件中的命令。复训要用新 ID，以免覆盖发布的记录。
 
 ```bash
-python -m training stage3 --handoff configs/hyw-main.json
-python -m training stage3-ablation --handoff configs/hyw-ablation.json
+python scripts/hyw_stage3.py
+python -m training.check_added
+python -m training stage3 --handoff configs/hyw-main.json --id stage3-repro
+python -m training stage3-ablation --handoff configs/hyw-ablation.json --id stage3-ablation-repro
 ```
 
-两版自动继承主训练配置。对比每次 data.json 的长度与监督量、summary.json 的实际步数和开销。验证集不改。若任一序列超长程序直接终止，需记录处理方式后再重跑。当前没有阶段三交接文件或结果。
+两版自动继承主训练配置。对比每次 data.json 的长度与监督量、summary.json 的实际步数和开销。验证集不改。若任一序列超长程序直接终止，需记录处理方式后再重跑。
 
 [报告训练段落](lqr-report.md) · [运行日志和版本](../reports/lqr/logs/) · [任务单 #2](https://github.com/weixiwency/fine-tune-LLM/issues/2)

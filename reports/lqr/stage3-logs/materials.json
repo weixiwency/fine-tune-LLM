@@ -1,0 +1,202 @@
+{
+  "owner": "lqr",
+  "issue": 2,
+  "base_pr": 7,
+  "base_commit": "82871fa27c3b92e82cd358fa69f2190c6cd55809",
+  "files": [
+    {
+      "path": "configs/stage3-ablation.json",
+      "bytes": 152,
+      "sha256": "895e6987af0e97365e9d58d220193d46fb6282d73ec0e34792bd557a3a111764"
+    },
+    {
+      "path": "configs/stage3.json",
+      "bytes": 143,
+      "sha256": "4b982e3b17076f19d04e9fc444c56755d50f3a81fb4325941c36fca77b4249eb"
+    },
+    {
+      "path": "docs/lqr-report.md",
+      "bytes": 7566,
+      "sha256": "cbb40357051fb53e957252dad5b68dbce82833beb656cfcd26d4136691fa80d9"
+    },
+    {
+      "path": "docs/lqr-stage3.md",
+      "bytes": 3812,
+      "sha256": "728df06d66f7dc8c5471afc842475ee57aee616e3de9cfaf13ae4ad8f436187e"
+    },
+    {
+      "path": "docs/lqr-training.md",
+      "bytes": 4680,
+      "sha256": "77785e5b1ed593139583886eb107777fd0c5b18a40b6d4dc54fafc8d1f81f46e"
+    },
+    {
+      "path": "models/stage3-ablation/README.md",
+      "bytes": 5191,
+      "sha256": "5c0383c339f4518a06084b2c74a4e4363bf89be15691f94713b27b55ded73152"
+    },
+    {
+      "path": "models/stage3-ablation/adapter_config.json",
+      "bytes": 1007,
+      "sha256": "1ac93e6f6e5b834c203654b6bc25ef81c7ce2f5d88697e0ea58df5cf1392b05e"
+    },
+    {
+      "path": "models/stage3/README.md",
+      "bytes": 5191,
+      "sha256": "5c0383c339f4518a06084b2c74a4e4363bf89be15691f94713b27b55ded73152"
+    },
+    {
+      "path": "models/stage3/adapter_config.json",
+      "bytes": 1007,
+      "sha256": "1d4ccb8bb93a6a85ff251d0758cd35adedfcc214506c171b35ec54536050a484"
+    },
+    {
+      "path": "reports/lqr/stage3-ablation/config.json",
+      "bytes": 810,
+      "sha256": "b70233d73325e965336c0cefe29f304a1f8ba59128ee6295839a1b00d5537227"
+    },
+    {
+      "path": "reports/lqr/stage3-ablation/data.json",
+      "bytes": 2070,
+      "sha256": "d85465060830f24572ab6c97a69d570fb7c3a8f31e3eb66e44b9fa79824df1bd"
+    },
+    {
+      "path": "reports/lqr/stage3-ablation/environment.json",
+      "bytes": 506,
+      "sha256": "bc31b765755293468612b6f6a16690096bd9b6117fd77b242d7e94469d80d893"
+    },
+    {
+      "path": "reports/lqr/stage3-ablation/history.jsonl",
+      "bytes": 49077,
+      "sha256": "152621c7fab13c1bcbe18f73a0401e7f5a8bd4c7fa1674159beb6f1149ea840f"
+    },
+    {
+      "path": "reports/lqr/stage3-ablation/reload.json",
+      "bytes": 10533,
+      "sha256": "877ac81fb2398b06eba82d8f8dc903f53338e09479e5a74db4158592807ec313"
+    },
+    {
+      "path": "reports/lqr/stage3-ablation/sample.json",
+      "bytes": 7183,
+      "sha256": "d2aeb63c8e04a30039c14e31182ee7a44bf805e6d9706d81d58b1f3161f1e0b1"
+    },
+    {
+      "path": "reports/lqr/stage3-ablation/sha256.json",
+      "bytes": 1246,
+      "sha256": "409726c0f6c374797ca9ba457b5b858d60e06220a821637eeb6b2ef66a9a3398"
+    },
+    {
+      "path": "reports/lqr/stage3-ablation/summary.json",
+      "bytes": 419,
+      "sha256": "47b01f9bc308b3dc737a6d5e0ccf42776827a55fb58b1ab7ad82fe99446add30"
+    },
+    {
+      "path": "reports/lqr/stage3-logs/added-samples.json",
+      "bytes": 14120,
+      "sha256": "7a7c150d195d09de41c948743eea13f80e6386acde3863e4d34ff0e4e9d36527"
+    },
+    {
+      "path": "reports/lqr/stage3-logs/environment.txt",
+      "bytes": 1006,
+      "sha256": "ee0d6f2f15d602eec949db7b22664707842803e4fe8bef57466fede2abd68274"
+    },
+    {
+      "path": "reports/lqr/stage3-logs/install.log",
+      "bytes": 2729,
+      "sha256": "340c5203ec423b9ef9794dd105236027a790c246e5dade66690674861b7b9799"
+    },
+    {
+      "path": "reports/lqr/stage3-logs/learning-rate.md",
+      "bytes": 540,
+      "sha256": "946439254d34863bcedaa1f1cf19227f3fc347038c43d51bfbb0ffd9933ee8b5"
+    },
+    {
+      "path": "reports/lqr/stage3-logs/stage3-ablation.log",
+      "bytes": 7446,
+      "sha256": "64dceb7583c94a80ee97d6f553d788f6a26bb012cd5f720492f2a73f27335515"
+    },
+    {
+      "path": "reports/lqr/stage3-logs/stage3-environment.txt",
+      "bytes": 1006,
+      "sha256": "ee0d6f2f15d602eec949db7b22664707842803e4fe8bef57466fede2abd68274"
+    },
+    {
+      "path": "reports/lqr/stage3-logs/stage3.log",
+      "bytes": 7431,
+      "sha256": "084df6c97a84297a963e372010191a27209fd428878e3699420ac93f76b75890"
+    },
+    {
+      "path": "reports/lqr/stage3-logs/tests.log",
+      "bytes": 6525,
+      "sha256": "fadeaa8b73b6db41f10b9a5cc66415f1b7af9ea06a619b4087a535c95d32a98b"
+    },
+    {
+      "path": "reports/lqr/stage3/config.json",
+      "bytes": 792,
+      "sha256": "3f6884e5d27f9f04ef9b8a7bcfb42adede6a2734cc8ca1271fad17407497fb17"
+    },
+    {
+      "path": "reports/lqr/stage3/data.json",
+      "bytes": 2048,
+      "sha256": "48fa3cdbed247e1d2aaff37e212949e5e2b4a19f3058da040ff6d04b4436f5c9"
+    },
+    {
+      "path": "reports/lqr/stage3/environment.json",
+      "bytes": 506,
+      "sha256": "bc31b765755293468612b6f6a16690096bd9b6117fd77b242d7e94469d80d893"
+    },
+    {
+      "path": "reports/lqr/stage3/history.jsonl",
+      "bytes": 49028,
+      "sha256": "8b143f71632f1aa5eb5daba477c7b52ef18a7feb788a4f17d2bbb92144b882cb"
+    },
+    {
+      "path": "reports/lqr/stage3/reload.json",
+      "bytes": 9380,
+      "sha256": "fdc7c0a14217b25a04863db142de4050fb1d0ee921418040be9cc4a2214a7abe"
+    },
+    {
+      "path": "reports/lqr/stage3/sample.json",
+      "bytes": 7183,
+      "sha256": "d2aeb63c8e04a30039c14e31182ee7a44bf805e6d9706d81d58b1f3161f1e0b1"
+    },
+    {
+      "path": "reports/lqr/stage3/sha256.json",
+      "bytes": 1147,
+      "sha256": "7210471a399e4a0a1a27e4a808933da4af75689b5584c3f92f2750e5318a2a00"
+    },
+    {
+      "path": "reports/lqr/stage3/summary.json",
+      "bytes": 418,
+      "sha256": "e27de84a95df35149be90ab0f6c73011ed7ca2d9dbc725ba4be4722dd97e8bf4"
+    },
+    {
+      "path": "scripts/prepare_lqr.py",
+      "bytes": 6312,
+      "sha256": "5e915ef82b74ed6ad5f5ec28ac7d095175fddff9140ffbf5b9738963fb9312be"
+    },
+    {
+      "path": "tests/test_stage3_training.py",
+      "bytes": 2547,
+      "sha256": "92e9f9223c23446b0e9780d48e2af5a8bde8994100aabac6f3820f25fc291ac1"
+    },
+    {
+      "path": "training/check_added.py",
+      "bytes": 2126,
+      "sha256": "26f2bbd7fa737b199ba5a959f6640c09816cc73d71a26135e04de048624a8118"
+    }
+  ],
+  "assets": [
+    {
+      "path": "models/stage3/adapter_model.safetensors",
+      "bytes": 2175168,
+      "sha256": "727b1265e49c3497a77364680723348a71128869a9605c39e4d3da1f13c46da0",
+      "url": "https://github.com/weixiwency/fine-tune-LLM/releases/download/lqr-stage3-v1/stage3.safetensors"
+    },
+    {
+      "path": "models/stage3-ablation/adapter_model.safetensors",
+      "bytes": 2175168,
+      "sha256": "13c5f47f473ce88c9d4acce8161b5a0fcd424d6a764b9c013a4541763b39ddda",
+      "url": "https://github.com/weixiwency/fine-tune-LLM/releases/download/lqr-stage3-v1/stage3-ablation.safetensors"
+    }
+  ]
+}
