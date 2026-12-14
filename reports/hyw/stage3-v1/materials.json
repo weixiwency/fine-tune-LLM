@@ -1,0 +1,49 @@
+{
+  "owner": "hyw",
+  "issue": 3,
+  "base_pr": 9,
+  "base_commit": "d7ca4d2589c68d3b5285dbfeb5696ce3c55b0bcb",
+  "scope": "Final report, five dev runs and three frozen test runs. No new training or inference.",
+  "files": [
+    {
+      "path": "SUBMISSION.md",
+      "bytes": 6352,
+      "sha256": "14dec8f7aa005c60ea246c99cf38ea4c7bc850bf2a3e6c47b6f3c166697fa9d2"
+    },
+    {
+      "path": "reports/hyw/stage3-v1/.gitattributes",
+      "bytes": 25,
+      "sha256": "7188bbdcc4afd9685045405400ad562c1e743cb147f2ca6ee3c6279c2e16e80d"
+    },
+    {
+      "path": "reports/hyw/stage3-v1/Project2.pdf",
+      "bytes": 420989,
+      "sha256": "bf070df6828dd3ccbccfd8fa9d243da427e4f1b0ae8d04cab86299d0b7d0d5d9"
+    },
+    {
+      "path": "reports/hyw/stage3-v1/evidence.json",
+      "bytes": 33193,
+      "sha256": "1ea12beead7e2eab4df6e7507de338c4be53c2644809ff07831c85e0c81df882"
+    },
+    {
+      "path": "scripts/hyw_final.py",
+      "bytes": 8542,
+      "sha256": "38c6ddf653e74b6bf440fa9a030755a5ba02c6eb98317e6f40ba4a79378f17d6"
+    },
+    {
+      "path": "scripts/hyw_report.py",
+      "bytes": 24672,
+      "sha256": "4f820a4ba814a374714dd4e533b43bef8f13d43bf8b83d05e20a8453b6715cda"
+    },
+    {
+      "path": "scripts/validate_and_audit.py",
+      "bytes": 24912,
+      "sha256": "c6c628a8f7852251cf04787631ff8ae410cf5f715e901aab9e8cd14bb440628d"
+    },
+    {
+      "path": "tests/test_hyw_final.py",
+      "bytes": 1809,
+      "sha256": "9940d19e0f4e4af8637e12cb03fac81075a79b860280424566d8da15cf689bbf"
+    }
+  ]
+}
