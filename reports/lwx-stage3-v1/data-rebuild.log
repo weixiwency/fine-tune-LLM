@@ -1,0 +1,2 @@
+Full rebuild and training token checks passed.
+Both lqr load_inputs checks passed, 2000 unchanged rows + 200 matched pairs per run.

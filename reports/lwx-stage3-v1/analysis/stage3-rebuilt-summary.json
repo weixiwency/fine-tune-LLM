@@ -1,0 +1,43 @@
+{
+  "categories": {
+    "irrelevance": {
+      "correct": 66,
+      "total": 100,
+      "accuracy": 0.66
+    },
+    "multiple": {
+      "correct": 55,
+      "total": 80,
+      "accuracy": 0.6875
+    },
+    "parallel": {
+      "correct": 43,
+      "total": 80,
+      "accuracy": 0.5375
+    },
+    "parallel_multiple": {
+      "correct": 18,
+      "total": 80,
+      "accuracy": 0.225
+    },
+    "simple": {
+      "correct": 121,
+      "total": 160,
+      "accuracy": 0.75625
+    }
+  },
+  "total": {
+    "correct": 303,
+    "total": 500,
+    "accuracy": 0.606
+  },
+  "error_tags": {
+    "arguments": 93,
+    "call_count": 76,
+    "format": 21,
+    "invalid_json": 21,
+    "no_call_decision": 36,
+    "tool_name": 7
+  },
+  "error_tag_policy": "multi-label; counts may overlap"
+}

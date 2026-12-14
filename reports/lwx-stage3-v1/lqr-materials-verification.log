@@ -1,0 +1,5 @@
+stage3 {'added_tokens': 800, 'added_share': 0.00954540031022551, 'batches_with_additions': 230, 'mean_batch_share': 0.011637402279231561}
+stage3 727b1265e49c3497a77364680723348a71128869a9605c39e4d3da1f13c46da0 best (0.298117001330857, 300)
+stage3-ablation {'added_tokens': 10823, 'added_share': 0.11534321613931132, 'batches_with_additions': 230, 'mean_batch_share': 0.1232085861021792}
+stage3-ablation 13c5f47f473ce88c9d4acce8161b5a0fcd424d6a764b9c013a4541763b39ddda best (0.2943305186021687, 300)
+Stage 3 verified against stage 2 settings and both source manifests.

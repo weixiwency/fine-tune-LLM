@@ -1,0 +1,14 @@
+{
+  "protocol": "configs/protocol.json",
+  "models": {
+    "base": {"spec": "configs/base.json", "dev_run": "results/base-v1/dev"},
+    "stage2": {"spec": "configs/stage2.json", "dev_run": "results/stage2/dev"},
+    "stage3": {"spec": "configs/stage3.json", "dev_run": "results/stage3/dev"}
+  },
+  "test_questions": "作业二_学生发放包/benchmark/test_questions.jsonl",
+  "test_answers": "作业二_学生发放包/benchmark/test_answers.jsonl",
+  "test_format": "course",
+  "hyw_review": "Independent scoring/boundary review: docs/hyw-handoff.md at 496ba45b941232598389a5efc0a384db9d201538; stage2 evidence independently checked and stage3 contrast preregistered in https://github.com/weixiwency/fine-tune-LLM/issues/3#issuecomment-7689779369 (82871fa27c3b92e82cd358fa69f2190c6cd55809).",
+  "lqr_review": "Independent Base/adapter reloads and validation-only checkpoint selection: reports/lqr/stage2/reload.json at lqr-stage2-v1 (7b805d0), reports/lqr/stage3/reload.json at lqr-stage3-v1 (b9d72eb); handoff https://github.com/weixiwency/fine-tune-LLM/issues/2#issuecomment-7690711385. Main LR remains 0.0002; half-rate and ablation excluded.",
+  "simple_363_review": "hyw independent cases: private/simple_363_hyw_cases.json, SHA256 4444eed0d40fa5a83fa13e837b4b098b8249fa2b09818977c7ac3d017d85757b; actual regression rerun by lwx in reports/lwx-stage3-v1/preflight-tests.log."
+}
