@@ -1,0 +1,69 @@
+{
+  "records_sha256": "e23286aeb5a1e5f30f9a7c6082a9ee67c64fd15c785748b9b8571d326f3f5334",
+  "records": 500,
+  "integrity": {
+    "unique_ids": true,
+    "generation_boundary_matches": 500,
+    "prompt_mask_matches": 500,
+    "raw_prefix_matches": 500
+  },
+  "official": {
+    "correct": 34,
+    "accuracy": 0.068,
+    "format_errors": 379,
+    "semantic_errors": 87
+  },
+  "three_states_by_category": {
+    "irrelevance": {
+      "total": 100,
+      "correct": 0,
+      "format_error": 95,
+      "semantic_error": 5
+    },
+    "multiple": {
+      "total": 80,
+      "correct": 2,
+      "format_error": 54,
+      "semantic_error": 24
+    },
+    "parallel": {
+      "total": 80,
+      "correct": 17,
+      "format_error": 45,
+      "semantic_error": 18
+    },
+    "parallel_multiple": {
+      "total": 80,
+      "correct": 5,
+      "format_error": 38,
+      "semantic_error": 37
+    },
+    "simple": {
+      "total": 160,
+      "correct": 10,
+      "format_error": 147,
+      "semantic_error": 3
+    }
+  },
+  "not_array_prefix_types": {
+    "broken_object_prefix": 3,
+    "natural_language_prefix": 18,
+    "other_json_object": 2,
+    "single_call_object_clean": 180,
+    "single_call_object_with_trailing_text": 167
+  },
+  "diagnostic_recovery": {
+    "clean_object_wrap_correct": 86,
+    "object_with_trailing_text_recovery_correct": 47,
+    "object_sequence_correct": 3,
+    "clean_object_sequence_correct": 2,
+    "later_array_correct": 3,
+    "unique_new_correct": 137,
+    "official_plus_recovered_correct": 171,
+    "official_plus_recovered_accuracy": 0.342
+  },
+  "stop_reasons": {
+    "eos": 386,
+    "max_new_tokens": 114
+  }
+}
