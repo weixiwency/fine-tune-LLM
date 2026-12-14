@@ -1,0 +1,19 @@
+{
+  "reason": "User requested safe pause; original stopped process was absent when continuation was requested. Cause of process exit is unknown.",
+  "paused_at": "2026-12-14T07:47:09.878263+00:00",
+  "recovery_audit_started_at": "2026-12-14T08:17:42.244008+00:00",
+  "original_process_absent": true,
+  "same_boot": true,
+  "freeze_sha256": "6a18e167e38fc5237276925a2f2d7734ccafce46ecded5e3ab78de561976f208",
+  "original_lock": {
+    "freeze_sha256": "6a18e167e38fc5237276925a2f2d7734ccafce46ecded5e3ab78de561976f208",
+    "output": "results/final-v1"
+  },
+  "saved_records": 384,
+  "stage2_prefix_bytes": 4667506,
+  "stage2_prefix_sha256": "a433ac3085f64bdf55ca3d7edc3df68e33fb5901f16cc724a4d3365a7906fa2f",
+  "stage2_manifest_sha256": "4114b45a67037b5fc5e56219fab5dadd7cd1d7cbe628acec41fd5d586d282395",
+  "base_records_sha256": "89159bb826f451349fd8a125fb5c3c60d279d792187763556f9a1ef426941535",
+  "original_log_sha256": "97577a07115872569a4e62435c9358bbdf4fed9b9f2834b10eca158c7c3b0d17",
+  "recovery_policy": "Preserve all completed records; append only unseen full greedy batches under the same frozen model/protocol/runtime; never delete original lock."
+}
