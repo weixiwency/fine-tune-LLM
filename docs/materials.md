@@ -1,5 +1,7 @@
 # 仓库资料目录与验收
 
+2026-12-14 第二轮新增资料：首次微调主模型与学习率对照的完整 dev、三状态迁移、验收与下一步交接见 [lwx-stage2-handoff.md](lwx-stage2-handoff.md)，新增文件校验清单为 [reports/lwx-stage2-v1/materials.json](../reports/lwx-stage2-v1/materials.json)。下方 39 文件清单与原始 Base 包保持不变。
+
 ## lqr 阶段二训练交接
 
 [训练与加载说明](lqr-training.md)包含两版模型和调试适配器的下载、校验及 dev 命令。[训练记录](../reports/lqr/)含实际配置、每步损失、样本、版本及重载证据。[报告段落](lqr-report.md)给出选点、资源开销和限制。运行 `python scripts/prepare_lqr.py --with-smoke` 从 [lqr-stage2-v1 Release](https://github.com/weixiwency/fine-tune-LLM/releases/tag/lqr-stage2-v1) 恢复权重。

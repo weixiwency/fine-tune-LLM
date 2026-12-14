@@ -1,13 +1,13 @@
-# lwx 当前交接
+# lwx 第一轮交接记录
 
-当前工作范围按用户确认：完成现有材料可执行的部分；lqr 的两轮适配器尚未交付，后两轮 dev 和统一 test 暂不运行。
+本页保留 2026-12-09/10 的第一轮交接记录。当时两轮适配器尚未交付。2026-12-14 已接收首次 LoRA 与学习率对照并完成第二轮 dev，当前进度、结果与下一步请见 [第二轮交接](lwx-stage2-handoff.md)。第三轮模型与统一 test 仍待后续完成。
 
 Base dev 已完成：**34/500（6.80%）**；Quick100 调试为 6/100。36 项自动测试通过，500 条正式记录重算与 token 边界核验通过，重建汇总逐字节一致。
 
 ## 给 hyw
 
 - 评分代码：`evaluation/scoring.py`；人工判例：`tests/test_scoring.py`。
-- 真实 `simple_363` 回归入口：`tests/test_course_regression.py`；仓库内判例在 `private/simple_363_cases.json`，由 lwx 根据课程第 4 页构造，待你独立复核。
+- 真实 `simple_363` 回归入口：`tests/test_course_regression.py`；仓库内 lwx 判例在 `private/simple_363_cases.json`。hyw 后续独立复核见 `private/simple_363_hyw_cases.json`，现已纳入第二轮回归与 CI。
 - Base 完整 dev：`results/base-v1/dev/records.jsonl`。每行含实际输入、完整输出、仅新 token 的解析文本、答案、判定及错误标签。
 - 原交接包已补入仓库：[lwx-base-dev-20261209.tar.gz](../private/handoff/lwx-base-dev-20261209.tar.gz)，包含完整 dev 记录、manifest、汇总、真实回归判例与验证日志；原 SHA256 保持不变，见 `reports/base-v1/private-handoff.json`。解包内容也已按原路径提交，拉取正确分支即可直接使用。
 - 公共统计与校验：`reports/base-v1/`。正式成绩以 `dev-summary.json` 为准，Quick100 不另加分。

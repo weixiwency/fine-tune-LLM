@@ -1,0 +1,269 @@
+{
+  "total": {
+    "total": 500,
+    "matrix": {
+      "format_error": {
+        "format_error": 29,
+        "call_error": 165,
+        "correct": 185
+      },
+      "call_error": {
+        "format_error": 9,
+        "call_error": 55,
+        "correct": 23
+      },
+      "correct": {
+        "format_error": 4,
+        "call_error": 5,
+        "correct": 25
+      }
+    },
+    "outcomes": {
+      "improved": 208,
+      "regressed": 9,
+      "still_correct": 25,
+      "still_wrong": 258
+    },
+    "before": {
+      "format_error": 379,
+      "call_error": 87,
+      "correct": 34
+    },
+    "after": {
+      "format_error": 42,
+      "call_error": 225,
+      "correct": 233
+    },
+    "format_fixed": 350,
+    "format_fixed_but_still_wrong": 165,
+    "after_call_errors": {
+      "tool_name": 6,
+      "arguments": 81,
+      "call_count": 138,
+      "no_call_decision": 90
+    }
+  },
+  "categories": {
+    "simple": {
+      "total": 160,
+      "matrix": {
+        "format_error": {
+          "format_error": 6,
+          "call_error": 31,
+          "correct": 110
+        },
+        "call_error": {
+          "format_error": 0,
+          "call_error": 2,
+          "correct": 1
+        },
+        "correct": {
+          "format_error": 0,
+          "call_error": 0,
+          "correct": 10
+        }
+      },
+      "outcomes": {
+        "improved": 111,
+        "regressed": 0,
+        "still_correct": 10,
+        "still_wrong": 39
+      },
+      "before": {
+        "format_error": 147,
+        "call_error": 3,
+        "correct": 10
+      },
+      "after": {
+        "format_error": 6,
+        "call_error": 33,
+        "correct": 121
+      },
+      "format_fixed": 141,
+      "format_fixed_but_still_wrong": 31,
+      "after_call_errors": {
+        "tool_name": 0,
+        "arguments": 33,
+        "call_count": 0,
+        "no_call_decision": 0
+      }
+    },
+    "multiple": {
+      "total": 80,
+      "matrix": {
+        "format_error": {
+          "format_error": 1,
+          "call_error": 13,
+          "correct": 40
+        },
+        "call_error": {
+          "format_error": 1,
+          "call_error": 8,
+          "correct": 15
+        },
+        "correct": {
+          "format_error": 0,
+          "call_error": 0,
+          "correct": 2
+        }
+      },
+      "outcomes": {
+        "improved": 55,
+        "regressed": 0,
+        "still_correct": 2,
+        "still_wrong": 23
+      },
+      "before": {
+        "format_error": 54,
+        "call_error": 24,
+        "correct": 2
+      },
+      "after": {
+        "format_error": 2,
+        "call_error": 21,
+        "correct": 57
+      },
+      "format_fixed": 53,
+      "format_fixed_but_still_wrong": 13,
+      "after_call_errors": {
+        "tool_name": 1,
+        "arguments": 20,
+        "call_count": 0,
+        "no_call_decision": 0
+      }
+    },
+    "parallel": {
+      "total": 80,
+      "matrix": {
+        "format_error": {
+          "format_error": 7,
+          "call_error": 14,
+          "correct": 24
+        },
+        "call_error": {
+          "format_error": 3,
+          "call_error": 10,
+          "correct": 5
+        },
+        "correct": {
+          "format_error": 4,
+          "call_error": 3,
+          "correct": 10
+        }
+      },
+      "outcomes": {
+        "improved": 29,
+        "regressed": 7,
+        "still_correct": 10,
+        "still_wrong": 34
+      },
+      "before": {
+        "format_error": 45,
+        "call_error": 18,
+        "correct": 17
+      },
+      "after": {
+        "format_error": 14,
+        "call_error": 27,
+        "correct": 39
+      },
+      "format_fixed": 38,
+      "format_fixed_but_still_wrong": 14,
+      "after_call_errors": {
+        "tool_name": 0,
+        "arguments": 12,
+        "call_count": 15,
+        "no_call_decision": 0
+      }
+    },
+    "parallel_multiple": {
+      "total": 80,
+      "matrix": {
+        "format_error": {
+          "format_error": 5,
+          "call_error": 22,
+          "correct": 11
+        },
+        "call_error": {
+          "format_error": 5,
+          "call_error": 30,
+          "correct": 2
+        },
+        "correct": {
+          "format_error": 0,
+          "call_error": 2,
+          "correct": 3
+        }
+      },
+      "outcomes": {
+        "improved": 13,
+        "regressed": 2,
+        "still_correct": 3,
+        "still_wrong": 62
+      },
+      "before": {
+        "format_error": 38,
+        "call_error": 37,
+        "correct": 5
+      },
+      "after": {
+        "format_error": 10,
+        "call_error": 54,
+        "correct": 16
+      },
+      "format_fixed": 33,
+      "format_fixed_but_still_wrong": 22,
+      "after_call_errors": {
+        "tool_name": 5,
+        "arguments": 16,
+        "call_count": 33,
+        "no_call_decision": 0
+      }
+    },
+    "irrelevance": {
+      "total": 100,
+      "matrix": {
+        "format_error": {
+          "format_error": 10,
+          "call_error": 85,
+          "correct": 0
+        },
+        "call_error": {
+          "format_error": 0,
+          "call_error": 5,
+          "correct": 0
+        },
+        "correct": {
+          "format_error": 0,
+          "call_error": 0,
+          "correct": 0
+        }
+      },
+      "outcomes": {
+        "improved": 0,
+        "regressed": 0,
+        "still_correct": 0,
+        "still_wrong": 100
+      },
+      "before": {
+        "format_error": 95,
+        "call_error": 5,
+        "correct": 0
+      },
+      "after": {
+        "format_error": 10,
+        "call_error": 90,
+        "correct": 0
+      },
+      "format_fixed": 85,
+      "format_fixed_but_still_wrong": 85,
+      "after_call_errors": {
+        "tool_name": 0,
+        "arguments": 0,
+        "call_count": 90,
+        "no_call_decision": 90
+      }
+    }
+  },
+  "error_policy": "Scorer tags are multi-label and hierarchical; do not add overlapping counts."
+}

@@ -19,3 +19,24 @@ jobs:
           COURSE_DEV_ANSWERS: private/course-dev/dev.answers.jsonl
           SIMPLE363_CASES: private/simple_363_cases.json
         run: python -m unittest discover -s tests -p test_course_regression.py -v
+      - name: Independent hyw regression
+        env:
+          COURSE_DEV_QUESTIONS: private/course-dev/dev.questions.jsonl
+          COURSE_DEV_ANSWERS: private/course-dev/dev.answers.jsonl
+          SIMPLE363_CASES: private/simple_363_hyw_cases.json
+        run: python -m unittest discover -s tests -p test_course_regression.py -v
+      - name: Rebuild stage 2 evidence from all 1500 records
+        run: python scripts/stage2_analysis.py --output /tmp/stage2-analysis
+      - name: Verify published stage 2 handoff hashes
+        run: |
+          python - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          for rebuilt in Path('/tmp/stage2-analysis').iterdir():
+              if rebuilt.name != 'audit.json':
+                  assert rebuilt.read_bytes() == (Path('reports/lwx-stage2-v1/analysis') / rebuilt.name).read_bytes(), rebuilt.name
+          for entry in json.loads(Path('reports/lwx-stage2-v1/materials.json').read_text())['files']:
+              path = Path(entry['path'])
+              assert path.stat().st_size == entry['bytes'], path
+              assert hashlib.sha256(path.read_bytes()).hexdigest() == entry['sha256'], path
+          PY

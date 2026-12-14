@@ -36,6 +36,6 @@
 
 [评测规则、数据接口与复现命令](docs/evaluation.md) · [评测报告章节草稿](docs/evaluation-report.md)
 
-当前 Base dev：**34/500（6.80%）**。五类统计与校验见 [汇总](reports/base-v1/dev-summary.json)、[复现信息](reports/base-v1/dev-provenance.json)；[给 hyw/lqr 的交接说明](docs/lwx-handoff.md)。
+当前主实验 dev：Base **34/500（6.80%）**，首次微调 stage2 **233/500（46.60%）**。相较 Base，208 题改善、9 题退化；三状态表、完整逐题记录及学习率对照见 [第二轮结果](reports/lwx-stage2-v1/report.md) 和 [给 hyw/lqr 的交接说明](docs/lwx-stage2-handoff.md)。Base 原始校验保留于 [reports/base-v1](reports/base-v1/)。
 
-`python3 -m unittest discover -s tests -v` 可运行无需模型的测试，`python3 -m evaluation --help` 查看入口。课程 dev 与提示已接入，两轮微调模型仍待交付；成绩见评测报告，逐题文件已随仓库提供，位于 `results/`。缺失的原交接包也已补入 `private/handoff/`，文件名沿用历史约定。
+`python3 -m unittest discover -s tests -v` 可运行无需模型的测试，`python3 -m evaluation --help` 查看入口。首次微调主模型及减半学习率对照已评测；下一步由 hyw 根据主模型 dev 证据交付改数与消融数据，再由 lqr 从固定 Base 重训。第三轮模型和最终 test 尚未完成。逐题文件随仓库提供，位于 `results/`；历史原交接包保留在 `private/handoff/`。
