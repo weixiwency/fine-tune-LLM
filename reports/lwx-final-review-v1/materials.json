@@ -43,8 +43,8 @@
     },
     {
       "path": "reports/lwx-final-review-v1/README.md",
-      "bytes": 7363,
-      "sha256": "cc30b6096fc140192fd97c741ed8d2c054e0d769136ac1871ff2fa9a170782ac"
+      "bytes": 7788,
+      "sha256": "380387b878fee7f368874d84ebb9af89f058c231b7072e729265f65e5bb37439"
     },
     {
       "path": "reports/lwx-final-review-v1/claims-check.log",
@@ -55,6 +55,21 @@
       "path": "reports/lwx-final-review-v1/claims.json",
       "bytes": 37859,
       "sha256": "108be5ffa767a937815842b934e1857d9a3b366584562c0bb87ecd364cc8a933"
+    },
+    {
+      "path": "reports/lwx-final-review-v1/clean-checkout-tests.log",
+      "bytes": 9032,
+      "sha256": "38a07bae270ce4112e0a881f9687cbf4d180beef8bb84d231cdd41bccdd8432b"
+    },
+    {
+      "path": "reports/lwx-final-review-v1/clean-checkout.json",
+      "bytes": 879,
+      "sha256": "55c04745e8dc23c3e1081307e914360ce7ac9d9dd0d0c8de97d7f07d39707553"
+    },
+    {
+      "path": "reports/lwx-final-review-v1/data-audit.log",
+      "bytes": 572,
+      "sha256": "3c7e7311f24b8b0451e03a96102bc47a61c72aa2ae517bc334085eafea792e91"
     },
     {
       "path": "reports/lwx-final-review-v1/data-audit/data_audit.json",
@@ -70,11 +85,6 @@
       "path": "reports/lwx-final-review-v1/data-audit/quality_issues.csv",
       "bytes": 56715,
       "sha256": "b94e9cec653d2fb5b5de1d81e8e6fccb1a1f4c065017f8bf93e1db1187651123"
-    },
-    {
-      "path": "reports/lwx-final-review-v1/data-audit.log",
-      "bytes": 572,
-      "sha256": "3c7e7311f24b8b0451e03a96102bc47a61c72aa2ae517bc334085eafea792e91"
     },
     {
       "path": "reports/lwx-final-review-v1/pdf-comparison.json",

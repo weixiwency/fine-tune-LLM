@@ -1,0 +1,31 @@
+{
+  "verified_code_commit": "c3122d13b123b403662d2a7fed03c6ee05f5afe9",
+  "source": "git archive HEAD, extracted to a new temporary directory",
+  "inherited_local_files": false,
+  "commands": [
+    {
+      "command": "python3 scripts/hyw_final.py",
+      "exit_code": 0,
+      "records_verified": 4750,
+      "tokens_checked": false
+    },
+    {
+      "command": "python3 scripts/lwx_final_review.py",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 -m unittest discover -s tests -v",
+      "exit_code": 0,
+      "ran": 72,
+      "passed": 67,
+      "skipped": 5,
+      "failed": 0
+    }
+  ],
+  "skip_reasons": [
+    "Real course regression environment variables not set",
+    "HF integration not enabled",
+    "Three training tests require optional dependencies"
+  ],
+  "complete_local_run": "tests.log: all 72 passed with real course and GPU integration enabled"
+}

@@ -50,6 +50,8 @@
 
 [72 项测试全部通过](tests.log)，包括真实课程判例、GPU 适配器集成及本次 3 项回归测试。[4750 条记录的完整 token 核验](token-audit.log)通过，覆盖五版 dev 和三版最终 test。独立复核结论见 [claims.json](claims.json) 及 [检查日志](claims-check.log)。
 
+另从提交 `c3122d13b123b403662d2a7fed03c6ee05f5afe9` 的 Git archive 导出全新目录，不带本机缓存、环境、模型权重或解压训练池，两条复核命令均通过；系统 Python 的 72 项测试中 67 通过、5 项按条件跳过，无失败。见[干净检出记录](clean-checkout.json)和[日志](clean-checkout-tests.log)。后续提交只补充本记录和交付清单，不改已验证代码。
+
 干净检出后在仓库根目录运行（Python 3.12+，无需 GPU、模型权重或网络）：
 
 ```bash
