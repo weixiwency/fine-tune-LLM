@@ -1,0 +1,105 @@
+{
+  "owner": "hyw",
+  "date": "2026-12-14",
+  "issue": 3,
+  "base_pr": 6,
+  "base_commit": "8af332df3d37373be673cfe719cae2b774ad257c",
+  "hypothesis": "https://github.com/weixiwency/fine-tune-LLM/issues/3#issuecomment-7689779369",
+  "files": [
+    {
+      "path": "configs/.gitattributes",
+      "bytes": 17,
+      "sha256": "747499fd3ff8c99fa9ee0bb1fccf3d06c0b6396730afdcc1f1f97c3e415f72a3"
+    },
+    {
+      "path": "configs/hyw-ablation.json",
+      "bytes": 514,
+      "sha256": "0bff72e95c380c2e86586d431da735f16a82fde0eb9a9499aaa7877e7c667413"
+    },
+    {
+      "path": "configs/hyw-main.json",
+      "bytes": 497,
+      "sha256": "bae3dea9582cfad27e212114961cd26bd5318eee24bc430bbc2512bbc55416da"
+    },
+    {
+      "path": "data/hyw-v1/.gitattributes",
+      "bytes": 14,
+      "sha256": "e66225813ee8a9f06320b4e2f9e8ae4f9851352316b1dc5a3297f8e88c1b3ef1"
+    },
+    {
+      "path": "data/hyw-v1/ablation.jsonl",
+      "bytes": 4577950,
+      "sha256": "1022399dbf7b532d3f0a1a036f0c7a531614d9666ef1c7735cffbc2c432fd3b6"
+    },
+    {
+      "path": "data/hyw-v1/ablation.sources.jsonl",
+      "bytes": 475681,
+      "sha256": "ee511af738bd0e7ced1959123f07987ffc81eaa0b071c9fd3a3c0c190059aa5b"
+    },
+    {
+      "path": "data/hyw-v1/main.jsonl",
+      "bytes": 4542130,
+      "sha256": "710d7a93103efefc9348c45cbe32a2253f9c769299ea36a005566311545fd1a4"
+    },
+    {
+      "path": "data/hyw-v1/main.sources.jsonl",
+      "bytes": 482481,
+      "sha256": "6cc3ac9f2d5930cd6569b7a180cd43d231740a542dbd6a218d71faf29cdb1f01"
+    },
+    {
+      "path": "docs/.gitattributes",
+      "bytes": 34,
+      "sha256": "7f7307148d0058251cf2e24c35911c8a681b958d614844318a338093a883d6d7"
+    },
+    {
+      "path": "docs/hyw-stage2-handoff.md",
+      "bytes": 3744,
+      "sha256": "3908723b5aeb1598248eb5fb683b91bd66e09e01ea975b31b84262cc4a3ab119"
+    },
+    {
+      "path": "reports/hyw/stage2-v1/.gitattributes",
+      "bytes": 30,
+      "sha256": "93aacecaa993509cce94958a3a85bfc06b3cb21a747bab51b8021652a3acb878"
+    },
+    {
+      "path": "reports/hyw/stage2-v1/dev.json",
+      "bytes": 8895,
+      "sha256": "772e10dc4a3f644ad454596c901100cb97ae7266b2a5e544912eb89ad1fbc8f4"
+    },
+    {
+      "path": "reports/hyw/stage2-v1/report.md",
+      "bytes": 8768,
+      "sha256": "9d9d5992b3834646b28898f8a93716d0a5f934efeafce55eda66e8038a31bfd8"
+    },
+    {
+      "path": "reports/hyw/stage2-v1/statistics.json",
+      "bytes": 4355,
+      "sha256": "70ba1ed520705a250dc8a2db94ba16423baee6f2e577383f093c08fe87eb6027"
+    },
+    {
+      "path": "scripts/.gitattributes",
+      "bytes": 49,
+      "sha256": "08f37f8d293fa90da2dfaadadbbcc89b283609c3b12b2a0d1f880b5911268020"
+    },
+    {
+      "path": "scripts/hyw_dev.py",
+      "bytes": 4864,
+      "sha256": "2579c5d81d59a4fefd98eaa80c6c934b0bd6acc298e1377ecfaa8c370dd42af8"
+    },
+    {
+      "path": "scripts/hyw_stage3.py",
+      "bytes": 12138,
+      "sha256": "e9a97eee1a2fd3207b52e1f2888ff996f18d90b023cb2269deafb0eaf41ed9f6"
+    },
+    {
+      "path": "tests/.gitattributes",
+      "bytes": 31,
+      "sha256": "006faccc267e9a32aa913bc224e2ec9c8d7ba34be9bfeffb842ab54370e06afd"
+    },
+    {
+      "path": "tests/test_hyw_stage3.py",
+      "bytes": 2402,
+      "sha256": "56095f9c2e12af75a09eca95879d7743a2d4761bb4cc490444dfe45415695fb6"
+    }
+  ]
+}
