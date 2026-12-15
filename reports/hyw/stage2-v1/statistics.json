@@ -1,0 +1,181 @@
+{
+  "seed": 42,
+  "base": {
+    "stage": "base",
+    "base": "Qwen/Qwen2.5-0.5B",
+    "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+  },
+  "inputs": {
+    "作业二_学生发放包/train/initial_train_ids.csv": "32bbc084757acc746c3337209b83c49325460040aa92866b9d8cbd54429d3fcb",
+    "作业二_学生发放包/train/extension_pool_ids.csv": "8fbd7e9faf438a60c47058afdc43fec899456ee3ee0983e78ff26ac8c29fe25e",
+    "作业二_学生发放包/train/validation_ids.csv": "6d865c31659de278be05948b27856bce6a728e82fc1520a83efbb9b8c46d7eb5",
+    "作业二_学生发放包/train/extension_pool.jsonl.gz": "be7e1812261a6d63f42bb7fe53a78fc9cbf183154aa3f5b749a7b50f20ab6054",
+    "作业二_学生发放包/train/initial_train.jsonl": "9764fbd3444c9e9de2a4961f7a07b7c0401de6e8253e3bc37db8da12bb289dd4",
+    "作业二_学生发放包/train/validation.jsonl": "8635bd13eb9b5a39f052f4507c07a257783f9e748b0deb2ed1d0de4e524ef82c"
+  },
+  "eligible": 1590,
+  "initial": {
+    "rows": 2000,
+    "empty": 0,
+    "single": 966,
+    "multi": 1034,
+    "tool_counts": {
+      "1": 530,
+      "2": 407,
+      "3": 427,
+      "4": 422,
+      "5": 95,
+      "6": 48,
+      "7": 32,
+      "8": 39
+    }
+  },
+  "validation": {
+    "rows": 200,
+    "empty": 0,
+    "single": 99,
+    "multi": 101,
+    "tool_counts": {
+      "1": 58,
+      "2": 50,
+      "3": 42,
+      "4": 31,
+      "5": 7,
+      "6": 5,
+      "7": 3,
+      "8": 4
+    }
+  },
+  "runs": {
+    "stage3": {
+      "distribution": {
+        "rows": 2400,
+        "empty": 400,
+        "single": 966,
+        "multi": 1034,
+        "tool_counts": {
+          "1": 830,
+          "2": 477,
+          "3": 457,
+          "4": 422,
+          "5": 95,
+          "6": 48,
+          "7": 32,
+          "8": 39
+        }
+      },
+      "tokens": {
+        "rows": 2400,
+        "truncated": 0,
+        "sequence": {
+          "sum": 946531,
+          "min": 155,
+          "max": 2013,
+          "p50": 360,
+          "p95": 713,
+          "p99": 939
+        },
+        "prompt": {
+          "sum": 862721,
+          "min": 145,
+          "max": 1867,
+          "p50": 323,
+          "p95": 669,
+          "p99": 888
+        },
+        "supervised": {
+          "sum": 83810,
+          "min": 2,
+          "max": 1771,
+          "p50": 33,
+          "p95": 73,
+          "p99": 107
+        },
+        "targets_over_512": 1
+      },
+      "added_domains": {
+        "cars": 10,
+        "commerce": 31,
+        "crypto": 17,
+        "food": 35,
+        "geo": 21,
+        "languages": 9,
+        "markets": 40,
+        "movies": 24,
+        "music": 49,
+        "network": 34,
+        "social": 43,
+        "sport": 26,
+        "travel": 26,
+        "weather": 35
+      },
+      "sha256": "710d7a93103efefc9348c45cbe32a2253f9c769299ea36a005566311545fd1a4",
+      "source_sha256": "6cc3ac9f2d5930cd6569b7a180cd43d231740a542dbd6a218d71faf29cdb1f01"
+    },
+    "stage3-ablation": {
+      "distribution": {
+        "rows": 2400,
+        "empty": 0,
+        "single": 1366,
+        "multi": 1034,
+        "tool_counts": {
+          "1": 830,
+          "2": 477,
+          "3": 457,
+          "4": 422,
+          "5": 95,
+          "6": 48,
+          "7": 32,
+          "8": 39
+        }
+      },
+      "tokens": {
+        "rows": 2400,
+        "truncated": 0,
+        "sequence": {
+          "sum": 956554,
+          "min": 163,
+          "max": 2013,
+          "p50": 362,
+          "p95": 713,
+          "p99": 939
+        },
+        "prompt": {
+          "sum": 862721,
+          "min": 145,
+          "max": 1867,
+          "p50": 323,
+          "p95": 669,
+          "p99": 888
+        },
+        "supervised": {
+          "sum": 93833,
+          "min": 12,
+          "max": 1771,
+          "p50": 34,
+          "p95": 74,
+          "p99": 107
+        },
+        "targets_over_512": 1
+      },
+      "added_domains": {
+        "cars": 10,
+        "commerce": 31,
+        "crypto": 17,
+        "food": 35,
+        "geo": 21,
+        "languages": 9,
+        "markets": 40,
+        "movies": 24,
+        "music": 49,
+        "network": 34,
+        "social": 43,
+        "sport": 26,
+        "travel": 26,
+        "weather": 35
+      },
+      "sha256": "1022399dbf7b532d3f0a1a036f0c7a531614d9666ef1c7735cffbc2c432fd3b6",
+      "source_sha256": "ee511af738bd0e7ced1959123f07987ffc81eaa0b071c9fd3a3c0c190059aa5b"
+    }
+  }
+}

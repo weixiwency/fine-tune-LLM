@@ -1,0 +1,38 @@
+Prompt: <|im_start|>system
+You are a tool-calling assistant. Given a user request and the available tool definitions, select the appropriate tools and provide their arguments. Return exactly one JSON array. Each call must be an object with the keys "name" and "arguments". Use only the supplied tools. If none of the supplied tools can fulfill the request, return []. Do not include explanations or Markdown fences. Do not execute the tools.<|im_end|>
+<|im_start|>user
+Available tools:
+[{"name":"get_3_month_historical_daily_prices","description":"Fetches 3 months of historical daily stock prices for the given ticker.","parameters":{"ticker":{"description":"The stock ticker symbol to fetch historical prices for.","type":"str","default":"AAPL"}}},{"name":"getlistbysecuritiescode","description":"Fetches the securities report data for a specified company using its securities code.","parameters":{"securities_code":{"description":"The securities code of the company whose report data is to be fetched.","type":"int","default":"7203"}}}]
+
+User request:
+Could you find the historical daily prices for Netflix and Adobe stocks for the past three months?<|im_end|>
+<|im_start|>assistant
+ Target: [{"name":"get_3_month_historical_daily_prices","arguments":{"ticker":"NFLX"}},{"name":"get_3_month_historical_daily_prices","arguments":{"ticker":"ADBE"}}]<|im_end|> First label: 236 EOS: 151645
+{'hardware': 'NVIDIA GeForce RTX 3090', 'cuda': '12.8', 'dtype': 'torch.bfloat16', 'attention': 'sdpa', 'python': '3.12.16', 'platform': 'Linux-5.4.0-216-generic-x86_64-with-glibc2.31', 'versions': {'torch': '2.11.0+cu128', 'transformers': '4.57.3', 'peft': '0.18.0', 'accelerate': '1.12.0', 'tokenizers': '0.22.2', 'safetensors': '0.8.0', 'huggingface-hub': '0.36.2'}, 'trainable': 540672, 'total': 494573440, 'trainable_percent': 0.1093208725482711}
+{'step': 10, 'epoch': 1, 'examples': 8, 'tokens': 431, 'lr': 0.0002, 'loss': 0.39769357207756306, 'grad_norm': 1.091944694519043, 'elapsed_s': 6.330567053519189}
+{'step': 20, 'epoch': 1, 'examples': 8, 'tokens': 347, 'lr': 0.0002, 'loss': 0.32964124871949296, 'grad_norm': 0.7051072716712952, 'elapsed_s': 11.638258269056678}
+{'step': 30, 'epoch': 1, 'examples': 8, 'tokens': 341, 'lr': 0.0002, 'loss': 0.27669538570638974, 'grad_norm': 0.5777026414871216, 'elapsed_s': 16.952189069241285}
+{'step': 40, 'epoch': 1, 'examples': 8, 'tokens': 290, 'lr': 0.0002, 'loss': 0.4124989871321053, 'grad_norm': 1.2643288373947144, 'elapsed_s': 22.295804353430867}
+{'step': 50, 'epoch': 1, 'examples': 8, 'tokens': 365, 'lr': 0.0002, 'loss': 0.3608700686938142, 'grad_norm': 1.1086703538894653, 'elapsed_s': 27.360501336865127}
+{'step': 60, 'epoch': 1, 'examples': 8, 'tokens': 304, 'lr': 0.0002, 'loss': 0.28503697796871785, 'grad_norm': 0.5974917411804199, 'elapsed_s': 30.827169387601316}
+{'step': 70, 'epoch': 1, 'examples': 8, 'tokens': 279, 'lr': 0.0002, 'loss': 0.3168013651311184, 'grad_norm': 0.8096009492874146, 'elapsed_s': 34.065628045238554}
+{'step': 80, 'epoch': 1, 'examples': 8, 'tokens': 293, 'lr': 0.0002, 'loss': 0.329714374737528, 'grad_norm': 0.6794615983963013, 'elapsed_s': 37.15010277181864}
+{'step': 90, 'epoch': 1, 'examples': 8, 'tokens': 279, 'lr': 0.0002, 'loss': 0.36664205298201585, 'grad_norm': 0.8536954522132874, 'elapsed_s': 40.440925454720855}
+{'step': 100, 'epoch': 1, 'examples': 8, 'tokens': 337, 'lr': 0.0002, 'loss': 0.2383535141760942, 'grad_norm': 0.527881920337677, 'elapsed_s': 43.35600148513913}
+{'step': 110, 'epoch': 1, 'examples': 8, 'tokens': 292, 'lr': 0.0002, 'loss': 0.3053563261685306, 'grad_norm': 0.6432760953903198, 'elapsed_s': 46.401752177625895}
+{'step': 120, 'epoch': 1, 'examples': 8, 'tokens': 184, 'lr': 0.0002, 'loss': 0.437628289927607, 'grad_norm': 1.022335410118103, 'elapsed_s': 49.43660879973322}
+{'step': 125, 'epoch': 1, 'examples': 8, 'tokens': 284, 'lr': 0.0002, 'loss': 0.33660481681286447, 'grad_norm': 1.1942445039749146, 'validation_loss': 0.3110936135185022, 'elapsed_s': 54.05549019481987}
+{'step': 130, 'epoch': 1, 'examples': 8, 'tokens': 228, 'lr': 0.0002, 'loss': 0.35193804690712377, 'grad_norm': 1.0767958164215088, 'elapsed_s': 55.649272239767015}
+{'step': 140, 'epoch': 1, 'examples': 8, 'tokens': 270, 'lr': 0.0002, 'loss': 0.34123276604546443, 'grad_norm': 1.0658257007598877, 'elapsed_s': 58.68037863820791}
+{'step': 150, 'epoch': 1, 'examples': 8, 'tokens': 259, 'lr': 0.0002, 'loss': 0.33358838291241855, 'grad_norm': 0.6286357045173645, 'elapsed_s': 61.92580775078386}
+{'step': 160, 'epoch': 1, 'examples': 8, 'tokens': 293, 'lr': 0.0002, 'loss': 0.36139889870080527, 'grad_norm': 0.8517678380012512, 'elapsed_s': 65.28583540394902}
+{'step': 170, 'epoch': 1, 'examples': 8, 'tokens': 302, 'lr': 0.0002, 'loss': 0.2900455045384287, 'grad_norm': 0.9577894806861877, 'elapsed_s': 69.05890620872378}
+{'step': 180, 'epoch': 1, 'examples': 8, 'tokens': 342, 'lr': 0.0002, 'loss': 0.25801411009671393, 'grad_norm': 0.7451875805854797, 'elapsed_s': 72.17534646205604}
+{'step': 190, 'epoch': 1, 'examples': 8, 'tokens': 358, 'lr': 0.0002, 'loss': 0.2973043878651198, 'grad_norm': 0.913701057434082, 'elapsed_s': 75.18488714657724}
+{'step': 200, 'epoch': 1, 'examples': 8, 'tokens': 286, 'lr': 0.0002, 'loss': 0.26808258536812307, 'grad_norm': 0.5823919177055359, 'elapsed_s': 78.3788992445916}
+{'step': 210, 'epoch': 1, 'examples': 8, 'tokens': 2076, 'lr': 0.0002, 'loss': 0.06946581728426247, 'grad_norm': 0.23480182886123657, 'elapsed_s': 81.65729716327041}
+{'step': 220, 'epoch': 1, 'examples': 8, 'tokens': 423, 'lr': 0.0002, 'loss': 0.3013543383731346, 'grad_norm': 0.8276688456535339, 'elapsed_s': 85.00936324056238}
+{'step': 230, 'epoch': 1, 'examples': 8, 'tokens': 378, 'lr': 0.0002, 'loss': 0.3284330620336785, 'grad_norm': 0.9035816788673401, 'elapsed_s': 88.06081436760724}
+{'step': 240, 'epoch': 1, 'examples': 8, 'tokens': 349, 'lr': 0.0002, 'loss': 0.25772434660903365, 'grad_norm': 0.8841004371643066, 'elapsed_s': 90.98320675920695}
+{'step': 250, 'epoch': 1, 'examples': 8, 'tokens': 376, 'lr': 0.0002, 'loss': 0.29062640413324886, 'grad_norm': 0.9059022665023804, 'validation_loss': 0.2968966811651366, 'elapsed_s': 96.92913680523634}
+{'steps': 250, 'supervised_tokens_seen': 83010, 'train_loss': 0.33466354414233673, 'best_step': 250, 'best_validation_loss': 0.2968966811651366, 'selection': 'earliest minimum validation token NLL', 'order_sha256': 'b71e1916790253944d9532d93c9225c26d4ca12491ede72a297c1c668340c23a', 'elapsed_s': 96.92925816681236, 'peak_cuda_allocated_mib': 14360.95556640625, 'peak_cuda_reserved_mib': 22928.0} Reload verified: 12.6875

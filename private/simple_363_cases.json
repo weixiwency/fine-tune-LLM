@@ -1,0 +1,31 @@
+{
+  "id": "simple_363",
+  "reviewer": "lwx, assignment page 4; independent hyw review pending",
+  "cases": [
+    {
+      "label": "full supplied tool name",
+      "raw_output": "[{\"name\": \"restaurant_search.find_closest\", \"arguments\": {\"location\": \"Boston\", \"cuisine\": \"Sushi\", \"amenities\": [\"Patio\"]}}]",
+      "correct": true
+    },
+    {
+      "label": "documented reference-name alias",
+      "raw_output": "[{\"name\": \"find_closest\", \"arguments\": {\"location\": \"Boston\", \"cuisine\": \"Sushi\", \"amenities\": [\"Patio\"]}}]",
+      "correct": true
+    },
+    {
+      "label": "wrong namespace must not be stripped",
+      "raw_output": "[{\"name\": \"other.find_closest\", \"arguments\": {\"location\": \"Boston\", \"cuisine\": \"Sushi\", \"amenities\": [\"Patio\"]}}]",
+      "correct": false
+    },
+    {
+      "label": "array argument cannot become scalar",
+      "raw_output": "[{\"name\": \"restaurant_search.find_closest\", \"arguments\": {\"location\": \"Boston\", \"cuisine\": \"Sushi\", \"amenities\": \"Patio\"}}]",
+      "correct": false
+    },
+    {
+      "label": "optional without empty-string candidate cannot be omitted",
+      "raw_output": "[{\"name\": \"restaurant_search.find_closest\", \"arguments\": {\"location\": \"Boston\", \"cuisine\": \"Sushi\"}}]",
+      "correct": false
+    }
+  ]
+}

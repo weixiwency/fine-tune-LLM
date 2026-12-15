@@ -1,0 +1,140 @@
+{
+  "owner": "lwx",
+  "issue": 1,
+  "handoff_date": "2026-12-14",
+  "base_pr": 10,
+  "base_commit": "e2acd5647ffe90c202b10b7a48ef1530bb1c3e17",
+  "scope": "Review pages 2/4/7/8; correct nested benchmark request audit and one PDF digit. No frozen evaluation changes. PROJECT_STATUS.md is mutable and excluded.",
+  "files": [
+    {
+      "path": ".github/workflows/final-report-review.yml",
+      "bytes": 639,
+      "sha256": "91ff5d4ed1b4ec38bf394e75472d1dce3af3856564df0b08dc537d3ae8d51148"
+    },
+    {
+      "path": "SUBMISSION.md",
+      "bytes": 7371,
+      "sha256": "5677d29fa5cb826468d82edbcf05ffbc98ae8a2dd5a4cb4bd89384f99a929fb9"
+    },
+    {
+      "path": "reports/hyw/stage3-v1/.gitattributes",
+      "bytes": 26,
+      "sha256": "67d51645673ccd2951b38e8bdc5624658c802522cb120ece6a3bb1eeb4fe840b"
+    },
+    {
+      "path": "reports/hyw/stage3-v1/Project2.pdf",
+      "bytes": 448060,
+      "sha256": "c3bdaccad2e6b02ee9a4463d6aee33449bf892b0f637c07d62761d2297af0015"
+    },
+    {
+      "path": "reports/hyw/stage3-v1/evidence.json",
+      "bytes": 33193,
+      "sha256": "1ea12beead7e2eab4df6e7507de338c4be53c2644809ff07831c85e0c81df882"
+    },
+    {
+      "path": "reports/hyw/stage3-v1/materials.json",
+      "bytes": 1523,
+      "sha256": "8cd9ce57b54eb1f84e9cd44520c33346ae8cab8eebf2bcf34e6a05200989b32f"
+    },
+    {
+      "path": "reports/lwx-final-review-v1/.gitattributes",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "path": "reports/lwx-final-review-v1/README.md",
+      "bytes": 7788,
+      "sha256": "380387b878fee7f368874d84ebb9af89f058c231b7072e729265f65e5bb37439"
+    },
+    {
+      "path": "reports/lwx-final-review-v1/claims-check.log",
+      "bytes": 78,
+      "sha256": "5622a49350b6d59be2190401949ed0f7a637dc3a2fa8adb4a5f095fc3cc80f31"
+    },
+    {
+      "path": "reports/lwx-final-review-v1/claims.json",
+      "bytes": 37859,
+      "sha256": "108be5ffa767a937815842b934e1857d9a3b366584562c0bb87ecd364cc8a933"
+    },
+    {
+      "path": "reports/lwx-final-review-v1/clean-checkout-tests.log",
+      "bytes": 9032,
+      "sha256": "38a07bae270ce4112e0a881f9687cbf4d180beef8bb84d231cdd41bccdd8432b"
+    },
+    {
+      "path": "reports/lwx-final-review-v1/clean-checkout.json",
+      "bytes": 879,
+      "sha256": "55c04745e8dc23c3e1081307e914360ce7ac9d9dd0d0c8de97d7f07d39707553"
+    },
+    {
+      "path": "reports/lwx-final-review-v1/data-audit.log",
+      "bytes": 572,
+      "sha256": "3c7e7311f24b8b0451e03a96102bc47a61c72aa2ae517bc334085eafea792e91"
+    },
+    {
+      "path": "reports/lwx-final-review-v1/data-audit/data_audit.json",
+      "bytes": 6563,
+      "sha256": "4fc548d9712b46826f73865975ac195b46428cb4c9d845935791a515fa8651a9"
+    },
+    {
+      "path": "reports/lwx-final-review-v1/data-audit/data_audit.md",
+      "bytes": 2424,
+      "sha256": "27c5d7ee8f902d31db973ea06f3f197f6a16ea485e59518af67e982b53fa4617"
+    },
+    {
+      "path": "reports/lwx-final-review-v1/data-audit/quality_issues.csv",
+      "bytes": 56715,
+      "sha256": "b94e9cec653d2fb5b5de1d81e8e6fccb1a1f4c065017f8bf93e1db1187651123"
+    },
+    {
+      "path": "reports/lwx-final-review-v1/pdf-comparison.json",
+      "bytes": 1351,
+      "sha256": "c8a4488f8674e2462fe1bdb2a02657b24785d8b9d7eda846edb956dfdc50b138"
+    },
+    {
+      "path": "reports/lwx-final-review-v1/tests.log",
+      "bytes": 8694,
+      "sha256": "efbe95f0fd84cbd006e94da334e43420c1b52aa27ea77bfad26b5137f8271dee"
+    },
+    {
+      "path": "reports/lwx-final-review-v1/token-audit.log",
+      "bytes": 215,
+      "sha256": "0cdd559727e57020a4f9172ef62e6a62bda47b160a46650cd438f746a8c5a942"
+    },
+    {
+      "path": "scripts/hyw_final.py",
+      "bytes": 8542,
+      "sha256": "38c6ddf653e74b6bf440fa9a030755a5ba02c6eb98317e6f40ba4a79378f17d6"
+    },
+    {
+      "path": "scripts/hyw_report.py",
+      "bytes": 28370,
+      "sha256": "c5b5adf8aeda4de21f42a77f3e5ceeeff49a84e3d06b70a87c4754f5d740ac4b"
+    },
+    {
+      "path": "scripts/lwx_final_review.py",
+      "bytes": 11661,
+      "sha256": "46c6fc02e6e0b20b5a37c2b73bbc34cf2c27981754f0214d12e41852a9a37100"
+    },
+    {
+      "path": "scripts/lwx_patch_report_overlap.py",
+      "bytes": 2355,
+      "sha256": "43a6e325b5f173d4c5b628b0706450cf39f4617ac1e579f0bc0546471f8e0a78"
+    },
+    {
+      "path": "scripts/validate_and_audit.py",
+      "bytes": 25452,
+      "sha256": "9f8e820442acef01a95b5f6e12bd2fd5c05b853d120e6b0e894429d0c435328d"
+    },
+    {
+      "path": "tests/test_benchmark_request_audit.py",
+      "bytes": 2048,
+      "sha256": "56b11b42ac95544b7c79e412b74a5abb39a9fcc69d89102e16ca7ef326ebf107"
+    },
+    {
+      "path": "tests/test_hyw_final.py",
+      "bytes": 1809,
+      "sha256": "9940d19e0f4e4af8637e12cb03fac81075a79b860280424566d8da15cf689bbf"
+    }
+  ]
+}

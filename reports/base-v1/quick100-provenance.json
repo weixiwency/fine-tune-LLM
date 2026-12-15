@@ -1,0 +1,49 @@
+{
+  "stage": "base",
+  "split": "quick100",
+  "purpose": "debug only; not added to dev totals",
+  "model": {
+    "stage": "base",
+    "base": {
+      "repo": "Qwen/Qwen2.5-0.5B",
+      "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+    }
+  },
+  "protocol_file": "configs/protocol.json",
+  "protocol_file_sha256": "fa806c2f4affe9693e98941b6f7a7816233cb2058635a856495f50e1d38d6622",
+  "source_sha256": {
+    "__init__.py": "c86ca1faace9cd78d6eb31d03ea72d39459d559f67241c8e834583eabf93f497",
+    "__main__.py": "4d53552e39936bb3f95205ffce01db193709f8b955ffb3f9a613a17e4f856806",
+    "course.py": "c435f74ae1fc58a2c2c8ad1d906f983e80119f382d2b5a2fa7e796ff2568471e",
+    "data.py": "4289351ca9f77f48a5bc2fc87252a9c0f7d127b6c30be8780bb0113d8526d2bb",
+    "inference.py": "b585939fb1c21c1081a589333f020a1569594035e725a772f13dbc6bc0076e3b",
+    "reporting.py": "a3abc8ffbff6cba3de11de8b5be727b90bda85b969dbcc22b13d8d15bb6d8f1b",
+    "runner.py": "fcc2ea40f391c8067538e61abba7e65d30550b1cc8c6225aa6e34e3dbda3af5a",
+    "scoring.py": "96e6b16e980cc81f90889bd7146eb794a64938e682152a2ef7cd66a459739650"
+  },
+  "system_prompt_sha256": "23e44712c3fc879c5b0268df176bb30a24a6a480de416da9f92276fd1db9a267",
+  "user_format_sha256": "3c31ae819ab1fa1d07d38efc7641325088c5bcbffcb18e964fd300a553284cf9",
+  "questions_sha256": "909e79801b1fed6c07fcf63441ac248e0af864b37926ab4fb97620529e70936c",
+  "answers_sha256": "8be4650f3755a7117bf825e954fcf441c75530aa617afac9ec9fc6361514b4d1",
+  "ids_sha256": "b68a30f8ba849ef831e91fd9f7b6c97c68a4d2eb6252e42686ee3e1f12a6264e",
+  "records_sha256": "e903006e4dbb3422b833a30fa9506e72a3026f1db719cb26782a0637081943fd",
+  "summary_sha256": "6d0d28c125d1ab53efec59ee8596cddbe96e8bb22afe7aec5c586bb854b83940",
+  "versions": {
+    "torch": "2.11.0",
+    "transformers": "4.57.3",
+    "peft": "0.18.0",
+    "tokenizers": "0.22.2",
+    "accelerate": "1.12.0",
+    "safetensors": "0.8.0",
+    "huggingface-hub": "0.36.2"
+  },
+  "python": "3.13.11",
+  "cuda": "13.0",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "elapsed_seconds": 104.31555391399888,
+  "git_commit": "0d7c9d53fd7e95f159abae55e3029e96c5f72696",
+  "git_dirty": true,
+  "weights_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+  "independent_hyw_review": "pending",
+  "actual_lqr_adapters": "not yet delivered"
+}

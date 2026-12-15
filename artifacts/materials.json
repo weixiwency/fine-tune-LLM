@@ -1,0 +1,229 @@
+{
+  "handoff_date": "2026-12-10",
+  "delivery_policy": "All project materials are delivered via this repository: Git files plus Release assets. Local software environments, credentials, caches, incomplete downloads and duplicate legacy runs are not deliverables.",
+  "files": [
+    {
+      "path": "artifacts/base/model/LICENSE",
+      "bytes": 11343,
+      "sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e"
+    },
+    {
+      "path": "artifacts/base/model/config.json",
+      "bytes": 681,
+      "sha256": "479dcf0c5286339e41ad3992cd08ae88a467c4187587936248e2b7c96283484b"
+    },
+    {
+      "path": "artifacts/base/model/generation_config.json",
+      "bytes": 138,
+      "sha256": "8c970692323e3ea0e9b8b0a4dca79388d31226e41f83c9fd6014804280ebf6e8"
+    },
+    {
+      "path": "artifacts/base/model/merges.txt",
+      "bytes": 1671839,
+      "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+    },
+    {
+      "path": "artifacts/base/model/tokenizer.json",
+      "bytes": 7031645,
+      "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+    },
+    {
+      "path": "artifacts/base/model/tokenizer_config.json",
+      "bytes": 7228,
+      "sha256": "c91efca15ceff6e9ee9424db58a6f59cd41294e550a86cbd07e3c1fb500b34f9"
+    },
+    {
+      "path": "artifacts/base/model/vocab.json",
+      "bytes": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    {
+      "path": "private/base-dev.log",
+      "bytes": 1397,
+      "sha256": "39d75301e443b162ce385831f81573211194be12d1370f50b88c120a970b7a5d"
+    },
+    {
+      "path": "private/base-download.json",
+      "bytes": 386,
+      "sha256": "352e78b9d41b9908cd7d7069ab4c7657ffa36c218ae178c1d8f6a54b0853280c"
+    },
+    {
+      "path": "private/base-quick100.log",
+      "bytes": 937,
+      "sha256": "874c64835eb5b11232edad88fc94a03bd1ec16b840e8ef9cc3e875f01fcc9670"
+    },
+    {
+      "path": "private/course-dev/conversion.json",
+      "bytes": 785,
+      "sha256": "c03f965dac9579261a5927020eea2479c3ad7bb6e91dfec81dc819db9fd2eddd"
+    },
+    {
+      "path": "private/course-dev/dev.answers.jsonl",
+      "bytes": 109018,
+      "sha256": "8be4650f3755a7117bf825e954fcf441c75530aa617afac9ec9fc6361514b4d1"
+    },
+    {
+      "path": "private/course-dev/dev.questions.jsonl",
+      "bytes": 529386,
+      "sha256": "909e79801b1fed6c07fcf63441ac248e0af864b37926ab4fb97620529e70936c"
+    },
+    {
+      "path": "private/course-dev/quick100.ids.json",
+      "bytes": 1954,
+      "sha256": "b68a30f8ba849ef831e91fd9f7b6c97c68a4d2eb6252e42686ee3e1f12a6264e"
+    },
+    {
+      "path": "private/handoff/lwx-base-dev-20261209.tar.gz",
+      "bytes": 438671,
+      "sha256": "91985426860cf3fee1b895bfd7e51088ecce79e4e3652f7c5e073567a822839c"
+    },
+    {
+      "path": "private/simple_363_cases.json",
+      "bytes": 1344,
+      "sha256": "7a42547f2d61e4c1374e9a84b2a0de62c178f33d51ea749fc561b6fdee0ce143"
+    },
+    {
+      "path": "private/validation-gpu.log",
+      "bytes": 4242,
+      "sha256": "2965fe2d37934863dbcd24955ce5f9c8b1702e878bb5d95d25f25391ff59d793"
+    },
+    {
+      "path": "private/validation.log",
+      "bytes": 4242,
+      "sha256": "f7b7682daf96fe83650d064dbee66a335730860ed733d20d748c10bcd9d1a183"
+    },
+    {
+      "path": "results/base-debug/quick100/manifest.json",
+      "bytes": 5665,
+      "sha256": "b098874b1e2b1950d4fccf5f25aba7047f32ad6a45d18ff2ff932f1fd04386c6"
+    },
+    {
+      "path": "results/base-debug/quick100/records.jsonl",
+      "bytes": 1208042,
+      "sha256": "e903006e4dbb3422b833a30fa9506e72a3026f1db719cb26782a0637081943fd"
+    },
+    {
+      "path": "results/base-debug/quick100/summary.json",
+      "bytes": 782,
+      "sha256": "6d0d28c125d1ab53efec59ee8596cddbe96e8bb22afe7aec5c586bb854b83940"
+    },
+    {
+      "path": "results/base-v1/dev/manifest.json",
+      "bytes": 5598,
+      "sha256": "735f60387fba583ebae2c6c3e8b812282692a7f107274f8f1b0bdd2af43555ba"
+    },
+    {
+      "path": "results/base-v1/dev/rebuilt-summary.json",
+      "bytes": 827,
+      "sha256": "335d84d78d19e253307b22aa8b3221eb00c407e9b7090808fda9c7cc2d951c4d"
+    },
+    {
+      "path": "results/base-v1/dev/records.jsonl",
+      "bytes": 5559011,
+      "sha256": "e23286aeb5a1e5f30f9a7c6082a9ee67c64fd15c785748b9b8571d326f3f5334"
+    },
+    {
+      "path": "results/base-v1/dev/summary.json",
+      "bytes": 827,
+      "sha256": "335d84d78d19e253307b22aa8b3221eb00c407e9b7090808fda9c7cc2d951c4d"
+    },
+    {
+      "path": "作业二_学生发放包/benchmark/dev_answers.jsonl",
+      "bytes": 110628,
+      "sha256": "8e500a891061b5678c68effdbf921c5e65622a125df15841832211058df3d00b"
+    },
+    {
+      "path": "作业二_学生发放包/benchmark/dev_questions.jsonl",
+      "bytes": 500534,
+      "sha256": "a92df6ffeef283d3a5d1655e0b9daad6ecb2889e6ccef42fe1edf90ebb1ab550"
+    },
+    {
+      "path": "作业二_学生发放包/benchmark/quick100_ids.csv",
+      "bytes": 2563,
+      "sha256": "5d237123c308c27ce23dd5d7cc939c5e048d51eb14a15ddcd1c671d225437786"
+    },
+    {
+      "path": "作业二_学生发放包/benchmark/system_prompt.txt",
+      "bytes": 415,
+      "sha256": "23e44712c3fc879c5b0268df176bb30a24a6a480de416da9f92276fd1db9a267"
+    },
+    {
+      "path": "作业二_学生发放包/benchmark/test_answers.jsonl",
+      "bytes": 166306,
+      "sha256": "fb14a39868dd7cc9eb73d7aaec39af69ef4fb0c066f2c722bc27280272ff07fa"
+    },
+    {
+      "path": "作业二_学生发放包/benchmark/test_questions.jsonl",
+      "bytes": 724081,
+      "sha256": "c8ae2e2a368abcfbc52410651631e094e41ba7196fb71197e63f949901319a07"
+    },
+    {
+      "path": "作业二_学生发放包/benchmark/user_message_format.txt",
+      "bytes": 107,
+      "sha256": "3c31ae819ab1fa1d07d38efc7641325088c5bcbffcb18e964fd300a553284cf9"
+    },
+    {
+      "path": "作业二_学生发放包/train/extension_pool.jsonl.gz",
+      "bytes": 19292253,
+      "sha256": "be7e1812261a6d63f42bb7fe53a78fc9cbf183154aa3f5b749a7b50f20ab6054"
+    },
+    {
+      "path": "作业二_学生发放包/train/extension_pool_ids.csv",
+      "bytes": 1007209,
+      "sha256": "8fbd7e9faf438a60c47058afdc43fec899456ee3ee0983e78ff26ac8c29fe25e"
+    },
+    {
+      "path": "作业二_学生发放包/train/initial_train.jsonl",
+      "bytes": 4023526,
+      "sha256": "9764fbd3444c9e9de2a4961f7a07b7c0401de6e8253e3bc37db8da12bb289dd4"
+    },
+    {
+      "path": "作业二_学生发放包/train/initial_train_ids.csv",
+      "bytes": 34151,
+      "sha256": "32bbc084757acc746c3337209b83c49325460040aa92866b9d8cbd54429d3fcb"
+    },
+    {
+      "path": "作业二_学生发放包/train/validation.jsonl",
+      "bytes": 386225,
+      "sha256": "8635bd13eb9b5a39f052f4507c07a257783f9e748b0deb2ed1d0de4e524ef82c"
+    },
+    {
+      "path": "作业二_学生发放包/train/validation_ids.csv",
+      "bytes": 3263,
+      "sha256": "6d865c31659de278be05948b27856bce6a728e82fc1520a83efbb9b8c46d7eb5"
+    },
+    {
+      "path": "作业二_学生发放包/大语言模型微调与应用分析.pdf",
+      "bytes": 410210,
+      "sha256": "c32d6614bdf421d9ca08dcc5e8451f40575f6a3abf92d7c024ff9e5464688192"
+    }
+  ],
+  "compressed": [
+    {
+      "source": "作业二_学生发放包/train/extension_pool.jsonl.gz",
+      "output": "作业二_学生发放包/train/extension_pool.jsonl",
+      "sha256": "d26888bce35d0efa8dcb283bd3dd943cf63715f1cb8bea80cdf2983170dbe47f",
+      "bytes": 117005463,
+      "rows": 57758
+    }
+  ],
+  "base": {
+    "repo": "Qwen/Qwen2.5-0.5B",
+    "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+    "files": [
+      "artifacts/base/model/LICENSE",
+      "artifacts/base/model/config.json",
+      "artifacts/base/model/generation_config.json",
+      "artifacts/base/model/merges.txt",
+      "artifacts/base/model/tokenizer.json",
+      "artifacts/base/model/tokenizer_config.json",
+      "artifacts/base/model/vocab.json"
+    ],
+    "weights": {
+      "output": "artifacts/base/model/model.safetensors",
+      "bytes": 988097824,
+      "sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+      "url": "https://github.com/weixiwency/fine-tune-LLM/releases/download/materials-20261210/qwen2.5-0.5b-060db649-model.safetensors"
+    }
+  }
+}

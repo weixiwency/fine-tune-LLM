@@ -30,4 +30,12 @@
 
 ## 在 GitHub 怎么接手
 
-点姓名进入自己的任务单。到交接节点时，在任务单里留一句“做完了什么、结果在哪、下一位拿它做什么”，附上对应的代码变更（PR）或结果位置。原始题目、答案和大模型文件留在组内，公开仓库放脚本、配置、汇总和复现说明。
+点姓名进入自己的任务单。到交接节点时，在任务单里留一句“做完了什么、结果在哪、下一位拿它做什么”，附上对应的代码变更（PR）或结果位置。按 2026-12-10 的交接要求，所有项目资料通过本仓库交付：代码、题目、答案、逐题输出、配置和日志提交 Git；大模型等超大文件上传本仓库 Releases，并提交下载入口与 SHA256。详见 [资料目录与验收](docs/materials.md)。
+
+## lwx 评测入口
+
+[评测规则、数据接口与复现命令](docs/evaluation.md) · [评测报告章节草稿](docs/evaluation-report.md)
+
+当前主实验 dev：Base **34/500（6.80%）**，首次微调 stage2 **233/500（46.60%）**。相较 Base，208 题改善、9 题退化；三状态表、完整逐题记录及学习率对照见 [第二轮结果](reports/lwx-stage2-v1/report.md) 和 [给 hyw/lqr 的交接说明](docs/lwx-stage2-handoff.md)。Base 原始校验保留于 [reports/base-v1](reports/base-v1/)。
+
+`python3 -m unittest discover -s tests -v` 可运行无需模型的测试，`python3 -m evaluation --help` 查看入口。首次微调主模型及减半学习率对照已评测；下一步由 hyw 根据主模型 dev 证据交付改数与消融数据，再由 lqr 从固定 Base 重训。第三轮模型和最终 test 尚未完成。逐题文件随仓库提供，位于 `results/`；历史原交接包保留在 `private/handoff/`。

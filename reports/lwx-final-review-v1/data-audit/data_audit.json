@@ -1,0 +1,265 @@
+{
+  "project_root": "作业二_学生发放包",
+  "training": {
+    "initial_train": {
+      "path": "作业二_学生发放包/train/initial_train.jsonl",
+      "ids_path": "作业二_学生发放包/train/initial_train_ids.csv",
+      "sha256": "9764fbd3444c9e9de2a4961f7a07b7c0401de6e8253e3bc37db8da12bb289dd4",
+      "counts": {
+        "records": 2000,
+        "multi_call_labels": 1034,
+        "repeated_same_tool": 401,
+        "multiple_distinct_tools": 679,
+        "exact_duplicate_records": 2,
+        "duplicate_normalized_requests": 4,
+        "extreme_call_count": 1
+      },
+      "call_count_histogram": {
+        "1": 966,
+        "2": 818,
+        "3": 159,
+        "4": 47,
+        "5": 7,
+        "6": 1,
+        "8": 1,
+        "52": 1
+      },
+      "candidate_tool_count_histogram": {
+        "1": 530,
+        "2": 407,
+        "3": 427,
+        "4": 422,
+        "5": 95,
+        "6": 48,
+        "7": 32,
+        "8": 39
+      },
+      "message_chars": {
+        "min": 694,
+        "p50": 1639,
+        "p90": 2703,
+        "p95": 3142,
+        "max": 8203,
+        "mean": 1769.86
+      },
+      "request_chars": {
+        "min": 19,
+        "p50": 100,
+        "p90": 182,
+        "p95": 228,
+        "max": 471,
+        "mean": 112.13
+      },
+      "assistant_chars": {
+        "min": 30,
+        "p50": 116,
+        "p90": 198,
+        "p95": 242,
+        "max": 4421,
+        "mean": 128.05
+      },
+      "unique_record_hashes": 1998,
+      "unique_request_hashes": 1996,
+      "request_duplicate_pairs": 4
+    },
+    "validation": {
+      "path": "作业二_学生发放包/train/validation.jsonl",
+      "ids_path": "作业二_学生发放包/train/validation_ids.csv",
+      "sha256": "8635bd13eb9b5a39f052f4507c07a257783f9e748b0deb2ed1d0de4e524ef82c",
+      "counts": {
+        "records": 200,
+        "multi_call_labels": 101,
+        "multiple_distinct_tools": 67,
+        "repeated_same_tool": 37
+      },
+      "call_count_histogram": {
+        "1": 99,
+        "2": 83,
+        "3": 12,
+        "4": 5,
+        "5": 1
+      },
+      "candidate_tool_count_histogram": {
+        "1": 58,
+        "2": 50,
+        "3": 42,
+        "4": 31,
+        "5": 7,
+        "6": 5,
+        "7": 3,
+        "8": 4
+      },
+      "message_chars": {
+        "min": 771,
+        "p50": 1494,
+        "p90": 2737,
+        "p95": 3195,
+        "max": 5792,
+        "mean": 1696.93
+      },
+      "request_chars": {
+        "min": 26,
+        "p50": 100,
+        "p90": 170,
+        "p95": 204,
+        "max": 396,
+        "mean": 109.64
+      },
+      "assistant_chars": {
+        "min": 43,
+        "p50": 118,
+        "p90": 184,
+        "p95": 224,
+        "max": 342,
+        "mean": 122.06
+      },
+      "unique_record_hashes": 200,
+      "unique_request_hashes": 200,
+      "request_duplicate_pairs": 0
+    },
+    "extension_pool": {
+      "path": "作业二_学生发放包/train/extension_pool.jsonl",
+      "ids_path": "作业二_学生发放包/train/extension_pool_ids.csv",
+      "sha256": "d26888bce35d0efa8dcb283bd3dd943cf63715f1cb8bea80cdf2983170dbe47f",
+      "counts": {
+        "records": 57758,
+        "multi_call_labels": 30403,
+        "repeated_same_tool": 12128,
+        "multiple_distinct_tools": 19702,
+        "duplicate_normalized_requests": 1721,
+        "exact_duplicate_records": 354,
+        "extreme_call_count": 38
+      },
+      "call_count_histogram": {
+        "1": 27355,
+        "2": 24520,
+        "3": 4526,
+        "4": 1004,
+        "5": 179,
+        "6": 93,
+        "7": 20,
+        "8": 11,
+        "9": 12,
+        "10": 19,
+        "11": 4,
+        "12": 6,
+        "14": 2,
+        "19": 1,
+        "20": 2,
+        "23": 1,
+        "24": 1,
+        "26": 1,
+        "30": 1
+      },
+      "candidate_tool_count_histogram": {
+        "1": 14818,
+        "2": 12265,
+        "3": 12179,
+        "4": 12614,
+        "5": 2319,
+        "6": 1407,
+        "7": 1073,
+        "8": 1083
+      },
+      "message_chars": {
+        "min": 664,
+        "p50": 1639,
+        "p90": 2821,
+        "p95": 3280,
+        "max": 9995,
+        "mean": 1783.04
+      },
+      "request_chars": {
+        "min": 16,
+        "p50": 100,
+        "p90": 183,
+        "p95": 220,
+        "max": 1330,
+        "mean": 111.93
+      },
+      "assistant_chars": {
+        "min": 30,
+        "p50": 117,
+        "p90": 200,
+        "p95": 236,
+        "max": 2081,
+        "mean": 125.92
+      },
+      "unique_record_hashes": 57404,
+      "unique_request_hashes": 56037,
+      "request_duplicate_pairs": 1721
+    }
+  },
+  "benchmark": {
+    "dev": {
+      "questions_path": "作业二_学生发放包/benchmark/dev_questions.jsonl",
+      "answers_path": "作业二_学生发放包/benchmark/dev_answers.jsonl",
+      "question_count": 500,
+      "unique_request_hashes": 458,
+      "answer_count": 500,
+      "duplicate_question_ids": 0,
+      "categories": {
+        "irrelevance": 100,
+        "multiple": 80,
+        "parallel": 80,
+        "parallel_multiple": 80,
+        "simple": 160
+      },
+      "candidate_tool_count": {
+        "min": 1,
+        "p50": 1,
+        "p90": 3,
+        "p95": 4,
+        "max": 4,
+        "mean": 1.57
+      }
+    },
+    "test": {
+      "questions_path": "作业二_学生发放包/benchmark/test_questions.jsonl",
+      "answers_path": "作业二_学生发放包/benchmark/test_answers.jsonl",
+      "question_count": 750,
+      "unique_request_hashes": 687,
+      "answer_count": 750,
+      "duplicate_question_ids": 0,
+      "categories": {
+        "irrelevance": 150,
+        "multiple": 120,
+        "parallel": 120,
+        "parallel_multiple": 120,
+        "simple": 240
+      },
+      "candidate_tool_count": {
+        "min": 1,
+        "p50": 1,
+        "p90": 3,
+        "p95": 3,
+        "max": 4,
+        "mean": 1.52
+      }
+    }
+  },
+  "quick100": {
+    "rows": 100,
+    "unique_ids": 100,
+    "missing_from_dev": 0
+  },
+  "overlaps": {
+    "initial_vs_validation_exact_records": 0,
+    "initial_vs_extension_exact_records": 16,
+    "validation_vs_extension_exact_records": 0,
+    "initial_vs_validation_normalized_requests": 0,
+    "initial_vs_extension_normalized_requests": 89,
+    "validation_vs_extension_normalized_requests": 0,
+    "train_all_vs_dev_normalized_requests": 0,
+    "train_all_vs_test_normalized_requests": 0,
+    "dev_vs_test_normalized_requests": 0
+  },
+  "issues_summary": {
+    "warning": 655
+  },
+  "issue_code_counts": {
+    "duplicate_candidate_tool_name": 260,
+    "exact_duplicate_record": 356,
+    "extreme_call_count": 39
+  }
+}

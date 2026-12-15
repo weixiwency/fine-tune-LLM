@@ -1,0 +1,9 @@
+{
+  "freeze_sha256": "6a18e167e38fc5237276925a2f2d7734ccafce46ecded5e3ab78de561976f208",
+  "preserved_base_records": 750,
+  "preserved_stage2_records": 384,
+  "new_stage2_records": 366,
+  "new_stage3_records": 750,
+  "original_prefix_preserved": true,
+  "completed_at": "2026-12-14T08:31:37.496073+00:00"
+}

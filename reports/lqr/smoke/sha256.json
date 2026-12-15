@@ -1,0 +1,13 @@
+{
+  "configs/smoke.json": "a23a7ee0a2a7dbcd2652186aac5419568f95fd867c4b0eee5cb81f9e6bdc0f0b",
+  "models/smoke/README.md": "5c0383c339f4518a06084b2c74a4e4363bf89be15691f94713b27b55ded73152",
+  "models/smoke/adapter_config.json": "1ac93e6f6e5b834c203654b6bc25ef81c7ce2f5d88697e0ea58df5cf1392b05e",
+  "models/smoke/adapter_model.safetensors": "802c97d5482e1bab2fa73c13e553cc1d79e767c0ad826734ce9603f71431edac",
+  "reports/lqr/smoke/config.json": "66190d4542f33d356dfdb3ff6702fa2dbbb103648e436249875f77c4b4f82fc2",
+  "reports/lqr/smoke/data.json": "069e7566ed1a0f1feee8036657e4fac2525011b8f609feec494233764c7bd3d2",
+  "reports/lqr/smoke/environment.json": "bc31b765755293468612b6f6a16690096bd9b6117fd77b242d7e94469d80d893",
+  "reports/lqr/smoke/history.jsonl": "a41c27ecbad2a6061e5e0e56b3ef3e61034272c28b031f6a373231be21f3848e",
+  "reports/lqr/smoke/reload.json": "a37f75faace728c57b8e05a495bb2468e3f6817fc0627175739737f7904deaff",
+  "reports/lqr/smoke/sample.json": "d2aeb63c8e04a30039c14e31182ee7a44bf805e6d9706d81d58b1f3161f1e0b1",
+  "reports/lqr/smoke/summary.json": "2735c76af5d7cfc8b764236b8cb9e685178ad23f431204ca773726c288d75933"
+}

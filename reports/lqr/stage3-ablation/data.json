@@ -1,0 +1,80 @@
+{
+  "train": "data/hyw-v1/ablation.jsonl",
+  "train_sha256": "1022399dbf7b532d3f0a1a036f0c7a531614d9666ef1c7735cffbc2c432fd3b6",
+  "validation_sha256": "8635bd13eb9b5a39f052f4507c07a257783f9e748b0deb2ed1d0de4e524ef82c",
+  "handoff": {
+    "run": "stage3-ablation",
+    "hypothesis": "Cross-domain no-call supervision increases Irrelevance correct and reduces valid false calls vs matched positives.",
+    "rebuild": "python scripts/hyw_stage3.py --write",
+    "seed": 42,
+    "source_manifest": "data/hyw-v1/ablation.sources.jsonl",
+    "source_sha256": "ee511af738bd0e7ced1959123f07987ffc81eaa0b071c9fd3a3c0c190059aa5b",
+    "data": "data/hyw-v1/ablation.jsonl",
+    "sha256": "1022399dbf7b532d3f0a1a036f0c7a531614d9666ef1c7735cffbc2c432fd3b6",
+    "rows": 2400
+  },
+  "weights": {
+    "output": "artifacts/base/model/model.safetensors",
+    "bytes": 988097824,
+    "sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "url": "https://github.com/weixiwency/fine-tune-LLM/releases/download/materials-20261210/qwen2.5-0.5b-060db649-model.safetensors"
+  },
+  "train_stats": {
+    "rows": 2400,
+    "truncated": 0,
+    "sequence": {
+      "sum": 956554,
+      "min": 163,
+      "max": 2013,
+      "p50": 362,
+      "p95": 713,
+      "p99": 939
+    },
+    "prompt": {
+      "sum": 862721,
+      "min": 145,
+      "max": 1867,
+      "p50": 323,
+      "p95": 669,
+      "p99": 888
+    },
+    "supervised": {
+      "sum": 93833,
+      "min": 12,
+      "max": 1771,
+      "p50": 34,
+      "p95": 74,
+      "p99": 107
+    },
+    "targets_over_512": 1
+  },
+  "validation_stats": {
+    "rows": 200,
+    "truncated": 0,
+    "sequence": {
+      "sum": 80669,
+      "min": 185,
+      "max": 1396,
+      "p50": 356,
+      "p95": 726,
+      "p99": 1114
+    },
+    "prompt": {
+      "sum": 72730,
+      "min": 165,
+      "max": 1299,
+      "p50": 310,
+      "p95": 682,
+      "p99": 1085
+    },
+    "supervised": {
+      "sum": 7939,
+      "min": 14,
+      "max": 112,
+      "p50": 37,
+      "p95": 69,
+      "p99": 90
+    },
+    "targets_over_512": 0
+  }
+}

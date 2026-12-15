@@ -1,0 +1,51 @@
+base quick100: 16/100
+base quick100: 32/100
+base quick100: 48/100
+base quick100: 64/100
+base quick100: 80/100
+base quick100: 96/100
+base quick100: 100/100
+{
+  "categories": {
+    "irrelevance": {
+      "correct": 0,
+      "total": 20,
+      "accuracy": 0.0
+    },
+    "multiple": {
+      "correct": 0,
+      "total": 20,
+      "accuracy": 0.0
+    },
+    "parallel": {
+      "correct": 3,
+      "total": 20,
+      "accuracy": 0.15
+    },
+    "parallel_multiple": {
+      "correct": 2,
+      "total": 20,
+      "accuracy": 0.1
+    },
+    "simple": {
+      "correct": 1,
+      "total": 20,
+      "accuracy": 0.05
+    }
+  },
+  "total": {
+    "correct": 6,
+    "total": 100,
+    "accuracy": 0.06
+  },
+  "error_tags": {
+    "arguments": 6,
+    "call_count": 11,
+    "format": 74,
+    "invalid_call_schema": 2,
+    "invalid_json": 1,
+    "not_array_prefix": 71,
+    "tool_name": 3
+  },
+  "error_tag_policy": "multi-label; counts may overlap"
+}

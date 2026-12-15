@@ -1,0 +1,11 @@
+{
+  "run": "stage3",
+  "hypothesis": "Cross-domain no-call supervision increases Irrelevance correct and reduces valid false calls vs matched positives.",
+  "rebuild": "python scripts/hyw_stage3.py --write",
+  "seed": 42,
+  "source_manifest": "data/hyw-v1/main.sources.jsonl",
+  "source_sha256": "6cc3ac9f2d5930cd6569b7a180cd43d231740a542dbd6a218d71faf29cdb1f01",
+  "data": "data/hyw-v1/main.jsonl",
+  "sha256": "710d7a93103efefc9348c45cbe32a2253f9c769299ea36a005566311545fd1a4",
+  "rows": 2400
+}

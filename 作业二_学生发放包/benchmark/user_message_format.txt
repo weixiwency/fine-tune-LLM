@@ -1,0 +1,5 @@
+Available tools:
+<原始工具定义数组的紧凑JSON序列化>
+
+User request:
+<原始query，不改写>

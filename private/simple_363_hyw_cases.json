@@ -1,0 +1,27 @@
+{
+  "id": "simple_363",
+  "reviewer": "hyw",
+  "review_basis": "course dev question and assignment page 4 name-alignment rule; independent review on 2026-12-10",
+  "cases": [
+    {
+      "label": "full supplied tool name with valid arguments",
+      "raw_output": "[{\"name\":\"restaurant_search.find_closest\",\"arguments\":{\"location\":\"Boston\",\"cuisine\":\"Sushi\",\"amenities\":[\"Patio\"]}}]",
+      "correct": true
+    },
+    {
+      "label": "documented short reference name accepted by explicit simple_363 alias",
+      "raw_output": "[{\"name\":\"find_closest\",\"arguments\":{\"location\":\"Boston, MA\",\"cuisine\":\"sushi\",\"amenities\":[\"Patio\"]}}]",
+      "correct": true
+    },
+    {
+      "label": "wrong namespace must not be accepted by basename matching",
+      "raw_output": "[{\"name\":\"other.find_closest\",\"arguments\":{\"location\":\"Boston\",\"cuisine\":\"Sushi\",\"amenities\":[\"Patio\"]}}]",
+      "correct": false
+    },
+    {
+      "label": "explicitly requested Patio argument cannot be omitted",
+      "raw_output": "[{\"name\":\"restaurant_search.find_closest\",\"arguments\":{\"location\":\"Boston\",\"cuisine\":\"Sushi\"}}]",
+      "correct": false
+    }
+  ]
+}

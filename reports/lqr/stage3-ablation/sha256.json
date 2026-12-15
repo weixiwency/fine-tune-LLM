@@ -1,0 +1,13 @@
+{
+  "configs/stage3-ablation.json": "895e6987af0e97365e9d58d220193d46fb6282d73ec0e34792bd557a3a111764",
+  "models/stage3-ablation/README.md": "5c0383c339f4518a06084b2c74a4e4363bf89be15691f94713b27b55ded73152",
+  "models/stage3-ablation/adapter_config.json": "1ac93e6f6e5b834c203654b6bc25ef81c7ce2f5d88697e0ea58df5cf1392b05e",
+  "models/stage3-ablation/adapter_model.safetensors": "13c5f47f473ce88c9d4acce8161b5a0fcd424d6a764b9c013a4541763b39ddda",
+  "reports/lqr/stage3-ablation/config.json": "b70233d73325e965336c0cefe29f304a1f8ba59128ee6295839a1b00d5537227",
+  "reports/lqr/stage3-ablation/data.json": "d85465060830f24572ab6c97a69d570fb7c3a8f31e3eb66e44b9fa79824df1bd",
+  "reports/lqr/stage3-ablation/environment.json": "bc31b765755293468612b6f6a16690096bd9b6117fd77b242d7e94469d80d893",
+  "reports/lqr/stage3-ablation/history.jsonl": "152621c7fab13c1bcbe18f73a0401e7f5a8bd4c7fa1674159beb6f1149ea840f",
+  "reports/lqr/stage3-ablation/reload.json": "877ac81fb2398b06eba82d8f8dc903f53338e09479e5a74db4158592807ec313",
+  "reports/lqr/stage3-ablation/sample.json": "d2aeb63c8e04a30039c14e31182ee7a44bf805e6d9706d81d58b1f3161f1e0b1",
+  "reports/lqr/stage3-ablation/summary.json": "47b01f9bc308b3dc737a6d5e0ccf42776827a55fb58b1ab7ad82fe99446add30"
+}

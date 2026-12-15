@@ -1,0 +1,13 @@
+Prompt: <|im_start|>system
+You are a tool-calling assistant. Given a user request and the available tool definitions, select the appropriate tools and provide their arguments. Return exactly one JSON array. Each call must be an object with the keys "name" and "arguments". Use only the supplied tools. If none of the supplied tools can fulfill the request, return []. Do not include explanations or Markdown fences. Do not execute the tools.<|im_end|>
+<|im_start|>user
+Available tools:
+[{"name":"get_3_month_historical_daily_prices","description":"Fetches 3 months of historical daily stock prices for the given ticker.","parameters":{"ticker":{"description":"The stock ticker symbol to fetch historical prices for.","type":"str","default":"AAPL"}}},{"name":"getlistbysecuritiescode","description":"Fetches the securities report data for a specified company using its securities code.","parameters":{"securities_code":{"description":"The securities code of the company whose report data is to be fetched.","type":"int","default":"7203"}}}]
+
+User request:
+Could you find the historical daily prices for Netflix and Adobe stocks for the past three months?<|im_end|>
+<|im_start|>assistant
+ Target: [{"name":"get_3_month_historical_daily_prices","arguments":{"ticker":"NFLX"}},{"name":"get_3_month_historical_daily_prices","arguments":{"ticker":"ADBE"}}]<|im_end|> First label: 236 EOS: 151645
+{'hardware': 'NVIDIA GeForce RTX 3090', 'cuda': '12.8', 'dtype': 'torch.bfloat16', 'attention': 'sdpa', 'python': '3.12.16', 'platform': 'Linux-5.4.0-216-generic-x86_64-with-glibc2.31', 'versions': {'torch': '2.11.0+cu128', 'transformers': '4.57.3', 'peft': '0.18.0', 'accelerate': '1.12.0', 'tokenizers': '0.22.2', 'safetensors': '0.8.0', 'huggingface-hub': '0.36.2'}, 'trainable': 540672, 'total': 494573440, 'trainable_percent': 0.1093208725482711}
+{'step': 1, 'epoch': 1, 'examples': 8, 'tokens': 298, 'lr': 0.0002, 'loss': 0.889270014410851, 'grad_norm': 2.918247699737549, 'validation_loss': 1.1303282802544752, 'elapsed_s': 1.6829918175935745}
+{'steps': 1, 'supervised_tokens_seen': 298, 'train_loss': 0.889270014410851, 'best_step': 1, 'best_validation_loss': 1.1303282802544752, 'selection': 'earliest minimum validation token NLL', 'order_sha256': '23d50289875db33bee54ed3a9f2db4fdced85a88f39697e2e099bd51158eb072', 'elapsed_s': 1.6830749632790685, 'peak_cuda_allocated_mib': 3358.33544921875, 'peak_cuda_reserved_mib': 3898.0} Reload verified: 1.015625

@@ -1,0 +1,3 @@
+stage2 d494772d339b093a3901ae9f3e49945c132bb98b67a2824e5df8b383f1426b3c best (0.2968966811651366, 250)
+stage2-half bcef2f89581c46c8c9ba5e22ca90cd13f2814c319cd0deb07864569c8a58cbd6 best (0.30855973725775987, 250)
+Both adapters verified. Same data, environment, hyperparameters except LR, and order.

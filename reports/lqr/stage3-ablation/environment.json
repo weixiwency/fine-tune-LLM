@@ -1,0 +1,20 @@
+{
+  "hardware": "NVIDIA GeForce RTX 3090",
+  "cuda": "12.8",
+  "dtype": "torch.bfloat16",
+  "attention": "sdpa",
+  "python": "3.12.16",
+  "platform": "Linux-5.4.0-216-generic-x86_64-with-glibc2.31",
+  "versions": {
+    "torch": "2.11.0+cu128",
+    "transformers": "4.57.3",
+    "peft": "0.18.0",
+    "accelerate": "1.12.0",
+    "tokenizers": "0.22.2",
+    "safetensors": "0.8.0",
+    "huggingface-hub": "0.36.2"
+  },
+  "trainable": 540672,
+  "total": 494573440,
+  "trainable_percent": 0.1093208725482711
+}

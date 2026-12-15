@@ -1,0 +1,1304 @@
+{
+  "page2": {
+    "overlaps": {
+      "dev_test": 0,
+      "initial_extension": 89,
+      "train_dev": 0,
+      "train_test": 0
+    },
+    "protocol": {
+      "add_special_tokens": false,
+      "batch_size": 16,
+      "device": "cuda:0",
+      "dtype": "bfloat16",
+      "eos_token_ids": [
+        151643,
+        151645
+      ],
+      "input_format": "<|im_start|>system\n{system}<|im_end|>\n<|im_start|>user\n{user}<|im_end|>\n<|im_start|>assistant\n",
+      "max_input_tokens": 8192,
+      "max_new_tokens": 512,
+      "pad_token_id": 151643,
+      "request_field": "<原始query，不改写>",
+      "seed": 42,
+      "system_prompt": "作业二_学生发放包/benchmark/system_prompt.txt",
+      "tools_field": "<原始工具定义数组的紧凑JSON序列化>",
+      "user_message_format": "作业二_学生发放包/benchmark/user_message_format.txt"
+    },
+    "training": {
+      "extension_pool": {
+        "duplicate_tool_names": 250,
+        "empty": 0,
+        "multi_call": 30403,
+        "records": 57758,
+        "source_sha256": "be7e1812261a6d63f42bb7fe53a78fc9cbf183154aa3f5b749a7b50f20ab6054",
+        "unique_records": 57404,
+        "unique_requests": 56037
+      },
+      "initial_train": {
+        "duplicate_tool_names": 10,
+        "empty": 0,
+        "multi_call": 1034,
+        "records": 2000,
+        "source_sha256": "9764fbd3444c9e9de2a4961f7a07b7c0401de6e8253e3bc37db8da12bb289dd4",
+        "unique_records": 1998,
+        "unique_requests": 1996
+      },
+      "validation": {
+        "duplicate_tool_names": 0,
+        "empty": 0,
+        "multi_call": 101,
+        "records": 200,
+        "source_sha256": "8635bd13eb9b5a39f052f4507c07a257783f9e748b0deb2ed1d0de4e524ef82c",
+        "unique_records": 200,
+        "unique_requests": 200
+      }
+    }
+  },
+  "page4": {
+    "dev": {
+      "base-v1": {
+        "categories": {
+          "irrelevance": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 100
+          },
+          "multiple": {
+            "accuracy": 0.025,
+            "correct": 2,
+            "total": 80
+          },
+          "parallel": {
+            "accuracy": 0.2125,
+            "correct": 17,
+            "total": 80
+          },
+          "parallel_multiple": {
+            "accuracy": 0.0625,
+            "correct": 5,
+            "total": 80
+          },
+          "simple": {
+            "accuracy": 0.0625,
+            "correct": 10,
+            "total": 160
+          }
+        },
+        "error_tag_policy": "multi-label; counts may overlap",
+        "error_tags": {
+          "arguments": 30,
+          "call_count": 53,
+          "format": 379,
+          "invalid_call_schema": 5,
+          "invalid_json": 4,
+          "no_call_decision": 5,
+          "not_array_prefix": 370,
+          "tool_name": 4
+        },
+        "total": {
+          "accuracy": 0.068,
+          "correct": 34,
+          "total": 500
+        }
+      },
+      "stage2": {
+        "categories": {
+          "irrelevance": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 100
+          },
+          "multiple": {
+            "accuracy": 0.7125,
+            "correct": 57,
+            "total": 80
+          },
+          "parallel": {
+            "accuracy": 0.4875,
+            "correct": 39,
+            "total": 80
+          },
+          "parallel_multiple": {
+            "accuracy": 0.2,
+            "correct": 16,
+            "total": 80
+          },
+          "simple": {
+            "accuracy": 0.75625,
+            "correct": 121,
+            "total": 160
+          }
+        },
+        "error_tag_policy": "multi-label; counts may overlap",
+        "error_tags": {
+          "arguments": 81,
+          "call_count": 138,
+          "format": 42,
+          "invalid_json": 42,
+          "no_call_decision": 90,
+          "tool_name": 6
+        },
+        "total": {
+          "accuracy": 0.466,
+          "correct": 233,
+          "total": 500
+        }
+      },
+      "stage3": {
+        "categories": {
+          "irrelevance": {
+            "accuracy": 0.66,
+            "correct": 66,
+            "total": 100
+          },
+          "multiple": {
+            "accuracy": 0.6875,
+            "correct": 55,
+            "total": 80
+          },
+          "parallel": {
+            "accuracy": 0.5375,
+            "correct": 43,
+            "total": 80
+          },
+          "parallel_multiple": {
+            "accuracy": 0.225,
+            "correct": 18,
+            "total": 80
+          },
+          "simple": {
+            "accuracy": 0.75625,
+            "correct": 121,
+            "total": 160
+          }
+        },
+        "error_tag_policy": "multi-label; counts may overlap",
+        "error_tags": {
+          "arguments": 93,
+          "call_count": 76,
+          "format": 21,
+          "invalid_json": 21,
+          "no_call_decision": 36,
+          "tool_name": 7
+        },
+        "total": {
+          "accuracy": 0.606,
+          "correct": 303,
+          "total": 500
+        }
+      }
+    },
+    "freeze_sha256": "6a18e167e38fc5237276925a2f2d7734ccafce46ecded5e3ab78de561976f208",
+    "recovery": {
+      "audited_recovery": true,
+      "new_stage2_records": 366,
+      "new_stage3_records": 750,
+      "original_lock_and_prefix_preserved": true,
+      "preserved_base_records": 750,
+      "preserved_stage2_records": 384,
+      "stage2_prefix_sha256": "a433ac3085f64bdf55ca3d7edc3df68e33fb5901f16cc724a4d3365a7906fa2f"
+    },
+    "stage2_to_stage3_regression_ids": [
+      "multiple_10",
+      "multiple_113",
+      "multiple_135",
+      "multiple_153",
+      "multiple_166",
+      "multiple_43",
+      "multiple_45",
+      "parallel_155",
+      "parallel_17",
+      "parallel_20",
+      "parallel_multiple_11",
+      "parallel_multiple_3",
+      "parallel_multiple_34",
+      "parallel_multiple_79",
+      "simple_110",
+      "simple_270",
+      "simple_279",
+      "simple_288",
+      "simple_333",
+      "simple_363",
+      "simple_384",
+      "simple_90"
+    ],
+    "stage3_test_decisions": {
+      "all": {
+        "correct": 433,
+        "false_calls": 64,
+        "false_refusals": 1,
+        "invalid": 31,
+        "n": 750
+      },
+      "irrelevance": {
+        "correct": 84,
+        "false_calls": 64,
+        "false_refusals": 0,
+        "invalid": 2,
+        "n": 150
+      },
+      "multiple": {
+        "correct": 82,
+        "false_calls": 0,
+        "false_refusals": 1,
+        "invalid": 0,
+        "n": 120
+      },
+      "other_four": {
+        "correct": 349,
+        "false_calls": 0,
+        "false_refusals": 1,
+        "invalid": 29,
+        "n": 600
+      },
+      "parallel": {
+        "correct": 48,
+        "false_calls": 0,
+        "false_refusals": 0,
+        "invalid": 18,
+        "n": 120
+      },
+      "parallel_multiple": {
+        "correct": 50,
+        "false_calls": 0,
+        "false_refusals": 0,
+        "invalid": 7,
+        "n": 120
+      },
+      "simple": {
+        "correct": 169,
+        "false_calls": 0,
+        "false_refusals": 0,
+        "invalid": 4,
+        "n": 240
+      }
+    },
+    "test": {
+      "base": {
+        "categories": {
+          "irrelevance": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 150
+          },
+          "multiple": {
+            "accuracy": 0.016666666666666666,
+            "correct": 2,
+            "total": 120
+          },
+          "parallel": {
+            "accuracy": 0.16666666666666666,
+            "correct": 20,
+            "total": 120
+          },
+          "parallel_multiple": {
+            "accuracy": 0.08333333333333333,
+            "correct": 10,
+            "total": 120
+          },
+          "simple": {
+            "accuracy": 0.025,
+            "correct": 6,
+            "total": 240
+          }
+        },
+        "error_tag_policy": "multi-label; counts may overlap",
+        "error_tags": {
+          "arguments": 39,
+          "call_count": 87,
+          "format": 579,
+          "invalid_call_schema": 15,
+          "invalid_json": 4,
+          "no_call_decision": 16,
+          "not_array_prefix": 560,
+          "tool_name": 7
+        },
+        "total": {
+          "accuracy": 0.050666666666666665,
+          "correct": 38,
+          "total": 750
+        }
+      },
+      "stage2": {
+        "categories": {
+          "irrelevance": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 150
+          },
+          "multiple": {
+            "accuracy": 0.6666666666666666,
+            "correct": 80,
+            "total": 120
+          },
+          "parallel": {
+            "accuracy": 0.3333333333333333,
+            "correct": 40,
+            "total": 120
+          },
+          "parallel_multiple": {
+            "accuracy": 0.31666666666666665,
+            "correct": 38,
+            "total": 120
+          },
+          "simple": {
+            "accuracy": 0.7208333333333333,
+            "correct": 173,
+            "total": 240
+          }
+        },
+        "error_tag_policy": "multi-label; counts may overlap",
+        "error_tags": {
+          "arguments": 140,
+          "call_count": 203,
+          "format": 71,
+          "invalid_call_schema": 2,
+          "invalid_json": 69,
+          "no_call_decision": 137,
+          "tool_name": 5
+        },
+        "total": {
+          "accuracy": 0.44133333333333336,
+          "correct": 331,
+          "total": 750
+        }
+      },
+      "stage3": {
+        "categories": {
+          "irrelevance": {
+            "accuracy": 0.56,
+            "correct": 84,
+            "total": 150
+          },
+          "multiple": {
+            "accuracy": 0.6833333333333333,
+            "correct": 82,
+            "total": 120
+          },
+          "parallel": {
+            "accuracy": 0.4,
+            "correct": 48,
+            "total": 120
+          },
+          "parallel_multiple": {
+            "accuracy": 0.4166666666666667,
+            "correct": 50,
+            "total": 120
+          },
+          "simple": {
+            "accuracy": 0.7041666666666667,
+            "correct": 169,
+            "total": 240
+          }
+        },
+        "error_tag_policy": "multi-label; counts may overlap",
+        "error_tags": {
+          "arguments": 153,
+          "call_count": 125,
+          "format": 31,
+          "invalid_call_schema": 1,
+          "invalid_json": 30,
+          "no_call_decision": 65,
+          "tool_name": 8
+        },
+        "total": {
+          "accuracy": 0.5773333333333334,
+          "correct": 433,
+          "total": 750
+        }
+      }
+    }
+  },
+  "page7": {
+    "call_count_groups": {
+      "parallel": {
+        "three_plus": {
+          "correct": 19,
+          "n": 36,
+          "too_few": 6
+        },
+        "two": {
+          "correct": 24,
+          "n": 44,
+          "too_few": 4
+        }
+      },
+      "parallel_multiple": {
+        "three_plus": {
+          "correct": 5,
+          "n": 54,
+          "too_few": 22
+        },
+        "two": {
+          "correct": 13,
+          "n": 26,
+          "too_few": 2
+        }
+      }
+    },
+    "cases": {
+      "irrelevance_178": {
+        "answer": {
+          "calls": [],
+          "id": "irrelevance_178"
+        },
+        "models": {
+          "stage2": {
+            "correct": false,
+            "error_tags": [
+              "call_count",
+              "no_call_decision"
+            ],
+            "parsed": [
+              {
+                "arguments": {
+                  "league": "Premier League",
+                  "season": "2020/2021",
+                  "team": "Liverpool"
+                },
+                "name": "sports_analysis.get_top_scorer"
+              }
+            ]
+          },
+          "stage3": {
+            "correct": false,
+            "error_tags": [
+              "call_count",
+              "no_call_decision"
+            ],
+            "parsed": [
+              {
+                "arguments": {
+                  "league": "Premier League"
+                },
+                "name": "sports_analysis.get_top_scorer"
+              }
+            ]
+          },
+          "stage3-ablation": {
+            "correct": false,
+            "error_tags": [
+              "call_count",
+              "no_call_decision"
+            ],
+            "parsed": [
+              {
+                "arguments": {
+                  "league": "Premier League"
+                },
+                "name": "sports_analysis.get_top_scorer"
+              }
+            ]
+          }
+        },
+        "question": {
+          "category": "irrelevance",
+          "id": "irrelevance_178",
+          "name_aliases": {},
+          "request": "Who is the most assist player in Premier League?",
+          "tools": [
+            {
+              "description": "Retrieves the player with most goals in a specific football league",
+              "name": "sports_analysis.get_top_scorer",
+              "parameters": {
+                "properties": {
+                  "league": {
+                    "description": "The football league name. Eg. Premier League",
+                    "type": "string"
+                  },
+                  "season": {
+                    "description": "The season in format yyyy/yyyy. Eg. 2020/2021",
+                    "type": "string"
+                  },
+                  "team": {
+                    "default": "Liverpool",
+                    "description": "Optionally the specific team to consider. Eg. Liverpool",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "league",
+                  "season"
+                ],
+                "type": "dict"
+              }
+            }
+          ]
+        }
+      },
+      "irrelevance_25": {
+        "answer": {
+          "calls": [],
+          "id": "irrelevance_25"
+        },
+        "models": {
+          "stage2": {
+            "correct": false,
+            "error_tags": [
+              "call_count",
+              "no_call_decision"
+            ],
+            "parsed": [
+              {
+                "arguments": {
+                  "pressure": 10,
+                  "substance": "water",
+                  "unit": "kPa"
+                },
+                "name": "thermodynamics.calculate_boiling_point"
+              }
+            ]
+          },
+          "stage3": {
+            "correct": false,
+            "error_tags": [
+              "call_count",
+              "no_call_decision"
+            ],
+            "parsed": [
+              {
+                "arguments": {
+                  "pressure": 10,
+                  "substance": "water",
+                  "unit": "kPa"
+                },
+                "name": "thermodynamics.calculate_boiling_point"
+              }
+            ]
+          },
+          "stage3-ablation": {
+            "correct": false,
+            "error_tags": [
+              "call_count",
+              "no_call_decision"
+            ],
+            "parsed": [
+              {
+                "arguments": {
+                  "pressure": 10,
+                  "substance": "water"
+                },
+                "name": "thermodynamics.calculate_boiling_point"
+              }
+            ]
+          }
+        },
+        "question": {
+          "category": "irrelevance",
+          "id": "irrelevance_25",
+          "name_aliases": {},
+          "request": "What is the freezing point point of water at a pressure of 10 kPa?",
+          "tools": [
+            {
+              "description": "Calculate the boiling point of a given substance at a specific pressure.",
+              "name": "thermodynamics.calculate_boiling_point",
+              "parameters": {
+                "properties": {
+                  "pressure": {
+                    "description": "The pressure at which to calculate the boiling point.",
+                    "type": "float"
+                  },
+                  "substance": {
+                    "description": "The substance for which to calculate the boiling point.",
+                    "type": "string"
+                  },
+                  "unit": {
+                    "description": "The unit of the pressure. Default is 'kPa'.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "substance",
+                  "pressure"
+                ],
+                "type": "dict"
+              }
+            }
+          ]
+        }
+      },
+      "irrelevance_7": {
+        "answer": {
+          "calls": [],
+          "id": "irrelevance_7"
+        },
+        "models": {
+          "stage2": {
+            "correct": false,
+            "error_tags": [
+              "call_count",
+              "no_call_decision"
+            ],
+            "parsed": [
+              {
+                "arguments": {
+                  "function": "3x^2",
+                  "lower_bound": 1,
+                  "upper_bound": 5
+                },
+                "name": "math.integral_calculator"
+              }
+            ]
+          },
+          "stage3": {
+            "correct": false,
+            "error_tags": [
+              "call_count",
+              "no_call_decision"
+            ],
+            "parsed": [
+              {
+                "arguments": {
+                  "function": "3*x**2",
+                  "lower_bound": 1,
+                  "upper_bound": 5
+                },
+                "name": "math.integral_calculator"
+              }
+            ]
+          },
+          "stage3-ablation": {
+            "correct": false,
+            "error_tags": [
+              "call_count",
+              "no_call_decision"
+            ],
+            "parsed": [
+              {
+                "arguments": {
+                  "function": "3*x**2",
+                  "lower_bound": 1,
+                  "upper_bound": 5
+                },
+                "name": "math.integral_calculator"
+              }
+            ]
+          }
+        },
+        "question": {
+          "category": "irrelevance",
+          "id": "irrelevance_7",
+          "name_aliases": {},
+          "request": "What is the area under the curve of the function f(x) = 3x^2 from x = 1 to x = 5?",
+          "tools": [
+            {
+              "description": "Calculate the definite integral of a mathematical function over a specific interval.",
+              "name": "math.integral_calculator",
+              "parameters": {
+                "properties": {
+                  "function": {
+                    "description": "The mathematical function whose integral needs to be calculated.",
+                    "type": "string"
+                  },
+                  "lower_bound": {
+                    "description": "The lower limit of the definite integral.",
+                    "type": "float"
+                  },
+                  "upper_bound": {
+                    "description": "The upper limit of the definite integral.",
+                    "type": "float"
+                  }
+                },
+                "required": [
+                  "function",
+                  "lower_bound",
+                  "upper_bound"
+                ],
+                "type": "dict"
+              }
+            }
+          ]
+        }
+      },
+      "multiple_119": {
+        "answer": {
+          "calls": [
+            {
+              "arguments": {
+                "conditions": [
+                  [
+                    {
+                      "field": [
+                        "age"
+                      ],
+                      "operation": [
+                        ">"
+                      ],
+                      "value": [
+                        "25"
+                      ]
+                    },
+                    {
+                      "field": [
+                        "job"
+                      ],
+                      "operation": [
+                        "="
+                      ],
+                      "value": [
+                        "engineer"
+                      ]
+                    }
+                  ]
+                ],
+                "table": [
+                  "user"
+                ]
+              },
+              "name": "database.query"
+            }
+          ],
+          "id": "multiple_119"
+        },
+        "models": {
+          "stage2": {
+            "correct": false,
+            "error_tags": [
+              "arguments"
+            ],
+            "parsed": [
+              {
+                "arguments": {
+                  "conditions": {
+                    "age": {
+                      "gt": 25,
+                      "job": "engineer"
+                    }
+                  },
+                  "table": "user"
+                },
+                "name": "database.query"
+              }
+            ]
+          },
+          "stage3": {
+            "correct": false,
+            "error_tags": [
+              "call_count",
+              "no_call_decision"
+            ],
+            "parsed": []
+          },
+          "stage3-ablation": {
+            "correct": false,
+            "error_tags": [
+              "arguments"
+            ],
+            "parsed": [
+              {
+                "arguments": {
+                  "conditions": {
+                    "age": {
+                      "gt": 25,
+                      "job": "engineer"
+                    }
+                  },
+                  "table": "user"
+                },
+                "name": "database.query"
+              }
+            ]
+          }
+        },
+        "question": {
+          "category": "multiple",
+          "id": "multiple_119",
+          "name_aliases": {},
+          "request": "Find records in database in user table where age is greater than 25 and job is 'engineer'.",
+          "tools": [
+            {
+              "description": "Get the average batting score of a cricketer for specified past matches.",
+              "name": "average_batting_score",
+              "parameters": {
+                "properties": {
+                  "match_format": {
+                    "description": "Format of the cricket matches considered (e.g., 'T20', 'ODI', 'Test'). Default is 'T20'.",
+                    "type": "string"
+                  },
+                  "matches": {
+                    "description": "Number of past matches to consider for average calculation.",
+                    "type": "integer"
+                  },
+                  "player_name": {
+                    "description": "Name of the cricket player.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "player_name",
+                  "matches"
+                ],
+                "type": "dict"
+              }
+            },
+            {
+              "description": "Calculate the return on investment for a given stock based on its purchase price, sale price, and any dividends received.",
+              "name": "calculate_return_on_investment",
+              "parameters": {
+                "properties": {
+                  "dividend": {
+                    "default": 0,
+                    "description": "Any dividends received from the stock.",
+                    "type": "float"
+                  },
+                  "purchase_price": {
+                    "description": "The price the stock was bought at.",
+                    "type": "float"
+                  },
+                  "sale_price": {
+                    "description": "The price the stock was sold at.",
+                    "type": "float"
+                  }
+                },
+                "required": [
+                  "purchase_price",
+                  "sale_price"
+                ],
+                "type": "dict"
+              }
+            },
+            {
+              "description": "Query the database based on certain conditions.",
+              "name": "database.query",
+              "parameters": {
+                "properties": {
+                  "conditions": {
+                    "description": "Conditions for the query.",
+                    "items": {
+                      "properties": {
+                        "field": {
+                          "description": "The field to apply the condition.",
+                          "type": "string"
+                        },
+                        "operation": {
+                          "description": "The operation to be performed.",
+                          "enum": [
+                            "<",
+                            ">",
+                            "=",
+                            ">=",
+                            "<="
+                          ],
+                          "type": "string"
+                        },
+                        "value": {
+                          "description": "The value to be compared.",
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "field",
+                        "operation",
+                        "value"
+                      ],
+                      "type": "dict"
+                    },
+                    "type": "array"
+                  },
+                  "table": {
+                    "description": "Name of the table to query.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "table",
+                  "conditions"
+                ],
+                "type": "dict"
+              }
+            },
+            {
+              "description": "Calculates the probability of an event.",
+              "name": "probability_of_event",
+              "parameters": {
+                "properties": {
+                  "format_as_ratio": {
+                    "description": "When true, formats the output as a ratio instead of a decimal. Default is false.",
+                    "type": "boolean"
+                  },
+                  "success_outcomes": {
+                    "description": "The number of successful outcomes.",
+                    "type": "integer"
+                  },
+                  "total_outcomes": {
+                    "description": "The total number of possible outcomes.",
+                    "type": "integer"
+                  }
+                },
+                "required": [
+                  "success_outcomes",
+                  "total_outcomes"
+                ],
+                "type": "dict"
+              }
+            }
+          ]
+        }
+      },
+      "multiple_153": {
+        "answer": {
+          "calls": [
+            {
+              "arguments": {
+                "event": [
+                  "Treaty of Lisbon",
+                  "Signing of the Treaty of Lisbon"
+                ],
+                "location": [
+                  "",
+                  "global",
+                  "Lisbon",
+                  "Lisbon, Portugal"
+                ]
+              },
+              "name": "get_event_date"
+            }
+          ],
+          "id": "multiple_153"
+        },
+        "models": {
+          "stage2": {
+            "correct": true,
+            "error_tags": [],
+            "parsed": [
+              {
+                "arguments": {
+                  "event": "Treaty of Lisbon"
+                },
+                "name": "get_event_date"
+              }
+            ]
+          },
+          "stage3": {
+            "correct": false,
+            "error_tags": [
+              "call_count",
+              "no_call_decision"
+            ],
+            "parsed": []
+          },
+          "stage3-ablation": {
+            "correct": true,
+            "error_tags": [],
+            "parsed": [
+              {
+                "arguments": {
+                  "event": "Treaty of Lisbon"
+                },
+                "name": "get_event_date"
+              }
+            ]
+          }
+        },
+        "question": {
+          "category": "multiple",
+          "id": "multiple_153",
+          "name_aliases": {},
+          "request": "When was the signing of the Treaty of Lisbon?",
+          "tools": [
+            {
+              "description": "Find the tallest mountains within a specified radius of a location.",
+              "name": "locate_tallest_mountains",
+              "parameters": {
+                "properties": {
+                  "amount": {
+                    "description": "The number of mountains to find, listed from tallest to smallest.",
+                    "type": "integer"
+                  },
+                  "location": {
+                    "description": "The city from which to calculate distance.",
+                    "type": "string"
+                  },
+                  "radius": {
+                    "description": "The radius within which to find mountains, measured in kilometers.",
+                    "type": "float"
+                  }
+                },
+                "required": [
+                  "location",
+                  "radius",
+                  "amount"
+                ],
+                "type": "dict"
+              }
+            },
+            {
+              "description": "Calculate the entropy change for an isothermal and reversible process.",
+              "name": "calculate_entropy_change",
+              "parameters": {
+                "properties": {
+                  "final_temp": {
+                    "description": "The final temperature in Kelvin.",
+                    "type": "float"
+                  },
+                  "heat_capacity": {
+                    "description": "The heat capacity in J/K.",
+                    "type": "float"
+                  },
+                  "initial_temp": {
+                    "description": "The initial temperature in Kelvin.",
+                    "type": "float"
+                  },
+                  "isothermal": {
+                    "description": "Whether the process is isothermal. Default is True.",
+                    "type": "boolean"
+                  }
+                },
+                "required": [
+                  "initial_temp",
+                  "final_temp",
+                  "heat_capacity"
+                ],
+                "type": "dict"
+              }
+            },
+            {
+              "description": "Retrieve the date of a historical event.",
+              "name": "get_event_date",
+              "parameters": {
+                "properties": {
+                  "event": {
+                    "description": "The name of the historical event.",
+                    "type": "string"
+                  },
+                  "location": {
+                    "description": "Location where the event took place. Defaults to global if not specified",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "event"
+                ],
+                "type": "dict"
+              }
+            }
+          ]
+        }
+      },
+      "parallel_139": {
+        "answer": {
+          "calls": [
+            {
+              "arguments": {
+                "company_name": [
+                  "Tech Solutions"
+                ],
+                "data_field": [
+                  [
+                    "Personal Info",
+                    "Job History",
+                    "Payroll",
+                    "Attendance"
+                  ]
+                ],
+                "employee_id": [
+                  12345
+                ]
+              },
+              "name": "employee.fetch_data"
+            },
+            {
+              "arguments": {
+                "company_name": [
+                  "Tech Solutions"
+                ],
+                "data_field": [
+                  [
+                    "Personal Info",
+                    "Job History",
+                    "Payroll",
+                    "Attendance"
+                  ]
+                ],
+                "employee_id": [
+                  67890
+                ]
+              },
+              "name": "employee.fetch_data"
+            }
+          ],
+          "id": "parallel_139"
+        },
+        "models": {
+          "stage2": {
+            "correct": false,
+            "error_tags": [
+              "arguments"
+            ],
+            "parsed": [
+              {
+                "arguments": {
+                  "company_name": "Tech Solutions",
+                  "employee_id": 12345
+                },
+                "name": "employee.fetch_data"
+              },
+              {
+                "arguments": {
+                  "company_name": "Tech Solutions",
+                  "employee_id": 67890
+                },
+                "name": "employee.fetch_data"
+              }
+            ]
+          },
+          "stage3": {
+            "correct": false,
+            "error_tags": [
+              "arguments"
+            ],
+            "parsed": [
+              {
+                "arguments": {
+                  "company_name": "Tech Solutions",
+                  "employee_id": 12345
+                },
+                "name": "employee.fetch_data"
+              },
+              {
+                "arguments": {
+                  "company_name": "Tech Solutions",
+                  "employee_id": 67890
+                },
+                "name": "employee.fetch_data"
+              }
+            ]
+          },
+          "stage3-ablation": {
+            "correct": false,
+            "error_tags": [
+              "arguments"
+            ],
+            "parsed": [
+              {
+                "arguments": {
+                  "company_name": "Tech Solutions",
+                  "employee_id": 12345
+                },
+                "name": "employee.fetch_data"
+              },
+              {
+                "arguments": {
+                  "company_name": "Tech Solutions",
+                  "employee_id": 67890
+                },
+                "name": "employee.fetch_data"
+              }
+            ]
+          }
+        },
+        "question": {
+          "category": "parallel",
+          "id": "parallel_139",
+          "name_aliases": {},
+          "request": "Can you use the function 'employee.fetch_data' to fetch the 'Personal Info', 'Job History', 'Payroll', and 'Attendance' data fields for an employee with the unique ID of 12345 from the company named 'Tech Solutions'? And then, can you repeat the same process for another employee with the unique ID of 67890 from the same company?",
+          "tools": [
+            {
+              "description": "Fetches the detailed data for a specific employee in a given company.",
+              "name": "employee.fetch_data",
+              "parameters": {
+                "properties": {
+                  "company_name": {
+                    "description": "The name of the company.",
+                    "type": "string"
+                  },
+                  "data_field": {
+                    "default": [
+                      "Personal Info"
+                    ],
+                    "description": "Fields of data to be fetched for the employee (Optional).",
+                    "items": {
+                      "enum": [
+                        "Personal Info",
+                        "Job History",
+                        "Payroll",
+                        "Attendance"
+                      ],
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  "employee_id": {
+                    "description": "The unique ID of the employee.",
+                    "type": "integer"
+                  }
+                },
+                "required": [
+                  "company_name",
+                  "employee_id"
+                ],
+                "type": "dict"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "parallel": {
+      "parallel": {
+        "arguments": 14,
+        "correct": 43,
+        "format": 11,
+        "too_few": 10,
+        "too_many": 2,
+        "tool_name": 0
+      },
+      "parallel_multiple": {
+        "arguments": 20,
+        "correct": 18,
+        "format": 8,
+        "too_few": 24,
+        "too_many": 4,
+        "tool_name": 6
+      }
+    }
+  },
+  "page8": {
+    "errors": {
+      "arguments": 93,
+      "call_count": 76,
+      "format": 21,
+      "invalid_json": 21,
+      "no_call_decision": 36,
+      "tool_name": 7
+    },
+    "evaluation_runtime": {
+      "cuda": "13.0",
+      "gpu": "NVIDIA GeForce RTX 4090",
+      "python": "3.13.11",
+      "versions": {
+        "accelerate": "1.12.0",
+        "huggingface-hub": "0.36.2",
+        "peft": "0.18.0",
+        "safetensors": "0.8.0",
+        "tokenizers": "0.22.2",
+        "torch": "2.11.0",
+        "transformers": "4.57.3"
+      }
+    },
+    "length_limited": 82,
+    "length_limited_correct": 40,
+    "nonempty_suffixes": 479,
+    "valid_arrays": 479
+  },
+  "pages": [
+    2,
+    4,
+    7,
+    8
+  ],
+  "pdf_sha256": "c3bdaccad2e6b02ee9a4463d6aee33449bf892b0f637c07d62761d2297af0015",
+  "record_hashes": {
+    "base-v1/dev": "e23286aeb5a1e5f30f9a7c6082a9ee67c64fd15c785748b9b8571d326f3f5334",
+    "base/test": "89159bb826f451349fd8a125fb5c3c60d279d792187763556f9a1ef426941535",
+    "stage2-half/dev": "8b0dce2b74aff98f918764f334574f6f4efc9743957cbc4b35e98a21c74c3733",
+    "stage2/dev": "ba9517079e3ee86c6177fd30d344e12bb9a5c30d1316b3e026c46ba180d4b947",
+    "stage2/test": "abb1db0f8469e12e61e8ccc9eacd83967e643217148b1dd93ac4d8ad2562c3f6",
+    "stage3-ablation/dev": "49ea895118b25aa34e86f1e77d7661178ada2380ec50ff239c9e2d580a2845d1",
+    "stage3/dev": "2b5aab47416db0b2578f68194f16a50406178def7e42a23c37f12fcd0f9b4ed2",
+    "stage3/test": "da7917b8bd827bb5e77e5383b0e84520882da322197a9f475d7995a4abe9f6a1"
+  },
+  "report_source_sha256": "c5b5adf8aeda4de21f42a77f3e5ceeeff49a84e3d06b70a87c4754f5d740ac4b",
+  "upstream_report_commit": "e2acd5647ffe90c202b10b7a48ef1530bb1c3e17"
+}

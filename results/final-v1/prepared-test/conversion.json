@@ -1,0 +1,16 @@
+{
+  "split": "test",
+  "category_counts": {
+    "simple": 240,
+    "multiple": 120,
+    "parallel": 120,
+    "parallel_multiple": 120,
+    "irrelevance": 150
+  },
+  "source_questions_sha256": "c8ae2e2a368abcfbc52410651631e094e41ba7196fb71197e63f949901319a07",
+  "source_answers_sha256": "fb14a39868dd7cc9eb73d7aaec39af69ef4fb0c066f2c722bc27280272ff07fa",
+  "questions_sha256": "ffde8de5da581ba026835524d4178b14da51d36adb4fade8fcc010eee988b7b7",
+  "answers_sha256": "776e92878390e8cf603fd85cdf741d2a22b2efd880a0728fe6e1ae205b86a39a",
+  "name_aliases": {},
+  "name_aliases_source": "exact name first; bare reference names require a unique tool basename; simple_363 documented on course page 4"
+}

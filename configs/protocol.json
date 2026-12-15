@@ -1,0 +1,19 @@
+{
+  "system_prompt": "作业二_学生发放包/benchmark/system_prompt.txt",
+  "user_message_format": "作业二_学生发放包/benchmark/user_message_format.txt",
+  "tools_field": "<原始工具定义数组的紧凑JSON序列化>",
+  "request_field": "<原始query，不改写>",
+  "input_format": "<|im_start|>system\n{system}<|im_end|>\n<|im_start|>user\n{user}<|im_end|>\n<|im_start|>assistant\n",
+  "max_input_tokens": 8192,
+  "max_new_tokens": 512,
+  "eos_token_ids": [
+    151643,
+    151645
+  ],
+  "pad_token_id": 151643,
+  "add_special_tokens": false,
+  "seed": 42,
+  "dtype": "bfloat16",
+  "device": "cuda:0",
+  "batch_size": 16
+}

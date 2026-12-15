@@ -1,0 +1,131 @@
+{
+  "protocol": {
+    "system_prompt": "作业二_学生发放包/benchmark/system_prompt.txt",
+    "user_message_format": "作业二_学生发放包/benchmark/user_message_format.txt",
+    "tools_field": "<原始工具定义数组的紧凑JSON序列化>",
+    "request_field": "<原始query，不改写>",
+    "input_format": "<|im_start|>system\n{system}<|im_end|>\n<|im_start|>user\n{user}<|im_end|>\n<|im_start|>assistant\n",
+    "max_input_tokens": 8192,
+    "max_new_tokens": 512,
+    "eos_token_ids": [
+      151643,
+      151645
+    ],
+    "pad_token_id": 151643,
+    "add_special_tokens": false,
+    "seed": 42,
+    "dtype": "bfloat16",
+    "device": "cuda:0",
+    "batch_size": 16
+  },
+  "protocol_identity": {
+    "settings": {
+      "system_prompt": "作业二_学生发放包/benchmark/system_prompt.txt",
+      "user_message_format": "作业二_学生发放包/benchmark/user_message_format.txt",
+      "tools_field": "<原始工具定义数组的紧凑JSON序列化>",
+      "request_field": "<原始query，不改写>",
+      "input_format": "<|im_start|>system\n{system}<|im_end|>\n<|im_start|>user\n{user}<|im_end|>\n<|im_start|>assistant\n",
+      "max_input_tokens": 8192,
+      "max_new_tokens": 512,
+      "eos_token_ids": [
+        151643,
+        151645
+      ],
+      "pad_token_id": 151643,
+      "add_special_tokens": false,
+      "seed": 42,
+      "dtype": "bfloat16",
+      "device": "cuda:0",
+      "batch_size": 16
+    },
+    "system_sha256": "23e44712c3fc879c5b0268df176bb30a24a6a480de416da9f92276fd1db9a267",
+    "user_format_sha256": "3c31ae819ab1fa1d07d38efc7641325088c5bcbffcb18e964fd300a553284cf9",
+    "scorer_version": "1.0.0",
+    "source_sha256": {
+      "__init__.py": "c86ca1faace9cd78d6eb31d03ea72d39459d559f67241c8e834583eabf93f497",
+      "__main__.py": "4d53552e39936bb3f95205ffce01db193709f8b955ffb3f9a613a17e4f856806",
+      "course.py": "c435f74ae1fc58a2c2c8ad1d906f983e80119f382d2b5a2fa7e796ff2568471e",
+      "data.py": "4289351ca9f77f48a5bc2fc87252a9c0f7d127b6c30be8780bb0113d8526d2bb",
+      "inference.py": "b585939fb1c21c1081a589333f020a1569594035e725a772f13dbc6bc0076e3b",
+      "reporting.py": "a3abc8ffbff6cba3de11de8b5be727b90bda85b969dbcc22b13d8d15bb6d8f1b",
+      "runner.py": "fcc2ea40f391c8067538e61abba7e65d30550b1cc8c6225aa6e34e3dbda3af5a",
+      "scoring.py": "96e6b16e980cc81f90889bd7146eb794a64938e682152a2ef7cd66a459739650"
+    }
+  },
+  "models": {
+    "base": {
+      "spec": {
+        "stage": "base",
+        "base": "Qwen/Qwen2.5-0.5B",
+        "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+      },
+      "identity": {
+        "stage": "base",
+        "base": {
+          "repo": "Qwen/Qwen2.5-0.5B",
+          "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+        }
+      },
+      "dev_manifest_sha256": "735f60387fba583ebae2c6c3e8b812282692a7f107274f8f1b0bdd2af43555ba"
+    },
+    "stage2": {
+      "spec": {
+        "stage": "stage2",
+        "base": "Qwen/Qwen2.5-0.5B",
+        "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+        "adapter": "models/stage2"
+      },
+      "identity": {
+        "stage": "stage2",
+        "base": {
+          "repo": "Qwen/Qwen2.5-0.5B",
+          "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+        },
+        "adapter": {
+          "path": "/home/weixi/fine-tune-LLM/models/stage2",
+          "files": {
+            "README.md": "5c0383c339f4518a06084b2c74a4e4363bf89be15691f94713b27b55ded73152",
+            "adapter_config.json": "1ac93e6f6e5b834c203654b6bc25ef81c7ce2f5d88697e0ea58df5cf1392b05e",
+            "adapter_model.safetensors": "d494772d339b093a3901ae9f3e49945c132bb98b67a2824e5df8b383f1426b3c"
+          }
+        }
+      },
+      "dev_manifest_sha256": "48c814c1171ac78a6c18b4a3b3f0abb5197c05db69bc30cb50758b2879085510"
+    },
+    "stage3": {
+      "spec": {
+        "stage": "stage3",
+        "base": "Qwen/Qwen2.5-0.5B",
+        "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+        "adapter": "models/stage3"
+      },
+      "identity": {
+        "stage": "stage3",
+        "base": {
+          "repo": "Qwen/Qwen2.5-0.5B",
+          "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+        },
+        "adapter": {
+          "path": "/home/weixi/fine-tune-LLM/models/stage3",
+          "files": {
+            "README.md": "5c0383c339f4518a06084b2c74a4e4363bf89be15691f94713b27b55ded73152",
+            "adapter_config.json": "1d4ccb8bb93a6a85ff251d0758cd35adedfcc214506c171b35ec54536050a484",
+            "adapter_model.safetensors": "727b1265e49c3497a77364680723348a71128869a9605c39e4d3da1f13c46da0"
+          }
+        }
+      },
+      "dev_manifest_sha256": "628f2c8108dd0b06b799b1bdd5c0cd267a63cb265b3e56af3c94051b63319013"
+    }
+  },
+  "reviews": {
+    "hyw_review": "Independent scoring/boundary review: docs/hyw-handoff.md at 496ba45b941232598389a5efc0a384db9d201538; stage2 evidence independently checked and stage3 contrast preregistered in https://github.com/weixiwency/fine-tune-LLM/issues/3#issuecomment-7689779369 (82871fa27c3b92e82cd358fa69f2190c6cd55809).",
+    "lqr_review": "Independent Base/adapter reloads and validation-only checkpoint selection: reports/lqr/stage2/reload.json at lqr-stage2-v1 (7b805d0), reports/lqr/stage3/reload.json at lqr-stage3-v1 (b9d72eb); handoff https://github.com/weixiwency/fine-tune-LLM/issues/2#issuecomment-7690711385. Main LR remains 0.0002; half-rate and ablation excluded.",
+    "simple_363_review": "hyw independent cases: private/simple_363_hyw_cases.json, SHA256 4444eed0d40fa5a83fa13e837b4b098b8249fa2b09818977c7ac3d017d85757b; actual regression rerun by lwx in reports/lwx-stage3-v1/preflight-tests.log."
+  },
+  "test_questions": "作业二_学生发放包/benchmark/test_questions.jsonl",
+  "test_answers": "作业二_学生发放包/benchmark/test_answers.jsonl",
+  "test_format": "course",
+  "test_questions_sha256": "c8ae2e2a368abcfbc52410651631e094e41ba7196fb71197e63f949901319a07",
+  "test_answers_sha256": "fb14a39868dd7cc9eb73d7aaec39af69ef4fb0c066f2c722bc27280272ff07fa",
+  "frozen_at": "2026-12-14T07:33:36.946276+00:00"
+}

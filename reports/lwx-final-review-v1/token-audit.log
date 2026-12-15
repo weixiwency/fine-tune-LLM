@@ -1,0 +1,2 @@
+Verified 2500 dev + 2250 test records. Extra token checks: True
+{'target_correct_delta': 66, 'target_false_call_delta': -57, 'directional_support': True, 'other_four_correct_delta': -5, 'overall_correct_delta': 61}

@@ -1,0 +1,135 @@
+{
+  "base": {
+    "categories": {
+      "irrelevance": {
+        "correct": 0,
+        "total": 150,
+        "accuracy": 0.0
+      },
+      "multiple": {
+        "correct": 2,
+        "total": 120,
+        "accuracy": 0.016666666666666666
+      },
+      "parallel": {
+        "correct": 20,
+        "total": 120,
+        "accuracy": 0.16666666666666666
+      },
+      "parallel_multiple": {
+        "correct": 10,
+        "total": 120,
+        "accuracy": 0.08333333333333333
+      },
+      "simple": {
+        "correct": 6,
+        "total": 240,
+        "accuracy": 0.025
+      }
+    },
+    "total": {
+      "correct": 38,
+      "total": 750,
+      "accuracy": 0.050666666666666665
+    },
+    "error_tags": {
+      "arguments": 39,
+      "call_count": 87,
+      "format": 579,
+      "invalid_call_schema": 15,
+      "invalid_json": 4,
+      "no_call_decision": 16,
+      "not_array_prefix": 560,
+      "tool_name": 7
+    },
+    "error_tag_policy": "multi-label; counts may overlap"
+  },
+  "stage2": {
+    "categories": {
+      "irrelevance": {
+        "correct": 0,
+        "total": 150,
+        "accuracy": 0.0
+      },
+      "multiple": {
+        "correct": 80,
+        "total": 120,
+        "accuracy": 0.6666666666666666
+      },
+      "parallel": {
+        "correct": 40,
+        "total": 120,
+        "accuracy": 0.3333333333333333
+      },
+      "parallel_multiple": {
+        "correct": 38,
+        "total": 120,
+        "accuracy": 0.31666666666666665
+      },
+      "simple": {
+        "correct": 173,
+        "total": 240,
+        "accuracy": 0.7208333333333333
+      }
+    },
+    "total": {
+      "correct": 331,
+      "total": 750,
+      "accuracy": 0.44133333333333336
+    },
+    "error_tags": {
+      "arguments": 140,
+      "call_count": 203,
+      "format": 71,
+      "invalid_call_schema": 2,
+      "invalid_json": 69,
+      "no_call_decision": 137,
+      "tool_name": 5
+    },
+    "error_tag_policy": "multi-label; counts may overlap"
+  },
+  "stage3": {
+    "categories": {
+      "irrelevance": {
+        "correct": 84,
+        "total": 150,
+        "accuracy": 0.56
+      },
+      "multiple": {
+        "correct": 82,
+        "total": 120,
+        "accuracy": 0.6833333333333333
+      },
+      "parallel": {
+        "correct": 48,
+        "total": 120,
+        "accuracy": 0.4
+      },
+      "parallel_multiple": {
+        "correct": 50,
+        "total": 120,
+        "accuracy": 0.4166666666666667
+      },
+      "simple": {
+        "correct": 169,
+        "total": 240,
+        "accuracy": 0.7041666666666667
+      }
+    },
+    "total": {
+      "correct": 433,
+      "total": 750,
+      "accuracy": 0.5773333333333334
+    },
+    "error_tags": {
+      "arguments": 153,
+      "call_count": 125,
+      "format": 31,
+      "invalid_call_schema": 1,
+      "invalid_json": 30,
+      "no_call_decision": 65,
+      "tool_name": 8
+    },
+    "error_tag_policy": "multi-label; counts may overlap"
+  }
+}

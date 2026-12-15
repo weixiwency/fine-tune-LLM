@@ -1,0 +1,75 @@
+stage2 dev: 16/500
+stage2 dev: 32/500
+stage2 dev: 48/500
+stage2 dev: 64/500
+stage2 dev: 80/500
+stage2 dev: 96/500
+stage2 dev: 112/500
+stage2 dev: 128/500
+stage2 dev: 144/500
+stage2 dev: 160/500
+stage2 dev: 176/500
+stage2 dev: 192/500
+stage2 dev: 208/500
+stage2 dev: 224/500
+stage2 dev: 240/500
+stage2 dev: 256/500
+stage2 dev: 272/500
+stage2 dev: 288/500
+stage2 dev: 304/500
+stage2 dev: 320/500
+stage2 dev: 336/500
+stage2 dev: 352/500
+stage2 dev: 368/500
+stage2 dev: 384/500
+stage2 dev: 400/500
+stage2 dev: 416/500
+stage2 dev: 432/500
+stage2 dev: 448/500
+stage2 dev: 464/500
+stage2 dev: 480/500
+stage2 dev: 496/500
+stage2 dev: 500/500
+{
+  "categories": {
+    "irrelevance": {
+      "correct": 0,
+      "total": 100,
+      "accuracy": 0.0
+    },
+    "multiple": {
+      "correct": 57,
+      "total": 80,
+      "accuracy": 0.7125
+    },
+    "parallel": {
+      "correct": 39,
+      "total": 80,
+      "accuracy": 0.4875
+    },
+    "parallel_multiple": {
+      "correct": 16,
+      "total": 80,
+      "accuracy": 0.2
+    },
+    "simple": {
+      "correct": 121,
+      "total": 160,
+      "accuracy": 0.75625
+    }
+  },
+  "total": {
+    "correct": 233,
+    "total": 500,
+    "accuracy": 0.466
+  },
+  "error_tags": {
+    "arguments": 81,
+    "call_count": 138,
+    "format": 42,
+    "invalid_json": 42,
+    "no_call_decision": 90,
+    "tool_name": 6
+  },
+  "error_tag_policy": "multi-label; counts may overlap"
+}

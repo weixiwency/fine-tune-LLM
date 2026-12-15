@@ -1,0 +1,47 @@
+{
+  "freeze_sha256": "6a18e167e38fc5237276925a2f2d7734ccafce46ecded5e3ab78de561976f208",
+  "models": {
+    "base": {
+      "records_sha256": "89159bb826f451349fd8a125fb5c3c60d279d792187763556f9a1ef426941535",
+      "manifest_sha256": "b746e981984968fc028521e7f990ad9dbf6df1d069ed8be60c801d6d5583edb8",
+      "rescored": 750,
+      "boundary_checks": 750,
+      "tokenizer_checks": 750,
+      "stop_counts": {
+        "eos": 607,
+        "max_new_tokens": 143
+      }
+    },
+    "stage2": {
+      "records_sha256": "abb1db0f8469e12e61e8ccc9eacd83967e643217148b1dd93ac4d8ad2562c3f6",
+      "manifest_sha256": "631913b068769e77a4b4d378fa173b6bd075d7c18122f5573a83a25e8b604463",
+      "rescored": 750,
+      "boundary_checks": 750,
+      "tokenizer_checks": 750,
+      "stop_counts": {
+        "eos": 489,
+        "max_new_tokens": 261
+      }
+    },
+    "stage3": {
+      "records_sha256": "da7917b8bd827bb5e77e5383b0e84520882da322197a9f475d7995a4abe9f6a1",
+      "manifest_sha256": "e68b5de1db9f1bafd463cb0f707cfd6343adbdd0337bd6d83d35bceeb43f0828",
+      "rescored": 750,
+      "boundary_checks": 750,
+      "tokenizer_checks": 750,
+      "stop_counts": {
+        "eos": 618,
+        "max_new_tokens": 132
+      }
+    }
+  },
+  "recovery": {
+    "audited_recovery": true,
+    "preserved_base_records": 750,
+    "preserved_stage2_records": 384,
+    "stage2_prefix_sha256": "a433ac3085f64bdf55ca3d7edc3df68e33fb5901f16cc724a4d3365a7906fa2f",
+    "new_stage2_records": 366,
+    "new_stage3_records": 750,
+    "original_lock_and_prefix_preserved": true
+  }
+}

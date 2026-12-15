@@ -1,0 +1,72 @@
+{
+  "upstream_commit": "e2acd5647ffe90c202b10b7a48ef1530bb1c3e17",
+  "before_sha256": "4faa86e4d9363d45b2b823c63dfb537662f1ade757c2f6a23613a988ed8911ec",
+  "after_sha256": "c3bdaccad2e6b02ee9a4463d6aee33449bf892b0f637c07d62761d2297af0015",
+  "text_change": "Page 2: 与测试集有 1 个请求文本相同。 -> 与测试集有 0 个请求文本相同。",
+  "tool": "pypdf 5.9.0",
+  "render_dpi": 110,
+  "raster_comparison": {
+    "1": {
+      "changed_pixel_bounds": null,
+      "size": [
+        910,
+        1287
+      ]
+    },
+    "2": {
+      "changed_pixel_bounds": [
+        180,
+        602,
+        189,
+        615
+      ],
+      "size": [
+        910,
+        1287
+      ]
+    },
+    "3": {
+      "changed_pixel_bounds": null,
+      "size": [
+        910,
+        1287
+      ]
+    },
+    "4": {
+      "changed_pixel_bounds": null,
+      "size": [
+        910,
+        1287
+      ]
+    },
+    "5": {
+      "changed_pixel_bounds": null,
+      "size": [
+        910,
+        1287
+      ]
+    },
+    "6": {
+      "changed_pixel_bounds": null,
+      "size": [
+        910,
+        1287
+      ]
+    },
+    "7": {
+      "changed_pixel_bounds": null,
+      "size": [
+        910,
+        1287
+      ]
+    },
+    "8": {
+      "changed_pixel_bounds": null,
+      "size": [
+        910,
+        1287
+      ]
+    }
+  },
+  "metadata_preserved": true
+}

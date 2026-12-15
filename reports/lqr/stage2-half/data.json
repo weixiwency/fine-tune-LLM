@@ -1,0 +1,70 @@
+{
+  "train": "作业二_学生发放包/train/initial_train.jsonl",
+  "train_sha256": "9764fbd3444c9e9de2a4961f7a07b7c0401de6e8253e3bc37db8da12bb289dd4",
+  "validation_sha256": "8635bd13eb9b5a39f052f4507c07a257783f9e748b0deb2ed1d0de4e524ef82c",
+  "handoff": null,
+  "weights": {
+    "output": "artifacts/base/model/model.safetensors",
+    "bytes": 988097824,
+    "sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "url": "https://github.com/weixiwency/fine-tune-LLM/releases/download/materials-20261210/qwen2.5-0.5b-060db649-model.safetensors"
+  },
+  "train_stats": {
+    "rows": 2000,
+    "truncated": 0,
+    "sequence": {
+      "sum": 840783,
+      "min": 163,
+      "max": 2013,
+      "p50": 392,
+      "p95": 739,
+      "p99": 962
+    },
+    "prompt": {
+      "sum": 757773,
+      "min": 145,
+      "max": 1867,
+      "p50": 347,
+      "p95": 690,
+      "p99": 902
+    },
+    "supervised": {
+      "sum": 83010,
+      "min": 12,
+      "max": 1771,
+      "p50": 37,
+      "p95": 78,
+      "p99": 112
+    },
+    "targets_over_512": 1
+  },
+  "validation_stats": {
+    "rows": 200,
+    "truncated": 0,
+    "sequence": {
+      "sum": 80669,
+      "min": 185,
+      "max": 1396,
+      "p50": 356,
+      "p95": 726,
+      "p99": 1114
+    },
+    "prompt": {
+      "sum": 72730,
+      "min": 165,
+      "max": 1299,
+      "p50": 310,
+      "p95": 682,
+      "p99": 1085
+    },
+    "supervised": {
+      "sum": 7939,
+      "min": 14,
+      "max": 112,
+      "p50": 37,
+      "p95": 69,
+      "p99": 90
+    },
+    "targets_over_512": 0
+  }
+}
